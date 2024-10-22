@@ -11,5 +11,6 @@ Reunión del 22/10/24:
 1. Back-end: Consulté sobre su progreso, y me explicó que está trabajando en la implementación del CRUD para el registro de usuarios y en la modificación de los perfiles de usuario.
 2. Front-end: Me comentó que se encuentra desarrollando las interfaces y estableciendo la relación entre las diferentes pantallas de la aplicación, buscando que la experiencia sea más intuitiva y amigable para el usuario.
 3. QA: El encargado de QA me informó que actualmente está documentando el plan de pruebas para el front-end, asegurando que todas las funcionalidades se validen adecuadamente.
+4. Documentador: Estoy elaborando los manuales de usuario, registrando los procesos de desarrollo y las decisiones clave del proyecto, también estoy documentando la información que comparten los equipos de back-end, front-end y QA.
 
 El equipo ha iniciado el segundo avance con entusiasmo y compromiso, con la meta de ofrecer al cliente una solución acorde a sus expectativas para el 25/10/24.
