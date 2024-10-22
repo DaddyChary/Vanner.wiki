@@ -1,0 +1,15 @@
+1. Resumen de Actividades
+* Durante el periodo del 21/10/24 al 22/10/24, se llevaron a cabo reuniones para planificar y coordinar las tareas del segundo avance del proyecto "Vanner". Las reuniones se enfocaron en la asignación de responsabilidades para cada miembro del equipo, la comunicación con el cliente y la definición de requisitos. Además, se evaluó el progreso del desarrollo de la aplicación Android. A continuación, se detalla el contenido de cada sesión:
+
+2. Detalle de Reuniones
+Reunión del 21/10/24:
+* En esta sesión, nuestro líder presentó la nueva información y los requisitos específicos proporcionados por el cliente para el proyecto "Vanner". El objetivo de este proyecto es desarrollar una aplicación Android según las expectativas del cliente. La fecha de entrega del siguiente avance se estableció para el 25/10/24, y desde este día iniciamos oficialmente con el segundo avance, dado que la entrega anterior se realizó el 18/10/24. Con este plan, nuestro equipo espera cumplir con el objetivo de completar la entrega y garantizar la satisfacción del cliente.
+
+Reunión del 22/10/24:
+* Hoy, nuestro líder asignó las tareas correspondientes para cada área del proyecto, incluyendo el back-end, front-end, QA, y documentación. Con estas asignaciones, comenzamos a trabajar en los avances que se mostrarán al cliente en la reunión programada para el 25/10/24. Durante la sesión, tuve la oportunidad de interactuar con los diferentes miembros del equipo:
+
+1. Back-end: Consulté sobre su progreso, y me explicó que está trabajando en la implementación del CRUD para el registro de usuarios y en la modificación de los perfiles de usuario.
+2. Front-end: Me comentó que se encuentra desarrollando las interfaces y estableciendo la relación entre las diferentes pantallas de la aplicación, buscando que la experiencia sea más intuitiva y amigable para el usuario.
+3. QA: El encargado de QA me informó que actualmente está documentando el plan de pruebas para el front-end, asegurando que todas las funcionalidades se validen adecuadamente.
+
+El equipo ha iniciado el segundo avance con entusiasmo y compromiso, con la meta de ofrecer al cliente una solución acorde a sus expectativas para el 25/10/24.
