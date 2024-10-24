@@ -47,8 +47,8 @@ Objetivo: Probar la funcionalidad del nuevo front-end junto con las interaccione
 | Identificación Del Caso | Componentes     | Resultados | Descripción del defecto (si aplica)                                                                 |
 |-------------------------|-----------------|------------|-----------------------------------------------------------------------------------------------------
 | 01                      | Botones         | Aprobado   | Los botones responden bien tanto visualmente como su funcionamiento de back-end.                     |
-| 02                      | TextEdit        | Rechazado  | Algunos TextEdit funcionan a la perfección, pero hay 4 o 5 que no están funcionando correctamente.    |
-| 03                      | RadioButton     | Rechazado  | Los RadioButton se seleccionan todos, pero falta implementar el funcionamiento en el back-end.        |
+| 02                      | TextEdit        | Desarrollo | Si mas bien todos los TextEdit funcionan a la perfeccion  |
+| 03                      | RadioButton     | Desarrollo  | Los RadioButton funcionan de momento a la perfeccion        |
 | 04                      | Imagen De Fondo | Aprobado   | La imagen de fondo se adecua a lo necesario y es muy adaptable, facilitando la experiencia del usuario.|
 | 05                      | Responsabilidad | Aprobado   | La interfaz se adapta correctamente a distintos tamaños de pantalla.                                  |
 
