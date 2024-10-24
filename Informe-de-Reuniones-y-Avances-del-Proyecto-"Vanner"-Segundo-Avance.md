@@ -17,3 +17,5 @@ Reunión del 22/10/24:
 4. Documentador: Estoy elaborando los manuales de usuario, registrando los procesos de desarrollo y las decisiones clave del proyecto, también estoy documentando la información que comparten los equipos de back-end, front-end y QA.
 
 El equipo ha iniciado el segundo avance con entusiasmo y compromiso, con la meta de ofrecer al cliente una solución acorde a sus expectativas para el 25/10/24.
+![image](https://github.com/user-attachments/assets/8068d6bb-4b47-4867-a08e-271ef6c71cf9)
+
