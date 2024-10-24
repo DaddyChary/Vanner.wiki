@@ -57,8 +57,8 @@ Objetivo: Probar la funcionalidad del nuevo front-end junto con las interaccione
 |-------------------------|-----------------------------|------------|-----------------------------------------------------------------------------------------------------|
 | 101                     | Envío de datos (Guardar)     | Aprobado   | Los datos (correo y contraseña) se guardan a la perfección.                                          |
 | 102                     | Validaciones de entrada      | Aprobado   | El back-end cumple con los mensajes cuando un dato es incorrecto.                                    |
-| 103                     | Respuesta del servidor       | Rechazada  | El envío de datos es correcto, pero falta mostrar el mensaje de éxito en el front-end.               |
-| 104                     | Actualización de datos       | Rechazada  | Los datos se actualizan correctamente en la base de datos, pero falta una validación adecuada.       |
+| 103                     | Respuesta del servidor       | Desarrollo  | El envío de datos es correcto, pero falta mostrar el mensaje de éxito en el front-end.               |
+| 104                     | Actualización de datos       | Desarrollo  | Los datos se actualizan correctamente en la base de datos, pero falta una validación adecuada.       |
 
 ## Observaciones Generales
 Al revisar el front-end, se detectan algunos inconvenientes que afectan la funcionalidad de ciertos elementos de la interfaz de usuario:
