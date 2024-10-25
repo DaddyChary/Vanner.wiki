@@ -91,7 +91,7 @@ En resumen, el objetivo es que ambas partes del sistema sean robustas tanto a ni
 | 02                      | Validación Del RUT      | Verificación de que el RUT sea válido según el formato chileno | Ingreso del RUT con un formato correcto         | El sistema acepta solo los RUT válidos                                         |
 
 ## Ejecución de Pruebas Front-End
-| Identificación del caso | Función del back-end | Resultado  | Descripción del defecto (si aplica)                           |
+| Identificación del caso | Ejecución de la prueba | Resultado  | Descripción del defecto (si aplica)                           |
 |-------------------------|---------------------|------------|--------------------------------------------------------------|
 | 01                      | Iconos y Gráficos   | Aprobado   | Al momento de inicializar la aplicación se puede visualizar a la perfección. |
 | 02                      | Formulación de Entrada| Aprobado   | Al momento de ingresar a algún formulario se visualiza a la perfección.      |
