@@ -52,7 +52,7 @@ En resumen, el proyecto está avanzando bien en cada área, y todos los equipos 
 
 2. Front-end:
 
-3. QA:
+3. QA: Quiero informar sobre el desarrollo y revisión de la aplicación. En el back-end, se está trabajando en algunas tareas que aún están en progreso. En cuanto al front-end, se han creado todas las ventanas sin problemas y se han completado todas las labores. Esto permitió cumplir con la meta establecida para la segunda entrega, incluyendo todo el contenido que se había especificado.
 
 4. Documentación: Hoy termine se termino el manual de usuario y se registraron todos los progresos de desarrollo del proyecto "Vanner". Además, se documentó ultima informacion para la segunda entrega, la cual incluye informacion completa del back-end, front-end, QA y documentacion.
 
