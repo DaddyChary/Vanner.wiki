@@ -104,3 +104,43 @@ En resumen, el objetivo es que ambas partes del sistema sean robustas tanto a ni
 
 ## Observaciones generales
 Se han detectado buenos avances, tanto en el front-end como en el back-end. Por parte del front-end, no hay ningún inconveniente, todas las tareas funcionaban a la perfección.
+
+## Plan de pruebas: Front-End y Back-End (24/10/2024)
+
+## Objetivo
+El objetivo de hoy es implementar y completar un módulo de registro de usuarios en nuestra aplicación, asegurando que el proceso CRUD (Crear, Leer, Actualizar, Eliminar) funcione de manera óptima y eficiente.
+
+## Tareas de Front-end
+| Identificación del caso | Componentes                        | Descripción                                                    | Resultados Esperados                                     |
+|-------------------------|------------------------------------|---------------------------------------------------------------|---------------------------------------------------------|
+| 01                      | Diseño de formularios de registros | Cree un formulario de registro con los campos requeridos      | Que se cree un formulario con los datos esperados       |
+| 02                      | Validación de entradas             | Implementar validaciones para asegurar que cada dato que se ingrese en los EditText sea correcto | Que al momento de ingresar un dato en algún EditText sea correcto |
+| 03                      | Mensajes de Éxitos y Errores      | Implementar mensajes de errores y verificaciones              | Que al momento de ingresar un dato aparezca un mensaje si está correcto o incorrecto |
+| 04                      | Diseño de formulario para admin    | Crear un formulario en el cual sea para el modo administrador  | Que se cree un formulario específico para el admin      |
+
+## Tareas de back-end
+| Identificación del caso | Componentes                    | Descripción                                                            | Resultados Esperados                                       |
+|-------------------------|--------------------------------|-----------------------------------------------------------------------|-----------------------------------------------------------|
+| 01                      | Creación de usuario            | Se debe realizar un CRUD para solo un usuario                        | Se espera un CRUD de solo un usuario                      |
+| 02                      | Probar Validación              | Se debe realizar validaciones sobre los datos correctos e incorrectos | Se esperan validaciones de cada uno de los datos          |
+| 03                      | Verificación del CRUD          | Se debe realizar una verificación del CRUD                           | Se debe realizar una pequeña verificación del CRUD al ingresar todos los EditText |
+| 04                      | Creación de un admin          | Se debe realizar un CRUD para el administrador                        | Se espera el inicio o realización del CRUD del admin      |
+
+## Ejecución de tareas del Front-end
+| Identificación del caso | Ejecución de la prueba                                   | Descripción                                                                 | Resultados  |
+|-------------------------|--------------------------------------------------------|-----------------------------------------------------------------------------|-------------|
+| 01                      | Diseño de formularios de registro                      | Se espera que el diseño del formulario sea llamativo y esté en funcionamiento | Aprobado    |
+| 02                      | Validación de entradas                                  | Se espera que al ingresar algún dato en los EditText sea correcto          | Aprobado    |
+| 03                      | Mensaje de éxito y errores                              | Se espera que se realicen mensajes de errores y de éxito al ingresar un dato en los EditText | Aprobado    |
+| 04                      | Diseño del formulario del Admin                         | Se espera tener un avance o que esté realizado el formulario del admin      | Desarrollo   |
+
+## Ejecución de tareas del Back-end
+| Identificación del caso | Ejecución de la prueba                                  | Descripción                                                                  | Resultados  |
+|-------------------------|--------------------------------------------------------|----------------------------------------------------------------------------|-------------|
+| 01                      | Creación de Usuario                                    | Se espera un CRUD de un usuario                                           | Aprobado    |
+| 02                      | Probar Validación                                      | Se deben realizar validaciones de los EditText para ingresar correctamente a la base de datos | Aprobado    |
+| 03                      | Verificación de CRUD                                   | Se espera que al ingresar un EditText se verifique la creación del usuario  | Aprobado    |
+| 04                      | Creación de Admin                                      | Se espera un CRUD de un admin                                             | Desarrollo   |
+
+## Observaciones generales
+Se cumplió con la mayoría de las tareas tanto en el front-end como en el back-end. El único detalle a resaltar es que en el back-end el CRUD está en desarrollo.
