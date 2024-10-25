@@ -48,9 +48,9 @@ En resumen, el proyecto está avanzando bien en cada área, y todos los equipos 
 *Reunión del 24/10/24:
 * En esta junta hicimos la reunión en Discord con nuestro Equipo y lider, empezamos con explicar los puntos finales para realizar los ultimos cambios a los avances para la segunda entrega del proyecto "Vanner" en Android studio, hablé con los distintos equipos para documentar todo su progreso:
 
-Back-end: Se nos informa que está completando sus tareas, quedando pendiente la lógica y el manejo de ventanas en administración, así como algunos detalles. Además, explica que ha terminado la mayoría de sus trabajos y que su último aporte al proyecto de esta semana está en progreso.
+1. Back-end: Se nos informa que está completando sus tareas, quedando pendiente la lógica y el manejo de ventanas en administración, así como algunos detalles. Además, explica que ha terminado la mayoría de sus trabajos y que su último aporte al proyecto de esta semana está en progreso.
 
-Front-end: Se explicó que realizó su entrega con todas las ventanas, botones, textos, iconos y colores especificados por el cliente. Por su parte, el trabajo ya se ha completado y tiene todo listo para esta segunda entrega.
+2. Front-end: Se explicó que realizó su entrega con todas las ventanas, botones, textos, iconos y colores especificados por el cliente. Por su parte, el trabajo ya se ha completado y tiene todo listo para esta segunda entrega.
 
 3. QA: Quiero informar sobre el desarrollo y revisión de la aplicación. En el back-end, se está trabajando en algunas tareas que aún están en progreso. En cuanto al front-end, se han creado todas las ventanas sin problemas y se han completado todas las labores. Esto permitió cumplir con la meta establecida para la segunda entrega, incluyendo todo el contenido que se había especificado.
 
