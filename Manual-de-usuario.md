@@ -63,23 +63,38 @@ Primeros pasos: configuración inicial (registro de usuario, inicio de sesión, 
 Pantalla de Inicio de la Aplicación
 Esta es la primera pantalla que aparece cuando abrimos la app. Desde acá, el usuario tiene dos opciones principales: Iniciar Sesión o Registrar Usuario. La interfaz es bastante sencilla y fácil de usar, permitiendo que el usuario elija entre ingresar con sus credenciales o crear una nueva cuenta desde cero.
 
+![image](https://github.com/user-attachments/assets/f7db959c-9bca-4b0e-8bcb-501cfbdc5c9d)
+#
 Pantalla de Registro de Usuario
 En esta pantalla, el usuario ingresa sus datos para registrarse. Normalmente, se piden cosas como nombre, correo electrónico, y contraseña. También hay un botón para regresar a la pantalla anterior si el usuario se equivoca o cambia de opinión. Esto da más flexibilidad a la hora de completar el registro.
 
+![image](https://github.com/user-attachments/assets/969a282b-2a25-4afd-be29-2137df1f4860)
+#
 Pantalla de Inicio de Sesión (Login)
 Cuando ya se tiene una cuenta, el usuario accede a esta pantalla para ingresar con su correo o nombre de usuario y contraseña. Además, hay un enlace para aquellos que olvidaron su contraseña, que los lleva a una opción de recuperación. 
+
+![image](https://github.com/user-attachments/assets/cbbf3f70-4c4c-4512-927d-6a5b2c1ab123)
+#
 Pantalla de Recuperación de Contraseña
 Si el usuario no recuerda su contraseña, esta pantalla le permitirá solicitar un restablecimiento. Generalmente, se pide el correo electrónico registrado, y luego la aplicación envía un email con los pasos para recuperar el acceso a la cuenta. 
 
+![image](https://github.com/user-attachments/assets/ba93114a-a00c-432b-afe8-35d4cbc0f6aa)
+#
 Pantalla de Configuración de Perfil
 Después de iniciar sesión correctamente, se redirige al usuario a esta pantalla donde puede añadir o actualizar la información de su perfil. Aquí, se pueden incluir más datos personales como biografía, gustos o cualquier otra información que sea relevante para que otros usuarios conozcan más sobre esa persona.
 
+![image](https://github.com/user-attachments/assets/53c4550a-869d-4b99-b42a-1f3e7844a921)
+#
 Pantalla de Perfiles
 Esta es la ventana donde el usuario puede ver los perfiles de otras personas. También hay una opción para aceptar o rechazar a otros usuarios. Si ambos se aceptan, entonces se crea un "match", lo que les permite empezar a conversar.
 
+![image](https://github.com/user-attachments/assets/bab386bd-7852-40c9-9c67-5012c6e9e49c)
+#
 Pantalla de Mensajes
 Por último, tenemos la pantalla de chat. Aquí es donde los usuarios que hicieron "match" pueden enviarse mensajes y empezar a interactuar entre sí. La interfaz es sencilla y está diseñada para que la comunicación sea fácil y directa.
- 
+
+![image](https://github.com/user-attachments/assets/27569606-7f3f-48bf-bd00-53caf4aab5a5)
+
 Este avance nos acerca mucho al prototipo final de la app. Ya tenemos las funciones clave como el registro, inicio de sesión, perfiles y mensajería en marcha, lo que nos da una base sólida. A partir de aquí, podemos enfocarnos en pulir detalles y hacer que la experiencia para los usuarios sea más fluida y agradable, avanzando paso a paso hacia la versión final que todos queremos ver.
 #
 ### 6. Funcionalidades
