@@ -1,3 +1,4 @@
+Fecha: 21/10/24 - 24/10/24
 1. Resumen de Actividades
 * Durante el periodo del 21/10/24 al 22/10/24, se llevaron a cabo reuniones para planificar y coordinar las tareas del segundo avance del proyecto "Vanner". Las reuniones se enfocaron en la asignación de responsabilidades para cada miembro del equipo, la comunicación con el cliente y la definición de requisitos. Además, se evaluó el progreso del desarrollo de la aplicación Android. A continuación, se detalla el contenido de cada sesión:
 
@@ -14,7 +15,17 @@ Reunión del 22/10/24:
 
 3. QA: Estoy documentando el plan de pruebas para el front-end y back-end, verificando que las funcionalidades del front-end, como botones, TextEdit, RadioButton y la imagen de fondo, se comporten correctamente y sean intuitivas. También aseguro que las validaciones y respuestas del back-end funcionen de manera adecuada, incluyendo la correcta recepción, almacenamiento y actualización de datos desde el front-end. A pesar de algunos defectos detectados, como problemas en algunos campos de texto y la selección de RadioButtons, se han logrado avances importantes en la integración y funcionalidad general del sistema.
 
-4. Documentador: Estoy elaborando los manuales de usuario, registrando los procesos de desarrollo y las decisiones clave del proyecto, también estoy documentando la información que comparten los equipos de back-end, front-end y QA.
+4. Documentador: Estoy elaborando los manuales de usuario, registrando los procesos de desarrollo y las decisiones clave del proyecto, también estoy documentando la información que comparten los equipos de back-end, front-end, QA y nuestro lider.
+
+*Reunión del 23/10/24:
+
+4. Documentador: Hoy realice un avance en el manual de usuario, tambien registre los procesos de desarrollo en las cuales va a el proyecto hasta el momento, también estoy documentando la información del equipo el cual esta compuesto por el lider, back-end, front-end y QA.
+
+
+
+
+*Reunión del 24/10/24:
+
 
 El equipo ha iniciado el segundo avance con entusiasmo y compromiso, con la meta de ofrecer al cliente una solución acorde a sus expectativas para el 25/10/24.
 ![image](https://github.com/user-attachments/assets/8068d6bb-4b47-4867-a08e-271ef6c71cf9)
