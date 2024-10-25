@@ -59,5 +59,7 @@ Front-end: Se explicó que realizó su entrega con todas las ventanas, botones, 
 En esta ocasion el proyecto está avanzando en cada área de la forma mas rapida posible para hacer la segunda entrega del proyecto "Vanner", y todos los equipos están concentrados en terminar sus trabajos para entregar la version hacia el cliente.
 
 El equipo ha iniciado el segundo avance con entusiasmo y compromiso, con la meta de ofrecer al cliente una solución acorde a sus expectativas para el 25/10/24.
-![image](https://github.com/user-attachments/assets/8068d6bb-4b47-4867-a08e-271ef6c71cf9)
+
+![image](https://github.com/user-attachments/assets/b2d65af6-2e13-4611-8caa-753f0acd77e7)
+
 
