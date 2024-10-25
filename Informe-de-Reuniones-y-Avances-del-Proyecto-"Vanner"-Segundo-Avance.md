@@ -32,19 +32,18 @@ documentando la información que comparten los equipos de back-end, front-end, Q
 Reunión del 23/10/24:
 * Hoy comenzamos la reunión en Discord con nuestro líder, quien nos explicó las tareas que debíamos avanzar en las áreas de back-end, front-end, QA y documentación. Después de recibir las indicaciones, hablé con los distintos equipos para actualizarme sobre el progreso:
 
-  Back-end: El equipo está trabajando en el desarrollo del CRUD, implementando las funciones para los botones y las validaciones de datos. Además, están 
-  manejando la lógica de las ventanas y el redireccionamiento entre ellas.
+1. Back-end: El equipo está trabajando en el desarrollo del CRUD, implementando las funciones para los botones y las validaciones de datos. Además, están 
+manejando la lógica de las ventanas y el redireccionamiento entre ellas.
 
-  Front-end: Se agregaron nuevas interfaces para hacerlas más intuitivas y mejorar la experiencia del usuario. También se añadieron iconos y se 
-  estructuraron bien los formularios.
+2. Front-end: Se agregaron nuevas interfaces para hacerlas más intuitivas y mejorar la experiencia del usuario. También se añadieron iconos y se 
+estructuraron bien los formularios.
 
-  QA: Las pruebas realizadas mostraron que tanto el back-end como el front-end funcionan correctamente. El registro de usuarios y la validación del RUT 
-  fueron exitosos, y la interfaz del front-end resultó fluida.
+3. QA: Las pruebas realizadas mostraron que tanto el back-end como el front-end funcionan correctamente. El registro de usuarios y la validación del RUT 
+fueron exitosos, y la interfaz del front-end resultó fluida.
 
-  Documentación: Hoy se avanzó en el manual de usuario y se registraron los procesos de desarrollo del proyecto hasta el momento. Además, se documentó la 
-  estructura del equipo, que incluye al líder, back-end, front-end y QA.
+4. Documentación: Hoy se avanzó en el manual de usuario y se registraron los procesos de desarrollo del proyecto hasta el momento. Además, se documentó la estructura del equipo, que incluye al líder, back-end, front-end y QA.
 
-  En resumen, el proyecto está avanzando bien en cada área, y todos los equipos están alineados con los objetivos propuestos.
+En resumen, el proyecto está avanzando bien en cada área, y todos los equipos están alineados con los objetivos propuestos.
 
 *Reunión del 24/10/24:
 
