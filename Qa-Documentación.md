@@ -69,3 +69,38 @@ En resumen, aunque la interfaz del front-end es visualmente adecuada y presenta 
 En cuanto al back-end, su estado actual es satisfactorio. Las funciones principales para gestionar los datos funcionan correctamente:
 -	Ingreso de datos: Las funcionalidades para ingresar el correo y la contraseña se comportan de manera correcta. Los datos ingresados desde el front-end se envían al back-end, donde son validados y almacenados sin problemas.
 -	Implementación inicial del CRUD: El equipo ha comenzado a implementar funcionalidades básicas del sistema CRUD (Crear, Leer, Actualizar, Eliminar), aunque solo se han habilitado parcialmente. A pesar de esto, los primeros resultados son positivos, ya que la integración del back-end con el front-end ha sido exitosa en las partes implementadas
+
+## Plan de pruebas: Front-End y Back-End (23/10/2024)
+Objetivo
+El objetivo es avanzar en el desarrollo del back-end y front-end de la aplicación. En cuanto al back-end, se implementó la funcionalidad de registro de usuarios a través del RUT (Rol Único Tributario), con una validación adecuada que incluye el formato completo del RUT, verificando correctamente el dígito verificador, incluyendo el guion y la letra ' K'cuando corresponde.
+
+El front-end debe ser visualmente coherente y ofrecer una experiencia de usuario fluida, con todos los elementos interactivos operando correctamente.
+El backend debe asegurar el correcto procesamiento y almacenamiento de datos, permitiendo el exitoso registro de usuarios con validaciones exhaustivas del RUT.
+En resumen, el objetivo es que ambas partes del sistema sean robustas tanto a nivel visual como a nivel de código, garantizando la funcionalidad total del registro de usuarios y su validación.
+
+## Tabla De Las Tareas De Front-End
+| Identificación del caso | Componentes        | Descripción                                                  | Entradas                       | Resultados Esperados                                                         |
+|-------------------------|--------------------|-------------------------------------------------------------|--------------------------------|-----------------------------------------------------------------------------|
+| 01                      | Iconos y Gráficos  | Verifique que los iconos y fondo se visualicen correctamente | Cargar la aplicación y verificar la visualización | Los iconos y el fondo se muestran correctamente sin ningún error             |
+| 02                      | Formulación de Entrada | Comprobación de que los formularios permiten el ingreso de todos los datos | Llenar los formularios         | Los formularios aceptan datos en los campos correspondientes                  |
+
+## Tabla De Las Tareas De Back-End
+| Identificación del caso | Componentes             | Descripción                                                 | Entradas                                        | Resultados Esperados                                                            |
+|-------------------------|-------------------------|------------------------------------------------------------|-------------------------------------------------|---------------------------------------------------------------------------------|
+| 01                      | Registro de usuarios     | Implementación del registro de usuarios con validación del RUT | Ingreso de RUT, correo, contraseña, nombre, etc. | Los usuarios se pueden registrar con sus datos personales de manera correcta    |
+| 02                      | Validación Del RUT      | Verificación de que el RUT sea válido según el formato chileno | Ingreso del RUT con un formato correcto         | El sistema acepta solo los RUT válidos                                         |
+
+## Ejecución de Pruebas Front-End
+| Identificación del caso | Función del back-end | Resultado  | Descripción del defecto (si aplica)                           |
+|-------------------------|---------------------|------------|--------------------------------------------------------------|
+| 01                      | Iconos y Gráficos   | Aprobado   | Al momento de inicializar la aplicación se puede visualizar a la perfección. |
+| 02                      | Formulación de Entrada| Aprobado   | Al momento de ingresar a algún formulario se visualiza a la perfección.      |
+
+## Ejecución de Pruebas Back-End
+| Identificación del caso | Ejecución de la prueba                                                | Resultado  | Descripción                                              |
+|-------------------------|-----------------------------------------------------------------------|------------|--------------------------------------------------------|
+| 01                      | Se realizó la prueba de registro de usuario, se ingresan datos válidos tales como el RUT, correo, nombre, etc. | Aprobado   | Los usuarios se pueden registrar a la perfección.     |
+| 02                      | Se verificó que el sistema validara correctamente el formato del RUT, ingresando RUT válidos y el formato con el “-K”. | Aprobado   | El sistema verifica correctamente que el RUT sea válido. |
+
+## Observaciones generales
+Se han detectado buenos avances, tanto en el front-end como en el back-end. Por parte del front-end, no hay ningún inconveniente, todas las tareas funcionaban a la perfección.
