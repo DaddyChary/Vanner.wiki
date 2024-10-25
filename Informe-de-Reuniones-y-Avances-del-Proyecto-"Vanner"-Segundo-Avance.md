@@ -30,7 +30,7 @@ funcionalidad general del sistema.
 documentando la información que comparten los equipos de back-end, front-end, QA y nuestro lider.
 
 Reunión del 23/10/24:
-* Hoy comenzamos la reunión en Discord con nuestro líder, quien nos explicó las tareas que debíamos avanzar en las áreas de back-end, front-end, QA y documentación. Después de recibir las indicaciones, hablé con los distintos equipos para actualizarme sobre el progreso:
+* Hoy comenzamos la reunión en Discord con nuestro equipo y líder, quien nos explicó las tareas que debíamos avanzar en las áreas de back-end, front-end, QA y documentación. Después de recibir las indicaciones, hablé con los distintos equipos para actualizarme sobre el progreso:
 
 1. Back-end: El equipo está trabajando en el desarrollo del CRUD, implementando las funciones para los botones y las validaciones de datos. Además, están 
 manejando la lógica de las ventanas y el redireccionamiento entre ellas.
@@ -41,12 +41,22 @@ estructuraron bien los formularios.
 3. QA: Las pruebas realizadas mostraron que tanto el back-end como el front-end funcionan correctamente. El registro de usuarios y la validación del RUT 
 fueron exitosos, y la interfaz del front-end resultó fluida.
 
-4. Documentación: Hoy se avanzó en el manual de usuario y se registraron los procesos de desarrollo del proyecto hasta el momento. Además, se documentó la estructura del equipo, que incluye al líder, back-end, front-end y QA.
+4. Documentación: Hoy se avanzó en el manual de usuario y se registraron los procesos de desarrollo del proyecto hasta el momento. Además, se documentó la informacion del equipo, que incluye al líder, back-end, front-end y QA.
 
 En resumen, el proyecto está avanzando bien en cada área, y todos los equipos están alineados con los objetivos propuestos.
 
 *Reunión del 24/10/24:
+* En esta junta hicimos la reunión en Discord con nuestro Equipo y lider, empezamos con explicar los puntos finales para realizar los ultimos cambios a los avances para la segunda entrega del proyecto "Vanner" en Android studio, hablé con los distintos equipos para documentar todo su progreso:
 
+1. Back-end:
+
+2. Front-end:
+
+3. QA:
+
+4. Documentación: Hoy termine se termino el manual de usuario y se registraron todos los progresos de desarrollo del proyecto "Vanner". Además, se documentó ultima informacion para la segunda entrega, la cual incluye informacion completa del back-end, front-end, QA y documentacion.
+
+En esta ocasion el proyecto está avanzando en cada área de la forma mas rapida posible para hacer la segunda entrega del proyecto "Vanner", y todos los equipos están concentrados en terminar sus trabajos para entregar la version hacia el cliente.
 
 El equipo ha iniciado el segundo avance con entusiasmo y compromiso, con la meta de ofrecer al cliente una solución acorde a sus expectativas para el 25/10/24.
 ![image](https://github.com/user-attachments/assets/8068d6bb-4b47-4867-a08e-271ef6c71cf9)
