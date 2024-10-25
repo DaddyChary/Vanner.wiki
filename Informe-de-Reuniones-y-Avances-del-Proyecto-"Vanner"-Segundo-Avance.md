@@ -5,7 +5,7 @@ Fecha: 21/10/24 - 24/10/24
 2. Detalle de Reuniones
 Reunión del 21/10/24:
 * En esta sesión, nuestro líder presentó la nueva información y los requisitos específicos proporcionados por el cliente para el proyecto "Vanner". El objetivo de este proyecto es desarrollar una aplicación Android según las expectativas del cliente. La fecha de entrega del siguiente avance se estableció para el 25/10/24, y desde este día iniciamos oficialmente con el segundo avance, dado que la entrega anterior se realizó el 18/10/24. Con este plan, nuestro equipo espera cumplir con el objetivo de completar la entrega y garantizar la satisfacción del cliente.
-
+#
 Reunión del 22/10/24:
 * Hoy, nuestro líder asignó las tareas correspondientes para cada área del proyecto, incluyendo el back-end, front-end, QA, y documentación. Con estas asignaciones, comenzamos a trabajar en los avances que se mostrarán al cliente en la reunión programada para el 25/10/24. Durante la sesión, tuve la oportunidad de interactuar con los diferentes miembros del equipo:
 
@@ -28,7 +28,7 @@ funcionalidad general del sistema.
 
 4. Documentador: Estoy elaborando los manuales de usuario, registrando los procesos de desarrollo y las decisiones clave del proyecto, también estoy 
 documentando la información que comparten los equipos de back-end, front-end, QA y nuestro lider.
-
+#
 Reunión del 23/10/24:
 * Hoy comenzamos la reunión en Discord con nuestro equipo y líder, quien nos explicó las tareas que debíamos avanzar en las áreas de back-end, front-end, QA y documentación. Después de recibir las indicaciones, hablé con los distintos equipos para actualizarme sobre el progreso:
 
@@ -44,8 +44,8 @@ fueron exitosos, y la interfaz del front-end resultó fluida.
 4. Documentación: Hoy se avanzó en el manual de usuario y se registraron los procesos de desarrollo del proyecto hasta el momento. Además, se documentó la informacion del equipo, que incluye al líder, back-end, front-end y QA.
 
 En resumen, el proyecto está avanzando bien en cada área, y todos los equipos están alineados con los objetivos propuestos.
-
-*Reunión del 24/10/24:
+#
+Reunión del 24/10/24:
 * En esta junta hicimos la reunión en Discord con nuestro Equipo y lider, empezamos con explicar los puntos finales para realizar los ultimos cambios a los avances para la segunda entrega del proyecto "Vanner" en Android studio, hablé con los distintos equipos para documentar todo su progreso:
 
 1. Back-end: Se nos informa que está completando sus tareas, quedando pendiente la lógica y el manejo de ventanas en administración, así como algunos detalles. Además, explica que ha terminado la mayoría de sus trabajos y que su último aporte al proyecto de esta semana está en progreso.
