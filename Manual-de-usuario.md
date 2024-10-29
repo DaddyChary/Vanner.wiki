@@ -100,41 +100,41 @@ Este avance nos acerca mucho al prototipo final de la app. Ya tenemos las funcio
 ### 6. Funcionalidades
 Paso a paso de las funcionalidades principales:
 CRUD (Crear, Leer, Actualizar, Eliminar datos):
-Crear datos:
+1. Crear datos:
 Cuando un usuario se registra en la app, tiene que completar un formulario de registro. En la pantalla de registro, hay campos para el nombre, correo, contraseña, etc. Una vez que presiona "Registrar", el sistema crea una cuenta en la base de datos usando el código en Registro.java. Básicamente, estamos mandando esos datos al backend para que se guarden.
-Leer datos:
+2. Leer datos:
 Cuando el usuario va a su perfil, se cargan los datos que ya registró. El código de la actividad Perfilusuario.java se encarga de conectarse a la base de datos, traer los datos del usuario y mostrarlos en la pantalla. Es como cuando abres Facebook y ves tu información.
-Actualizar datos:
+3. Actualizar datos:
 Si el usuario quiere cambiar algo, como su foto o nombre, puede hacerlo en la misma pantalla de perfil. Cuando presiona "Guardar", el código toma los nuevos datos y los actualiza en la base de datos.
-Eliminar datos:
+4. Eliminar datos:
 Si el usuario decide eliminar su cuenta, simplemente selecciona esa opción en la configuración, y el código de MainActivity.java borra su información de la base de datos. Es como borrar tu cuenta de Instagram.
-Búsquedas:
+5. Búsquedas:
 La app también tiene una función para buscar otros usuarios o información. El usuario ingresa lo que quiere buscar en la pantalla de búsqueda, y el código se encarga de hacer una consulta en la base de datos y mostrar los resultados.
 
-Acceder a configuraciones y preferencias:
+6. Acceder a configuraciones y preferencias:
 En la pantalla de configuración, el usuario puede ajustar cosas como el tema oscuro, notificaciones, o cambiar su contraseña. Todo eso lo manejamos en archivos XML para el diseño y en el código Java para aplicar los cambios.
 #
 ### 7. Resolución de Problemas Comunes
-Preguntas frecuentes (FAQ):
-¿Cómo restablezco mi contraseña?
-Si olvidas tu contraseña, simplemente vas a la pantalla de "Olvidar contraseña", donde ingresas tu correo y recibes un enlace para cambiarla.
-¿Qué hago si la app no se abre?
-Primero asegúrate de tener la última versión desde la Play Store. Si aún no funciona, prueba limpiar el caché de la app o reinstalarla. ¡A veces esas cosas funcionan!
-¿Qué pasa si la app se cierra de repente?
-Puede ser un problema de memoria o un bug. Reinicia el teléfono y vuelve a intentarlo. Si sigue pasando, reporta el error con una captura de pantalla.
-Solución de errores comunes:
-Error al iniciar sesión:
+*  Preguntas frecuentes (FAQ):
+1. ¿Cómo restablezco mi contraseña?
+* Si olvidas tu contraseña, simplemente vas a la pantalla de "Olvidar contraseña", donde ingresas tu correo y recibes un enlace para cambiarla.
+2. ¿Qué hago si la app no se abre?
+* Primero asegúrate de tener la última versión desde la Play Store. Si aún no funciona, prueba limpiar el caché de la app o reinstalarla. ¡A veces esas cosas funcionan!
+3. ¿Qué pasa si la app se cierra de repente?
+* Puede ser un problema de memoria o un bug. Reinicia el teléfono y vuelve a intentarlo. Si sigue pasando, reporta el error con una captura de pantalla.
+4. Solución de errores comunes:
+* Error al iniciar sesión:
 Asegúrate de escribir bien tu correo y contraseña. Si los has olvidado, usa la opción de "Olvidar contraseña".
-La pantalla de perfil no carga:
+* La pantalla de perfil no carga:
 Verifica que tienes buena conexión a internet. A veces la falta de conexión hace que la app no pueda cargar los datos del servidor.
-Problemas de sincronización:
+* Problemas de sincronización:
 Asegúrate de que la app tenga los permisos correctos para acceder a internet o almacenamiento.
 #
 ### 8. Mantenimiento y Actualizaciones
-Cómo mantener la aplicación actualizada:
-Las actualizaciones normalmente se descargan automáticamente desde la Play Store, pero si prefieres hacerlo manualmente, puedes verificar si hay nuevas versiones disponibles en la Play Store.
-Proceso para realizar backups (si aplica):
-Si la app maneja información importante, como documentos o listas, sería útil que los usuarios puedan hacer un backup. Esto se podría implementar de varias formas, como un backup en la nube o la opción de exportar datos a un archivo en el dispositivo.
+1. Cómo mantener la aplicación actualizada:
+* Las actualizaciones normalmente se descargan automáticamente desde la Play Store, pero si prefieres hacerlo manualmente, puedes verificar si hay nuevas versiones disponibles en la Play Store.
+2. Proceso para realizar backups (si aplica):
+* Si la app maneja información importante, como documentos o listas, sería útil que los usuarios puedan hacer un backup. Esto se podría implementar de varias formas, como un backup en la nube o la opción de exportar datos a un archivo en el dispositivo.
 Esto es básicamente una versión más amigable de la documentación. 
 #
 ### 9. Soporte Técnico
@@ -145,9 +145,11 @@ Esto es básicamente una versión más amigable de la documentación.
    - Número de teléfono “+56934347867 o 600 9144 967”.
 #
 ### 10.Conclusion
-Este Manual de Usuario de Vanner está pensado para hacerte la vida más fácil al usar la app. Básicamente, te guía desde cómo instalar la app hasta cómo sacarle el máximo provecho. Te explica cosas como crear tu cuenta, buscar personas, y chatear con ellas cuando hagan "match".
-Lo primero que necesitas es asegurarte de que tu teléfono tiene los requisitos mínimos (como Android 8.0 y 2 GB de RAM), luego sigues los pasos para instalar el APK si es que no la descargas directamente de la Play Store. El manual también te muestra cómo navegar por la app, desde el registro hasta personalizar tu perfil.
-Además, si algo sale mal, el manual incluye soluciones rápidas para problemas comunes como si la app no carga bien o si olvidaste tu contraseña. También tiene una sección sobre cómo mantener la app actualizada para que funcione de la mejor manera posible.
+* Este Manual de Usuario de Vanner está pensado para hacerte la vida más fácil al usar la app. Básicamente, te guía desde cómo instalar la app hasta cómo sacarle el máximo provecho. Te explica cosas como crear tu cuenta, buscar personas, y chatear con ellas cuando hagan "match".
+
+* Lo primero que necesitas es asegurarte de que tu teléfono tiene los requisitos mínimos (como Android 8.0 y 2 GB de RAM), luego sigues los pasos para instalar el APK si es que no la descargas directamente de la Play Store. El manual también te muestra cómo navegar por la app, desde el registro hasta personalizar tu perfil.
+
+* Además, si algo sale mal, el manual incluye soluciones rápidas para problemas comunes como si la app no carga bien o si olvidaste tu contraseña. También tiene una sección sobre cómo mantener la app actualizada para que funcione de la mejor manera posible.
 Por último, si falla, el manual te dice cómo contactar al soporte técnico para que puedas resolver cualquier duda o inconveniente. Es un manual sencillo, práctico y directo, pensado para que cualquier usuario (sin importar el nivel técnico) pueda usar la app sin problemas.
 
 
