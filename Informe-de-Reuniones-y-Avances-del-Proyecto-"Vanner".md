@@ -111,6 +111,6 @@ Reunión del 28/10/2024 - Proyecto "Vanner"
 
 2. Back-End: El equipo de back-end también va contra el tiempo y necesita implementar la lógica de la aplicación. Todas las áreas están trabajando con plazos muy ajustados, lo cual podría afectar la entrega si no logramos coordinar mejor el trabajo.
 
-3. QA (Control de Calidad): *QA está haciendo pruebas continuas para encontrar y corregir errores. Cada vez que se publica una nueva versión, revisan y envían un reporte con los ajustes necesarios para asegurarse de que el proyecto avance en buenas condiciones.
+3. QA (Control de Calidad): QA está haciendo pruebas continuas para encontrar y corregir errores. Cada vez que se publica una nueva versión, revisan y envían un reporte con los ajustes necesarios para asegurarse de que el proyecto avance en buenas condiciones.
 
 4. Documentación: Se están registrando los detalles de cada reunión y se añaden comentarios al código en un documento, con el fin de que quede claro qué se ha hecho y cómo funciona cada parte del proyecto.
