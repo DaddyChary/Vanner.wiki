@@ -24,11 +24,11 @@ Back-end: Se examinó el avance de las funciones y conexión a base de datos par
 
 * 17/10/24 - 19:30 horas: Se realizó una reunión y completamos los últimos cambios
 
-QA (Antonio Verdugo) - Última actividad: 17/10/2024 Se realizaron modificaciones en la aplicación. Se habilitó el ingreso de correo y contraseña para el registro, y el login funciona correctamente. Sin embargo, la ventana de creación de perfil presenta problemas de visualización y funcionalidad, como campos de texto juntos y botones que no operan. Además, la recuperación de contraseña aún requiere ajustes en su funcionalidad.
+1. QA (Antonio Verdugo) - Última actividad: 17/10/2024 Se realizaron modificaciones en la aplicación. Se habilitó el ingreso de correo y contraseña para el registro, y el login funciona correctamente. Sin embargo, la ventana de creación de perfil presenta problemas de visualización y funcionalidad, como campos de texto juntos y botones que no operan. Además, la recuperación de contraseña aún requiere ajustes en su funcionalidad.
 
-Back-End (Leonardo Miranda) - Última actividad: 17/10/2024 Entre los días 16 y 17 de octubre de 2024, se integró Firebase Authentication a la aplicación Android mediante Android Studio y Java. Esto incluyó la configuración de Firebase, integración en el entorno de desarrollo, y pruebas exhaustivas para asegurar que el registro y autenticación de usuarios funcione sin errores. El sistema permite un registro seguro de usuarios, y la interfaz se ajusta según el estado de la autenticación.
+2. Back-End (Leonardo Miranda) - Última actividad: 17/10/2024 Entre los días 16 y 17 de octubre de 2024, se integró Firebase Authentication a la aplicación Android mediante Android Studio y Java. Esto incluyó la configuración de Firebase, integración en el entorno de desarrollo, y pruebas exhaustivas para asegurar que el registro y autenticación de usuarios funcione sin errores. El sistema permite un registro seguro de usuarios, y la interfaz se ajusta según el estado de la autenticación.
 
-Front-End (Luis Tobar) - Última actividad: 17/10/2024 La mayoría de los cambios en el front-end se realizaron entre el 4 y el 17 de octubre de 2024. Se diseñó la interfaz del perfil de usuario, incluyendo la creación del archivo perfilusuario.xml y la integración de botones para editar, eliminar, guardar, regresar y salir. Además, se añadieron campos de texto y opciones para la selección del tipo de cliente y especialización. El diseño visual está listo, pero depende del progreso del back-end para completar las funcionalidades.
+3. Front-End (Luis Tobar) - Última actividad: 17/10/2024 La mayoría de los cambios en el front-end se realizaron entre el 4 y el 17 de octubre de 2024. Se diseñó la interfaz del perfil de usuario, incluyendo la creación del archivo perfilusuario.xml y la integración de botones para editar, eliminar, guardar, regresar y salir. Además, se añadieron campos de texto y opciones para la selección del tipo de cliente y especialización. El diseño visual está listo, pero depende del progreso del back-end para completar las funcionalidades.
 
 3. Requerimientos Técnicos y Avances
 Implementación de Firebase: Configuración de la base de datos y autenticación a través de servicios de Google. Integración del SDK de Firebase y adaptación del sistema de login a través de métodos de validación en el entorno Android.
@@ -107,10 +107,10 @@ Reunión del 28/10/2024 - Proyecto "Vanner"
 
 * Líder de Proyecto: Hoy, el líder mencionó que estamos muy ajustados con el tiempo para completar el proyecto "Vanner," y si no logramos organizarnos mejor, podríamos enfrentarnos a retrasos en la entrega final.
 
-Front-End: *El equipo de front-end tiene varias tareas pendientes: ajustar los colores de algunos textos, añadir nuevas ventanas con sus respectivos botones y títulos, y mostrar ejemplos en los campos de texto, como “Ejemplo: [correo@gmail.com](mailto:correo@gmail.com)” en el campo de correo, para guiar al usuario. Cuando terminen, harán push de los avances a GitHub para que el equipo de back-end pueda seguir adelante.
+1. Front-End: *El equipo de front-end tiene varias tareas pendientes: ajustar los colores de algunos textos, añadir nuevas ventanas con sus respectivos botones y títulos, y mostrar ejemplos en los campos de texto, como “Ejemplo: [correo@gmail.com](mailto:correo@gmail.com)” en el campo de correo, para guiar al usuario. Cuando terminen, harán push de los avances a GitHub para que el equipo de back-end pueda seguir adelante.
 
-Back-End: *El equipo de back-end también va contra el tiempo y necesita implementar la lógica de la aplicación. Todas las áreas están trabajando con plazos muy ajustados, lo cual podría afectar la entrega si no logramos coordinar mejor el trabajo.
+2. Back-End: *El equipo de back-end también va contra el tiempo y necesita implementar la lógica de la aplicación. Todas las áreas están trabajando con plazos muy ajustados, lo cual podría afectar la entrega si no logramos coordinar mejor el trabajo.
 
-QA (Control de Calidad): *QA está haciendo pruebas continuas para encontrar y corregir errores. Cada vez que se publica una nueva versión, revisan y envían un reporte con los ajustes necesarios para asegurarse de que el proyecto avance en buenas condiciones.
+3. QA (Control de Calidad): *QA está haciendo pruebas continuas para encontrar y corregir errores. Cada vez que se publica una nueva versión, revisan y envían un reporte con los ajustes necesarios para asegurarse de que el proyecto avance en buenas condiciones.
 
-Documentación: *Se están registrando los detalles de cada reunión y se añaden comentarios al código en un documento, con el fin de que quede claro qué se ha hecho y cómo funciona cada parte del proyecto.
+4. Documentación: *Se están registrando los detalles de cada reunión y se añaden comentarios al código en un documento, con el fin de que quede claro qué se ha hecho y cómo funciona cada parte del proyecto.
