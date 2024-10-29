@@ -114,3 +114,15 @@ Reunión del 28/10/2024 - Proyecto "Vanner"
 3. QA (Control de Calidad): QA está haciendo pruebas continuas para encontrar y corregir errores. Cada vez que se publica una nueva versión, revisan y envían un reporte con los ajustes necesarios para asegurarse de que el proyecto avance en buenas condiciones.
 
 4. Documentación: Se están registrando los detalles de cada reunión y se añaden comentarios al código en un documento, con el fin de que quede claro qué se ha hecho y cómo funciona cada parte del proyecto.
+
+* Reunión del 29/10/2024: Avances del Proyecto
+Durante la reunión de hoy, nuestro líder revisó el progreso del equipo, solicitando actualizaciones de cada área: front-end, back-end, QA y documentación. Aquí se detalla el estado actual de cada uno:
+
+1. Front-End
+Avances y Mejoras en la Experiencia del Usuario: El equipo de front-end reporta buen progreso. Actualmente, están desarrollando nuevos campos para capturar la información del usuario de forma intuitiva. Además, se están implementando mejoras visuales, tales como una paleta de colores optimizada y un fondo de ventanas amigable que busca ofrecer una experiencia cómoda y agradable al usuario. Esto es especialmente importante para mejorar la usabilidad de la aplicación en su versión final para Android.
+2. Back-End
+CRUD y Lógica de la Aplicación: En el lado del back-end, el equipo está por finalizar el desarrollo del CRUD (Crear, Leer, Actualizar y Eliminar) en las ventanas diseñadas por el front-end. Esto incluye no solo el manejo de la lógica y la funcionalidad subyacente de la aplicación, sino también el aseguramiento de la estabilidad del código, para que cada función interactúe correctamente con la base de datos y cumpla con los requisitos de rendimiento y confiabilidad.
+3. QA (Calidad y Pruebas)
+Testing y Control de Calidad: El equipo de QA está en proceso de documentar y probar exhaustivamente las funcionalidades implementadas, tanto en el front-end como en el back-end. También están registrando cada error detectado y organizando la información en la wiki, específicamente en la sección de "backlog". Este backlog se actualiza en tiempo real, marcando el estado de cada tarea (en progreso, completada, o pendiente), lo cual permite mantener informado al líder y al equipo sobre cualquier nuevo requerimiento o ajuste pendiente.
+4. Documentación
+Wiki y Manual de Usuario: En la parte de documentación, se está trabajando en la creación de una página en la wiki para detallar cada sección del código del back-end, con comentarios técnicos y explicaciones de funcionalidad. De igual manera, se está documentando cada aspecto del front-end, incluyendo el propósito de los botones y funcionalidades. Además, cada reunión es registrada con los temas discutidos y se está actualizando el manual de usuario para reflejar los cambios recientes en la interfaz y las nuevas funciones en el front-end y back-end.
