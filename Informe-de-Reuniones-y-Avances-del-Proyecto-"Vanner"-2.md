@@ -62,4 +62,15 @@ El equipo ha iniciado el segundo avance con entusiasmo y compromiso, con la meta
 
 ![image](https://github.com/user-attachments/assets/b2d65af6-2e13-4611-8caa-753f0acd77e7)
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+Reunión del 28/10/2024 - Proyecto "Vanner"
 
+Líder de Proyecto: *Hoy, el líder mencionó que estamos muy ajustados con el tiempo para completar el proyecto "Vanner," y si no logramos organizarnos mejor, podríamos enfrentarnos a retrasos en la entrega final.
+
+Front-End: *El equipo de front-end tiene varias tareas pendientes: ajustar los colores de algunos textos, añadir nuevas ventanas con sus respectivos botones y títulos, y mostrar ejemplos en los campos de texto, como “Ejemplo: [correo@gmail.com](mailto:correo@gmail.com)” en el campo de correo, para guiar al usuario. Cuando terminen, harán push de los avances a GitHub para que el equipo de back-end pueda seguir adelante.
+
+Back-End: *El equipo de back-end también va contra el tiempo y necesita implementar la lógica de la aplicación. Todas las áreas están trabajando con plazos muy ajustados, lo cual podría afectar la entrega si no logramos coordinar mejor el trabajo.
+
+QA (Control de Calidad): *QA está haciendo pruebas continuas para encontrar y corregir errores. Cada vez que se publica una nueva versión, revisan y envían un reporte con los ajustes necesarios para asegurarse de que el proyecto avance en buenas condiciones.
+
+Documentación: *Se están registrando los detalles de cada reunión y se añaden comentarios al código en un documento, con el fin de que quede claro qué se ha hecho y cómo funciona cada parte del proyecto.
