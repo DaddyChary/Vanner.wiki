@@ -20,7 +20,7 @@ Fecha: 04/10/24 - 16/10/24 - Proyecto "Vanner"
 
 * 16/10/24 - 19:00 horas: Se realizó una reunión de seguimiento sobre los avances del back-end para revisar el progreso del proyecto "Vanner". Durante la sesión, se abordó el tema sobre el back-end ya que era lo más importante en avanzar el día de hoy:
 
-Back-end: Se examinó el avance de las funciones y conexión a base de datos para recuperar los datos a través del back-end con el front-end, en la reunión sucedieron problemas con recuperar los datos ya que el back-end no podía acceder a guardar la información el problema producido era “Error de autentificación” con firebase y empezamos el proceso de dar solución al problema, lo cual quedo en proceso de solución para el siguiente día.
+1. Back-end: Se examinó el avance de las funciones y conexión a base de datos para recuperar los datos a través del back-end con el front-end, en la reunión sucedieron problemas con recuperar los datos ya que el back-end no podía acceder a guardar la información el problema producido era “Error de autentificación” con firebase y empezamos el proceso de dar solución al problema, lo cual quedo en proceso de solución para el siguiente día.
 
 * 17/10/24 - 19:30 horas: Se realizó una reunión y completamos los últimos cambios
 
