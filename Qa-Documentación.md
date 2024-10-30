@@ -144,3 +144,60 @@ El objetivo de hoy es implementar y completar un módulo de registro de usuarios
 
 ## Observaciones generales
 Se cumplió con la mayoría de las tareas tanto en el front-end como en el back-end. El único detalle a resaltar es que en el back-end el CRUD está en desarrollo.
+
+##Plan de Pruebas: Front-End y Back-End (28/10/2024)
+
+##Tareas Front-End
+| Identificación del caso | Ejecución de prueba | Descripción                                                                                                                      | Resultados Esperados                                     |
+|-------------------------|---------------------|----------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------|
+| 01                      | Botones             | Se necesita que todos los botones cumplan con su funcionamiento, es decir, si hay un botón para volver, debe cumplir esa función | Se espera que los botones cumplan con su funcionalidad  |
+| 02                      | EditText            | Se necesita que todos los EditText sean accesibles y permitan ingresar el campo correspondiente                                 | Se espera que los EditText cumplan con su funcionalidad |
+| 03                      | TextView            | Se necesita que los TextView identifiquen el campo correspondiente de cada EditText y sean visibles para el usuario              | Se espera que los TextView cumplan con su funcionalidad |
+| 04                      | Fondo               | Se necesita que el fondo sea sencillo y llamativo, pero agradable para el usuario                                               | Se espera que el fondo sea llamativo y agradable        |
+| 05                      | Radio Button        | Se necesitan radio buttons que sean visibles y funcionales, permitiendo seleccionar solo un elemento                            | Se espera que los Radio Buttons cumplan su funcionalidad |
+
+##Ejecucion de Tareas Front-End
+| Identificación del caso | Ejecución de prueba | Descripción                                                                                                                      | Resultado |
+|-------------------------|---------------------|----------------------------------------------------------------------------------------------------------------------------------|-----------|
+| 01                      | Botones             | Se necesita que todos los botones cumplan con su funcionamiento, es decir, si hay un botón para volver, debe cumplir esa función | Desarrollo|
+| 02                      | EditText            | Se necesita que todos los EditText sean accesibles y permitan ingresar el campo correspondiente                                 | Aprobado  |
+| 03                      | TextView            | Se necesita que los TextView identifiquen el campo correspondiente de cada EditText y sean visibles para el usuario              | Aprobado  |
+| 04                      | Fondo               | Se necesita que el fondo sea sencillo y llamativo, pero agradable para el usuario                                               | Aprobado  |
+| 05                      | Radio Button        | Se necesitan radio buttons que sean visibles y funcionales, permitiendo seleccionar solo un elemento                            | Desarrollo|
+
+##Tareas Back-End
+| Identificación del caso        | Ejecución de prueba       | Descripción                                                                                                                                                         | Resultados Esperados                                                         |
+|--------------------------------|---------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------|
+| 01                             | Validación de credenciales| Se requiere que el sistema tenga validaciones de credenciales, permitiendo que un usuario o admin ingrese sin errores                                              | Que las validaciones funcionen perfectamente                                |
+| 02                             | Validaciones de botones   | Se requiere la validación de cada botón, asegurando que cumplan su función correspondiente                                                                          | Que los botones cumplan con su función                                      |
+| 03                             | Validaciones de campos de texto | Se requiere que cada campo de texto esté validado, coincida con los datos de Firebase, y que muestre un mensaje si un campo falta o es incorrecto               | Que los EditText coincidan con los datos requeridos y muestren mensajes de error si es necesario |
+| 04                             | Implementación de CRUD    | Se necesita un CRUD completo para el administrador, permitiéndole crear, eliminar, editar y listar elementos, incluyendo usuario, empresa y admin                 | Se requiere un CRUD 100% funcional para el apartado de administrador         |
+
+##Ejecución de tareas back-end
+| Identificación del caso        | Ejecución de prueba       | Descripción                                                                                                                                                         | Resultados       |
+|--------------------------------|---------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|
+| 01                             | Validación de credenciales| Se requiere que el sistema tenga validaciones de credenciales, permitiendo que un usuario o admin ingrese sin errores                                              | Aprobado         |
+| 02                             | Validaciones de botones   | Se requiere la validación de cada botón, asegurando que cumplan su función correspondiente                                                                          | Aprobado         |
+| 03                             | Validaciones de campos de texto | Se requiere que cada campo de texto esté validado, coincida con los datos de Firebase, y que muestre un mensaje si un campo falta o es incorrecto               | Aprobado         |
+| 04                             | Implementación de CRUD    | Se necesita un CRUD completo para el administrador, permitiéndole crear, eliminar, editar y listar elementos, incluyendo usuario, empresa y admin                 | Desarrollo (CRUD en 4 tablas diferentes) |
+
+##Pruebas que se hicieron al proyecto
+Las pruebas que se realizaron fueron las siguientes:
+
+- Login: Se verificó el correcto ingreso de datos con credenciales válidas y el sistema respondió adecuadamente sin errores al presionar repetidamente los botones. Al ingresar credenciales incorrectas, se mostró el mensaje "Credenciales incorrectas", y al dejar los campos de texto vacíos, el sistema solicitó ingresar las credenciales con un mensaje claro. Estas pruebas aseguran la funcionalidad y la usabilidad del sistema de autenticación.
+
+- Registro: Primero se verifico que se pueda ingresar datos correctos y que no sean datos repetidos, y también se probo al momento de cuando presionamos el botón “Registrar” y no hay ningún dato ingresado debería de mandar un mensaje en cual coloque un mensaje donde pida que ingrese las credenciales
+
+- La ventana de admin: si mas bien al momento de ingresar las credenciales en las cuales están validadas y aparecerá una ventana en la cual hay 4 botones que 2 de ellos funcionan a la perfección hay uno que está en desarrollo. 
+
+Ventanas:
+- Ventana crear:  La ventana interactúa bien con lo que viene siendo el usuario, es decir tanto los EditText, TextView, RadioButton, y botones, tiene una buena respuesta y funciona a la perfección.
+- Ventana Editar: si mas bien nos deja acceder a la ventana, pero la ventana de momento está en desarrollo.
+- Ventana eliminar: en desarrollo.
+- Ventana ver usuarios: en desarrollo
+
+- Ventana perfil usuario: si mas bien se hicieron las pruebas correspondientes en las cuales, fueron verificación de EditText en los cales si registraron los datos solicitados, y los textView se visualizan bien a los ojos de cualquier usuario, los botones también se implementan bien a la perfección, aunque hay algunos detalles (que hay algunos botones que no tiene funcionamiento, pero si están ahí presente) pero aun así con esos errores esta todo en desarrollo.
+
+- Observaciones: Si más bien las observaciones más notorias en el cual se cambio el fondo de la aplicación, lo decidimos cambiar para que allá un mejor contraste con los EditText, TextView, Buttons, etc. Este cambio nos ayudó para que la aplicación fuera mas sencilla para los ojos de usuario, también se implemento un logo en el cual fue hecho con la ayuda de IA, hay algunas ventanas en las cuales nos faltaría algunos botones para volver, también se implementaron algunos detalles en los EditText como algunos textos que tiene las páginas web que tienen letras al fondo y pones “Ejemplo RUT: 12345678-9”, eso por parte del front-end
+
+Ahora algunas observaciones para el back-end, hay un CRUD ya funcional, ahora el CRUD de administrador si más bien podemos crear, editar, nos faltarían algunos detalles del apartado de eliminar, si mas bien solo nos faltaría el eliminar la foto de perfil de algunas credenciales, que eso estaría en desarrollo, si más bien son algunos detalles de que faltarían que están en desarrollo.
