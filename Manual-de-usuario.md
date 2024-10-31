@@ -63,27 +63,29 @@ Primeros pasos: configuración inicial (registro de usuario, inicio de sesión, 
 Pantalla de Inicio de la Aplicación
 Esta es la primera pantalla que aparece cuando abrimos la app. Desde acá, el usuario tiene dos opciones principales: Iniciar Sesión o Registrar Usuario. La interfaz es bastante sencilla y fácil de usar, permitiendo que el usuario elija entre ingresar con sus credenciales o crear una nueva cuenta desde cero.
 
-![image](https://github.com/user-attachments/assets/f7db959c-9bca-4b0e-8bcb-501cfbdc5c9d)
+![Iniciar sesion y registrarse](https://github.com/user-attachments/assets/19644b3c-7d21-4094-b95f-866dbf2ff55d)
+
 #
 Pantalla de Registro de Usuario
 En esta pantalla, el usuario ingresa sus datos para registrarse. Normalmente, se piden cosas como nombre, correo electrónico, y contraseña. También hay un botón para regresar a la pantalla anterior si el usuario se equivoca o cambia de opinión. Esto da más flexibilidad a la hora de completar el registro.
 
-![image](https://github.com/user-attachments/assets/969a282b-2a25-4afd-be29-2137df1f4860)
+![registrodeusuarios](https://github.com/user-attachments/assets/447c6b39-e05a-4046-a38a-01521c82ea6a)
+
 #
 Pantalla de Inicio de Sesión (Login)
 Cuando ya se tiene una cuenta, el usuario accede a esta pantalla para ingresar con su correo o nombre de usuario y contraseña. Además, hay un enlace para aquellos que olvidaron su contraseña, que los lleva a una opción de recuperación. 
 
-![image](https://github.com/user-attachments/assets/cbbf3f70-4c4c-4512-927d-6a5b2c1ab123)
+![Iniciarsesion](https://github.com/user-attachments/assets/8d17187e-7fcc-4979-9113-d778abd71e37)
 #
 Pantalla de Recuperación de Contraseña
 Si el usuario no recuerda su contraseña, esta pantalla le permitirá solicitar un restablecimiento. Generalmente, se pide el correo electrónico registrado, y luego la aplicación envía un email con los pasos para recuperar el acceso a la cuenta. 
 
-![image](https://github.com/user-attachments/assets/ba93114a-a00c-432b-afe8-35d4cbc0f6aa)
+![Recuperarpassolviada](https://github.com/user-attachments/assets/0a1935df-6c72-4cd7-b9d1-07883b6042e1)
 #
 Pantalla de Configuración de Perfil
 Después de iniciar sesión correctamente, se redirige al usuario a esta pantalla donde puede añadir o actualizar la información de su perfil. Aquí, se pueden incluir más datos personales como biografía, gustos o cualquier otra información que sea relevante para que otros usuarios conozcan más sobre esa persona.
 
-![image](https://github.com/user-attachments/assets/53c4550a-869d-4b99-b42a-1f3e7844a921)
+![perfilusuario](https://github.com/user-attachments/assets/97fcba04-10b1-40a9-828b-87ea33b4a054)
 #
 Pantalla de Perfiles
 Esta es la ventana donde el usuario puede ver los perfiles de otras personas. También hay una opción para aceptar o rechazar a otros usuarios. Si ambos se aceptan, entonces se crea un "match", lo que les permite empezar a conversar.
