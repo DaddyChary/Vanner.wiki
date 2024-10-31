@@ -90,12 +90,50 @@ Después de iniciar sesión correctamente, se redirige al usuario a esta pantall
 Pantalla de Perfiles
 Esta es la ventana donde el usuario puede ver los perfiles de otras personas. También hay una opción para aceptar o rechazar a otros usuarios. Si ambos se aceptan, entonces se crea un "match", lo que les permite empezar a conversar.
 
-![image](https://github.com/user-attachments/assets/bab386bd-7852-40c9-9c67-5012c6e9e49c)
+![PerfildeMatch](https://github.com/user-attachments/assets/fcd94fdd-c737-44b1-93fe-92d3bef14977)
 #
 Pantalla de Mensajes
 Por último, tenemos la pantalla de chat. Aquí es donde los usuarios que hicieron "match" pueden enviarse mensajes y empezar a interactuar entre sí. La interfaz es sencilla y está diseñada para que la comunicación sea fácil y directa.
 
-![image](https://github.com/user-attachments/assets/27569606-7f3f-48bf-bd00-53caf4aab5a5)
+![Ventanademensajes](https://github.com/user-attachments/assets/af0d1d7d-3053-440e-b73d-7c58ce231c80)
+
+
+#
+Ver perfiles de usuario.
+
+![verusuarios](https://github.com/user-attachments/assets/1221715f-9fe8-450f-a080-7b86c2f42dbd)
+
+#
+Cuentas de administrador(CRUD).
+
+![Administrador](https://github.com/user-attachments/assets/f832fb54-8118-4686-87df-2345f7b21922)
+
+#
+Crear usuario administrador.
+
+![Crearusuarioadministrador](https://github.com/user-attachments/assets/96c61514-3c66-433b-959d-df870c0d1c1f)
+
+#
+Editar administrador.
+
+![Editaradministrador](https://github.com/user-attachments/assets/2761a9ff-041e-461d-823a-b4f448f959b4)
+
+
+#
+Eliminar administrador.
+
+![Eliminaradministrador](https://github.com/user-attachments/assets/489777b2-39f2-4470-846e-82e22ec9c94b)
+
+#
+Iniciar sesion empresas.
+
+![Iniciarsesionempresa](https://github.com/user-attachments/assets/35218b4c-5a71-4144-b8ac-720b5dc73dca)
+
+#
+Perfil Empresas.
+
+![perfilempresa](https://github.com/user-attachments/assets/80749a97-fcac-4ecf-ab2f-f323ae53be25)
+
 
 Este avance nos acerca mucho al prototipo final de la app. Ya tenemos las funciones clave como el registro, inicio de sesión, perfiles y mensajería en marcha, lo que nos da una base sólida. A partir de aquí, podemos enfocarnos en pulir detalles y hacer que la experiencia para los usuarios sea más fluida y agradable, avanzando paso a paso hacia la versión final que todos queremos ver.
 #
