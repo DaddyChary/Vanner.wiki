@@ -201,3 +201,49 @@ Ventanas:
 - Observaciones: Si más bien las observaciones más notorias en el cual se cambio el fondo de la aplicación, lo decidimos cambiar para que allá un mejor contraste con los EditText, TextView, Buttons, etc. Este cambio nos ayudó para que la aplicación fuera mas sencilla para los ojos de usuario, también se implemento un logo en el cual fue hecho con la ayuda de IA, hay algunas ventanas en las cuales nos faltaría algunos botones para volver, también se implementaron algunos detalles en los EditText como algunos textos que tiene las páginas web que tienen letras al fondo y pones “Ejemplo RUT: 12345678-9”, eso por parte del front-end
 
 Ahora algunas observaciones para el back-end, hay un CRUD ya funcional, ahora el CRUD de administrador si más bien podemos crear, editar, nos faltarían algunos detalles del apartado de eliminar, si mas bien solo nos faltaría el eliminar la foto de perfil de algunas credenciales, que eso estaría en desarrollo, si más bien son algunos detalles de que faltarían que están en desarrollo.
+
+## Plan de Pruebas: Front-End y Back-End (29/10/2024)
+
+# Tareas para el Front-End
+
+| Identificación del Caso | Ejecución de Prueba                         | Descripción                                                                                  | Resultados Esperados                                                   |
+|-------------------------|---------------------------------------------|----------------------------------------------------------------------------------------------|------------------------------------------------------------------------|
+| 01                      | Modificaciones del modo admin               | Se requieren algunas modificaciones en el front-end, ya que algunos componentes no deberían estar en ciertas ventanas, o faltan otros como RadioButtons. | Se necesita corrección de esos componentes en esta pestaña.            |
+| 02                      | Integración de tablas                       | Se requiere una integración de tablas para el apartado de administrador.                     | Se necesita integración de tablas para que el back-end pueda cargar datos de clientes o administradores. |
+
+# Ejecución de Tareas Front-End
+
+| Identificación del Caso | Ejecución de Prueba                         | Descripción                                                                                  | Resultados                                                           |
+|-------------------------|---------------------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------------------|
+| 01                      | Modificaciones del modo admin               | Se requieren algunas modificaciones en el front-end, ya que algunos componentes no deberían estar en ciertas ventanas, o faltan otros como RadioButtons. | Aprobado                                                             |
+| 02                      | Integración de tablas                       | Se requiere una integración de tablas para el apartado de administrador.                     | Aprobado                                                             |
+
+# Tareas para el Back-End
+
+| Identificación del Caso      | Ejecución de Prueba                                            | Descripción                                                                | Resultados Esperados                                               |
+|------------------------------|-----------------------------------------------------------------|---------------------------------------------------------------------------|--------------------------------------------------------------------|
+| 01                           | Implementación de CRUD administrador                           | Se requiere un CRUD para el apartado de administrador que pueda realizar todas sus funcionalidades. | Se necesita una implementación de un CRUD para el administrador.   |
+| 02                           | Implementación con las nuevas ventanas de administrador        | Se requiere que el back-end esté bien integrado con el front-end.          | Se necesita que las nuevas ventanas tengan una buena interacción con el back-end. |
+
+# Ejecución de Tareas Back-End
+
+| Identificación del Caso      | Ejecución de Prueba                                            | Descripción                                                                | Resultados                  |
+|------------------------------|-----------------------------------------------------------------|---------------------------------------------------------------------------|-----------------------------|
+| 01                           | Implementación de CRUD administrador                           | Se requiere un CRUD para el apartado de administrador que pueda realizar todas sus funcionalidades. | En Desarrollo               |
+| 02                           | Implementación con las nuevas ventanas de administrador        | Se requiere que el back-end esté bien integrado con el front-end.          | En Desarrollo               |
+
+## Pruebas que se Realizaron:
+Bueno ahora solo se implementarán pruebas en el modo administrador, si mas bien el login ya verifica las credenciales a la perfección, ahora en el apartado de administrador lo primero que veremos serán 4 botones que nos guiaran a distintas ventanas, estas son:
+- Ventana de crear: si mas bien en esta ventana tendríamos que crear un usuario, ahora al momento de presionar el botón de crear cuenta, nos devuelve a la ventana anterior los RadioButtons, están en funcionamiento, pero faltaría que solo se seleccione 1 solamente.
+
+- Ventana de Editar: bien la interacción con el front-end y back-end son perfectas, ahora lo que esta en la ventana son varios EdtitText, botones, TextView, radiobuttons, y una tabla abajo, ahora esta ventana hace que al momento de presionar un correo que aparece ene la tabla se llenan los campos, es decir se rellenan los EditText, radiobuttons se llenan con los datos correspondientes y deja editar cualquier dato y aparece un mensaje diciendo que el usuario fue editado a la perfección.
+
+- Ventana Eliminar: en esta ventana si mas bien lo que aparece son 3 botones cada uno cumple una función diferente, y con una tabla en la cual deberían de aparecer todos los usuarios cargados ya, y un EditText, en el cual debería de ingresar el correo electrónico, ahora faltan detalles, si mas bien deja ingresar el correo en el EditText, y de hecho cuando alguien presiona el botón para eliminar, aparece un mensaje que se elimino el usuario, o que no se encontró el correo, si mas bien cumple con esas verificaciones básicas, pero no se puede visualizar ningún correo en la tabla, tampoco cuando uno pone un correo valido elimina al usuario, es mas cuando alguien pone un correo valido, pone un mensaje en el cual no se encontró el usuario.
+
+-Ventana Listar: lo único que hace esta ventana es que se pueda visualizar a los usuario por medio a los correos electrónicos, ahora si más bien el botón redirige bien a lo que es la ventana, pero pasa que hay un error o quizás mal manejo de ventana, ya que después de entrar a la ventana pasan como 2 o 3 segundo y me lleva a la ventana principal, si mas bien deja visualizar lo que hay, se puede visualizar 2 botones uno que es para buscar, otro para volver con un EditText para buscar a un usuario medio al correo electrónico, y un TextView.
+
+## Observaciones Generales:
+De momento solo se hicieron pruebas en el apartado de administrador, faltan algunas cosas por mejorar que son:
+Ventana Listar
+Ventana Eliminar
+Si mas bien son detalles, pero se requiere que estos detalles puedan ser solucionados de inmediato para que así la aplicación este en buenas condiciones
