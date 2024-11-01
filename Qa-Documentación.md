@@ -247,3 +247,45 @@ De momento solo se hicieron pruebas en el apartado de administrador, faltan algu
 Ventana Listar
 Ventana Eliminar
 Si mas bien son detalles, pero se requiere que estos detalles puedan ser solucionados de inmediato para que así la aplicación este en buenas condiciones
+
+## Plan de Pruebas: Front-End y Back-End (30/10/2024)
+# Tareas de Front-End
+
+| Identificación del Caso | Ejecución de Prueba                                                 | Descripción                                                                                                       | Resultados Esperados                                                |
+|-------------------------|---------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------|
+| 01                      | Modificaciones del modo admin                                       | Se requiere sacar el logo de la aplicación en algunas pestañas y ordenar algunos componentes y agregar componentes faltantes. | Se requiere ordenar las pestañas de admin, sacar el logo y agregar componentes. |
+
+# Ejecución de Tareas de Front-End
+
+| Identificación del Caso | Ejecución de Prueba                                                 | Descripción                                                                                                       | Resultado  |
+|-------------------------|---------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|------------|
+| 01                      | Modificaciones del modo admin                                       | Se requiere sacar el logo de la aplicación en algunas pestañas y ordenar algunos componentes y agregar componentes faltantes. | Aprobado   |
+
+# Tareas de Back-End
+
+| Identificación del Caso | Ejecución de Prueba                                                 | Descripción                                                                                                       | Resultados Esperados                                                |
+|-------------------------|---------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------|
+| 01                      | Corregir algunas cosas del CRUD admin                               | Aunque ya tenemos el CRUD de admin, hay detalles por corregir, especialmente en la funcionalidad de edición.      | Que el CRUD de admin funcione a la perfección.                       |
+| 02                      | Corregir algunas funciones de RadioButtons                          | Algunos RadioButtons no funcionan correctamente, permitiendo marcar múltiples opciones sin desmarcar las anteriores. | Que los RadioButtons funcionen a la perfección.                      |
+| 03                      | Corregir funciones de la tabla                                      | En el apartado de administrador hay varias tablas, y cada una debe funcionar a la perfección.                     | Que las tablas cumplan con su función.                               |
+
+# Ejecución de Tareas de Back-End
+
+| Identificación del Caso | Ejecución de Prueba                                                 | Descripción                                                                                                       | Resultados  |
+|-------------------------|---------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|-------------|
+| 01                      | Corregir algunas cosas del CRUD admin                               | Aunque ya tenemos el CRUD de admin, hay detalles por corregir, especialmente en la funcionalidad de edición.      | Desarrollo  |
+| 02                      | Corregir algunas funciones de RadioButtons                          | Algunos RadioButtons no funcionan correctamente, permitiendo marcar múltiples opciones sin desmarcar las anteriores. | Desarrollo  |
+| 03                      | Corregir funciones de la tabla                                      | En el apartado de administrador hay varias tablas, y cada una debe funcionar a la perfección.                     | Desarrollo  |
+
+## Pruebas que se realizaron
+Solo se realizaron pruebas para el apartado de administrador ya que el resto esta con buen funcionamiento y no tiene ningún error o no presenta ningún error de momento si mas bien de manera general, se debería de quitar el logo en las ventanas Crear, Visualizar, Eliminar, y Editar, para así tener un mejor orden con los componentes.
+
+Ventanas que se deben modificar son las siguientes:
+- Ventana Crear: si mas bien esta ventana se debería de quitar el logo, ahora esta ventana interactúa bien con el ingreso de datos, ya que deja ingresar datos válidos, y es mas en el número telefónico solo deja ingresar número y simbología que seria el +, no deja ingresar datos como texto.
+- Ventana Editar: Si mas bien algunas pruebas que se realizaron fueron el ingreso de datos, el ingreso de datos desde la tabla, es decir cuando nosotros hacemos click en la tabla se cargan los datos en los EditText, hay algunos errores, como por ejemplo de que no funciona el cargar los datos de la tabla.
+- Ventana Eliminar: Si más bien en la ventana eliminar tenemos una tabla que cumple la función de hacer clik y al momento de hacer clik en ella o uno del nombre se rellena el EditText y hay un botón de eliminar en el cual aparece un mensaje donde dice que el usuario no existe, se está trabajando para eliminar esos datos, los botones interactúan a la perfección, es más cuando no se puede eliminar aparece un mensaje que no se pudo eliminar la cuenta o
+ la persona.
+- Ventana Visualizar: Si mas bien en la ventana de visualizar hay 2 botones que funciona a la perfección, con un EditText, en el EditText se le ingresa un correo que sea válido, ahora si más bien abajo aparece una tabla en el cual aparecen los correo que están ingresado, en pocas palabras lo que hace es filtrar los correo de los usuarios que queremos buscar, ahora esta ventana funciona a la perfección, ya que tanto los botones como el Edittext se les hicieron pruebas y las pruebas dieron resultados positivos.
+
+- Observaciones generales:
+Se requieren de algunas modificaciones, ya que hay algunos componentes que no funcionan a la perfección, también hay algunas cosas del Front-End que se debe cambiar, como sacar el logo de la aplicación, para así ganar mas espacio en las ventanas diferentes, ahora por parte de Back-End, tanto los botones funcionan bien muestran los mensajes que se debería de mostrar cuando un dato esta correcto o incorrecto, los Edittext se llenan con los campos correspondiente, la única modificación o funcionalidad que está a medias es la tablas de la ventana editar ya que esta con cumple con lo esperado
