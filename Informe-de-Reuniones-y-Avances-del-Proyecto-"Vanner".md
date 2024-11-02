@@ -133,3 +133,15 @@ Testing y Control de Calidad: El equipo de QA está en proceso de documentar y p
 
 4. Documentación
 Wiki y Manual de Usuario: En la parte de documentación, se está trabajando en la creación de una página en la wiki para detallar cada sección del código del back-end, con comentarios técnicos y explicaciones de funcionalidad. De igual manera, se está documentando cada aspecto del front-end, incluyendo el propósito de los botones y funcionalidades. Además, cada reunión es registrada con los temas discutidos y se está actualizando el manual de usuario para reflejar los cambios recientes en la interfaz y las nuevas funciones en el front-end y back-end.
+
+* Reunión del 30/10/24: Avance del Proyecto "Vanner"
+En esta reunión, el líder revisó los avances en cada área del proyecto, y cada equipo reportó el estado actual de sus actividades:
+
+1. Front-end: El equipo de front-end informó que ha agregado nuevas ventanas (Activity) para visualizar los trabajos recientes y ha ajustado los colores de la interfaz. Se realizaron mejoras significativas en todas las ventanas creadas hasta el momento, logrando un avance notable en cuanto al diseño, estética e intuitividad de la interfaz. Actualmente, el front-end avanza de acuerdo a lo planeado, quedando pendiente responder a las solicitudes diarias del líder para completar el desarrollo de la aplicación en Android.
+
+2. Back-end: El equipo de back-end implementó la funcionalidad CRUD (Crear, Leer, Actualizar y Eliminar) en la ventana de administración, desarrollando la lógica para su correcto funcionamiento. Durante el proceso, surgieron algunos problemas en las funciones de actualización y eliminación, los cuales fueron resueltos de manera efectiva en pocas horas, realizando las modificaciones necesarias para garantizar el correcto desempeño del módulo de administración.
+
+3. QA: El equipo de QA realizó pruebas en cada commit para verificar que todo el sistema funcionara adecuadamente. Cada error encontrado fue documentado y comunicado al miembro correspondiente del equipo, lo que permitió a los equipos de back-end y front-end resolver los problemas en cuestión de horas. Gracias a esta coordinación, el proyecto "Vanner" ha mantenido un flujo de trabajo estable y sin interrupciones.
+
+4. Documentación: El documentador ha estado al tanto de cada reunión y de los detalles específicos del avance en cada área, incluyendo al líder, back-end, front-end, QA, y el equipo de documentación. La aplicación ha mostrado tanto avances como desafíos, y aunque surgen problemas, estos se abordan en cada reunión. El proyecto "Vanner" avanza con el esfuerzo conjunto de todo el equipo y del liderazgo, manteniendo un progreso continuo y sin retrasos significativos hasta la fecha.
+
