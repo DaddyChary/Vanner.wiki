@@ -145,3 +145,5 @@ En esta reunión, el líder revisó los avances en cada área del proyecto, y ca
 
 4. Documentación: El documentador ha estado al tanto de cada reunión y de los detalles específicos del avance en cada área, incluyendo al líder, back-end, front-end, QA, y el equipo de documentación. La aplicación ha mostrado tanto avances como desafíos, y aunque surgen problemas, estos se abordan en cada reunión. El proyecto "Vanner" avanza con el esfuerzo conjunto de todo el equipo y del liderazgo, manteniendo un progreso continuo y sin retrasos significativos hasta la fecha.
 
+* 31/10/24 y 01/11/24: Sin Reunión de Avance
+No se realizaron reuniones los días 31/10/24 y 01/11/24, ya que en esos momentos no había pendientes críticos y ambos días fueron feriados. Durante los fines de semana, el equipo avanza de forma voluntaria; no es obligatorio trabajar en estos días de descanso, pero quienes desean avanzar lo hacen para reducir la carga de trabajo durante la semana.
