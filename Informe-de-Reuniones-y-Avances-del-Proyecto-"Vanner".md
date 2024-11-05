@@ -156,3 +156,23 @@ En esta reunión, el líder revisó los avances en cada área del proyecto, y ca
 
 ## * 31/10/24 y 01/11/24: Sin Reunión de Avance.
 No se realizaron reuniones los días 31/10/24 y 01/11/24, ya que en esos momentos no había pendientes críticos y ambos días fueron feriados. Durante los fines de semana, el equipo avanza de forma voluntaria; no es obligatorio trabajar en estos días de descanso, pero quienes desean avanzar lo hacen para reducir la carga de trabajo durante la semana.
+
+## Informe de Reunión del Proyecto "Vanner" - 04/11/2024
+
+## Resumen General En la reunión de hoy.
+el líder de equipo destacó la necesidad de avanzar en la implementación y ajustes de las pestañas de "ventanas" en la aplicación Android del proyecto "Vanner." Esto se realizó con el objetivo de culminar detalles pendientes y avanzar de manera integral en el desarrollo.
+
+1. Front-end
+El equipo de front-end trabajó en la creación y modificación de ventanas adicionales, y también realizó ajustes estructurales en los componentes principales, como los campos de texto y botones. Se cambiaron colores de los textos para mejorar la visualización en los campos de entrada de datos, facilitando el almacenamiento de información en la base de datos. Estas modificaciones se diseñaron para optimizar la experiencia del usuario y asegurar una presentación más intuitiva de los datos.
+
+2. Back-end
+En el back-end, se corrigieron errores y se implementó la lógica del perfil de empresas mediante un sistema CRUD (Crear, Leer, Actualizar y Borrar). Adicionalmente, el equipo está trabajando en la validación de cada ventana y sus funciones, con el fin de optimizar el flujo de trabajo y la eficiencia del sistema. Estas validaciones ayudarán a prevenir errores y asegurar la integridad de los datos a medida que se interactúa con el sistema.
+
+3. QA (Control de Calidad)
+El equipo de QA ha estado realizando pruebas constantes en el proyecto "Vanner" cada vez que se realizan actualizaciones en GitHub por parte de los equipos de front-end y back-end. Este proceso garantiza la detección temprana de errores, permitiendo al equipo resolverlos de inmediato y optimizar el avance sin retrasos. QA también ha finalizado la documentación detallada de sus pruebas, incluyendo resultados y problemas identificados en cada iteración, lo que proporciona un historial claro y preciso para el equipo.
+
+4. Documentación
+El documentador del proyecto está trabajando en el manual de usuario, pero el proceso ha sido más lento de lo esperado debido a los cambios frecuentes en la estructura y diseño del front-end, tales como ajustes en colores, botones e información visual. Cada actualización exige la verificación y adaptación de la documentación para mantener su precisión y coherencia con el producto final. A pesar de los desafíos, el documentador está esforzándose por registrar los avances en cada área (front-end, back-end y QA) y asegurar que el manual refleje fielmente el estado actual del proyecto.
+
+## Conclusión:
+El proyecto "Vanner" continúa avanzando gracias al trabajo colaborativo de todos los equipos. La implementación de cambios en las ventanas y la validación de funcionalidades son prioridades para alcanzar los objetivos planteados. El equipo de QA está contribuyendo a la estabilidad del proyecto mediante pruebas sistemáticas, mientras que el equipo de documentación trabaja para alinear el manual de usuario con las actualizaciones frecuentes.
