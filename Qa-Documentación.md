@@ -316,7 +316,7 @@ Se requieren de algunas modificaciones, ya que hay algunos componentes que no fu
 | Identificación del Caso | Ejecución de Prueba                                            | Descripción                                                                                                                                                 | Resultado |
 |-------------------------|----------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
 | 01                      | Se implementó el perfil de empresa                             | Se requiere un perfil de empresa en el cual se pueda acceder y realizar un CRUD completo en el perfil.                                                      | Aprobado  |
-| 02                      | Implementación de front-end con back-end                       | Se requiere que las nuevas ventanas creadas en el front-end estén correctamente integradas con el back-end.                                                 | Aprobado, realiza el mismo procedimiento con estas 4 tablas. |
+| 02                      | Implementación de front-end con back-end                       | Se requiere que las nuevas ventanas creadas en el front-end estén correctamente integradas con el back-end.                                                 | Aprobado |
 
 # Pruebas que se realizaron
 Al momento de ingresar con las credenciales correspondientes se nos abrirá una ventana en la cual hay una tarjeta con los datos del trabajo que ingresamos, y 2 botones, uno que es crear un nuevo empleo y aparecerá una ventana emergente en la cual se deberá ingresar los datos correspondientes.
