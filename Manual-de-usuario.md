@@ -67,28 +67,28 @@ Esta es la primera pantalla que aparece cuando abrimos la app. Desde acá, el us
 
 #
 Pantalla de Registro de Usuario
-En esta pantalla, el usuario ingresa sus datos para registrarse. Normalmente, se piden cosas como nombre, correo electrónico, y contraseña. También hay un botón para regresar a la pantalla anterior si el usuario se equivoca o cambia de opinión. Esto da más flexibilidad a la hora de completar el registro.
+En esta pantalla, el usuario ingresa sus datos para registrarse. Normalmente, se piden cosas como el correo electrónico y contraseña. También hay un botón para elegir entrenadores o empresar, luego de eso se da click en el boton registrar, y tambien esta el boton volver para regresar a la pantalla anterior si el usuario se equivoca o cambia de opinión. Esto da más flexibilidad a la hora de completar el registro.
 
 ![registrodeusuarios](https://github.com/user-attachments/assets/447c6b39-e05a-4046-a38a-01521c82ea6a)
 
 #
 Pantalla de Inicio de Sesión (Login)
-Cuando ya se tiene una cuenta, el usuario accede a esta pantalla para ingresar con su correo o nombre de usuario y contraseña. Además, hay un enlace para aquellos que olvidaron su contraseña, que los lleva a una opción de recuperación. 
+Cuando ya se tiene una cuenta, el usuario accede a esta ventana para ingresar con su correo y contraseña. Además, hay un enlace para aquellos que olvidaron su contraseña, que los lleva a una opción de recuperación y abajo hay un boton de volver por si desean volver a la ventana principal. 
 
 ![Iniciarsesion](https://github.com/user-attachments/assets/8d17187e-7fcc-4979-9113-d778abd71e37)
 #
 Pantalla de Recuperación de Contraseña
-Si el usuario no recuerda su contraseña, esta pantalla le permitirá solicitar un restablecimiento. Generalmente, se pide el correo electrónico registrado, y luego la aplicación envía un email con los pasos para recuperar el acceso a la cuenta. 
+Si el usuario no recuerda su contraseña, en la ventana le permitirá solicitar un restablecimiento. Generalmente, se pide el correo electrónico registrado, y luego la aplicación envía un email con los pasos para recuperar el acceso a la cuenta. 
 
 ![Recuperarpassolviada](https://github.com/user-attachments/assets/0a1935df-6c72-4cd7-b9d1-07883b6042e1)
 #
 Pantalla de Configuración de Perfil
-Después de iniciar sesión correctamente, se redirige al usuario a esta pantalla donde puede añadir o actualizar la información de su perfil. Aquí, se pueden incluir más datos personales como biografía, gustos o cualquier otra información que sea relevante para que otros usuarios conozcan más sobre esa persona.
+Después de iniciar sesión correctamente, se redirige al usuario a esta ventana donde puede añadir o actualizar la información de su perfil. Aquí, se pueden incluir más datos personales como foto de perfil, Nombre, Apellido, Rut, Calle, Número de cassa o dpto, Comuna, Región, Teléfono y correo electronico tambien hay una opcion adicional abajo que es ingresar especialización, tambie se puede eliminar la foto de perfil salir del perfil y regresar a la ventana anterior, o cualquier otra información que sea relevante para que otros usuarios conozcan más sobre esa persona.
 
 ![perfilusuario](https://github.com/user-attachments/assets/97fcba04-10b1-40a9-828b-87ea33b4a054)
 #
-Pantalla de Perfiles
-Esta es la ventana donde el usuario puede ver los perfiles de otras personas. También hay una opción para aceptar o rechazar a otros usuarios. Si ambos se aceptan, entonces se crea un "match", lo que les permite empezar a conversar.
+Pantalla de Perfiles Informacion Usuario para empresas.
+Esta es la ventana donde el usuario puede ver los perfiles de otras personas. También hay una opción para aceptar o rechazar a usuarios. Si la empresa lo acepta, entonces se crea un "match", lo que les permite empezar a conversar, para aceptar el empleo o rechazarlo, la postulacion se muestra en la ventana que contiene la informacion del usuario como Nombre, Apellido, Rut, Calle, Número de casa o dpto, Comuna, Región, Teléfono y CorreoElectronico.
 
 ![PerfildeMatch](https://github.com/user-attachments/assets/fcd94fdd-c737-44b1-93fe-92d3bef14977)
 #
@@ -119,7 +119,7 @@ Editar administrador, aca podemos ingresar el correo para filtrar el usuario en 
 ![EditarAdministrador](https://github.com/user-attachments/assets/ddefa274-6957-409f-a3f2-37d143b2a949)
 
 #
-Eliminar administrador, para eliminar un usaruio administrador se filtra por correo y se da click en el boton eliminar a dicho administrador.
+Eliminar administrador, para eliminar un usaruio administrador se filtra por correo y se da click en el boton eliminar, esta el boton volver o salir de perfil.
 
 ![Eliminaradministrador](https://github.com/user-attachments/assets/489777b2-39f2-4470-846e-82e22ec9c94b)
 
