@@ -1,28 +1,37 @@
-Fecha: 04/10/24 - 16/10/24 - Proyecto "Vanner"
-1. Resumen de Actividades
+## Fecha: 04/10/24 - 16/10/24 - Proyecto "Vanner"
+## 1. Resumen de Actividades
 * Durante el periodo del 04/10/24 al 16/10/24, se llevaron a cabo reuniones para planificar y coordinar las tareas del proyecto "Vanner". Las reuniones se centraron en la asignación de tareas para cada integrante del equipo, la comunicación con el cliente y la definición de requisitos, así como en la evaluación del progreso del desarrollo del proyecto Android. A continuación, se detalla cada sesión:
 2. Detalle de Reuniones
-* 04/10/24 - 22:00 horas: Se realizó la reunión inicial para organizar las tareas semanales del sprint. Se estableció la distribución de tareas por áreas: Front-end, Back-end, Testing, Documentación y Coordinación del líder de proyecto. Cada miembro del equipo asumió responsabilidades en función de su especialización.
+## * 04/10/24 - 22:00 horas. 
+Se realizó la reunión inicial para organizar las tareas semanales del sprint. Se estableció la distribución de tareas por áreas: Front-end, Back-end, Testing, Documentación y Coordinación del líder de proyecto. Cada miembro del equipo asumió responsabilidades en función de su especialización.
 
-* 07/10/24 - 19:00 horas: Se revisó el avance del desarrollo del proyecto Android, cubriendo aspectos del Front-end, Back-end, Testing y Documentación. Se definieron los objetivos de la semana, destacando la necesidad de contactar al cliente para clarificar los requisitos y obtener su aprobación sobre un prototipo inicial. Se enfatizó la importancia de alinear las expectativas del cliente con el desarrollo para evitar desviaciones y retrasos innecesarios. Detalles adicionales de la información del QA: Implementación inicial del front-end en Kotlin fue un error, ya que el proyecto debía ser en Java. Esto generó problemas y se tuvo que readaptar el código a Java. Luego de la modificación, la implementación fue exitosa y se verificó el correcto funcionamiento de los botones.
+## * 07/10/24 - 19:00 horas:
+Se revisó el avance del desarrollo del proyecto Android, cubriendo aspectos del Front-end, Back-end, Testing y Documentación. Se definieron los objetivos de la semana, destacando la necesidad de contactar al cliente para clarificar los requisitos y obtener su aprobación sobre un prototipo inicial. Se enfatizó la importancia de alinear las expectativas del cliente con el desarrollo para evitar desviaciones y retrasos innecesarios. Detalles adicionales de la información del QA: Implementación inicial del front-end en Kotlin fue un error, ya que el proyecto debía ser en Java. Esto generó problemas y se tuvo que readaptar el código a Java. Luego de la modificación, la implementación fue exitosa y se verificó el correcto funcionamiento de los botones.
 
-* 08/10/24 - 17:58 horas: El líder de proyecto, Gamaliel Moya, comunicó la cancelación de la reunión debido a la falta de especificaciones por parte del cliente, lo cual detuvo temporalmente el desarrollo del "Proyecto Vanner". Se mantuvo la programación de la reunión del día siguiente. Detalles adicionales de la información del QA: Se modificó la imagen de fondo del front-end usando Photoshop para mejorar la visibilidad de textos e íconos.
+## * 08/10/24 - 17:58 horas.
+El líder de proyecto, Gamaliel Moya, comunicó la cancelación de la reunión debido a la falta de especificaciones por parte del cliente, lo cual detuvo temporalmente el desarrollo del "Proyecto Vanner". Se mantuvo la programación de la reunión del día siguiente. Detalles adicionales de la información del QA: Se modificó la imagen de fondo del front-end usando Photoshop para mejorar la visibilidad de textos e íconos.
 
-* 09/10/24 - 19:00 horas: No se llevó a cabo la reunión debido a la ausencia de nueva información por parte del cliente. Se planificó una reunión para el 10/10/24 para presentar un prototipo y evaluar el cliente el cual participara en una sesión con el líder del proyecto para definir los requerimientos de manera precisa.
+## * 09/10/24 - 19:00 horas.
+No se llevó a cabo la reunión debido a la ausencia de nueva información por parte del cliente. Se planificó una reunión para el 10/10/24 para presentar un prototipo y evaluar el cliente el cual participara en una sesión con el líder del proyecto para definir los requerimientos de manera precisa.
 
-* 10/10/24 - 19:30 horas: Se presentó un prototipo preliminar al cliente, enfocándose en la fase de diseño de la aplicación. El cliente confirmó una reunión para el 11/10/24 a las 15:45 horas, donde se discutirían los cambios necesarios y la viabilidad del prototipo. El resultado de esta reunión determinaría los próximos pasos del desarrollo del proyecto.
+## * 10/10/24 - 19:30 horas.
+Se presentó un prototipo preliminar al cliente, enfocándose en la fase de diseño de la aplicación. El cliente confirmó una reunión para el 11/10/24 a las 15:45 horas, donde se discutirían los cambios necesarios y la viabilidad del prototipo. El resultado de esta reunión determinaría los próximos pasos del desarrollo del proyecto.
 
-* 11/10/24 - 15:45 horas: Se concretó la reunión con el cliente, quien proporcionó especificaciones claras y definió el enfoque del proyecto, permitiendo así iniciar formalmente el desarrollo de "Vanner". Se estableció la necesidad de crear una base de datos en Firebase y realizar la autenticación con un sistema personalizado en Java, integrando los servicios de Google dentro del proyecto.
+## * 11/10/24 - 15:45 horas.
+Se concretó la reunión con el cliente, quien proporcionó especificaciones claras y definió el enfoque del proyecto, permitiendo así iniciar formalmente el desarrollo de "Vanner". Se estableció la necesidad de crear una base de datos en Firebase y realizar la autenticación con un sistema personalizado en Java, integrando los servicios de Google dentro del proyecto.
 
-* 14/10/24 - 19:00 horas: Se llevó a cabo una revisión técnica del progreso, identificando defectos y áreas de mejora. Se discutieron los nuevos requisitos propuestos por el cliente, destacando la necesidad de detallar la documentación técnica. Cada área (Front-end, Back-end, Control de Calidad y Documentación) asumió la responsabilidad de proporcionar informes detallados para garantizar la transparencia del desarrollo. Detalles adicionales de la información del QA: Se entregó una parte del front-end que incluye una ventana para la creación de perfiles de usuario. La parte visual funciona, pero el back-end necesita más desarrollo.
+## * 14/10/24 - 19:00 horas.
+Se llevó a cabo una revisión técnica del progreso, identificando defectos y áreas de mejora. Se discutieron los nuevos requisitos propuestos por el cliente, destacando la necesidad de detallar la documentación técnica. Cada área (Front-end, Back-end, Control de Calidad y Documentación) asumió la responsabilidad de proporcionar informes detallados para garantizar la transparencia del desarrollo. Detalles adicionales de la información del QA: Se entregó una parte del front-end que incluye una ventana para la creación de perfiles de usuario. La parte visual funciona, pero el back-end necesita más desarrollo.
 
-* 15/10/24 - 19:00 horas: Se realizó una reunión de seguimiento para revisar el progreso del proyecto "Vanner". Durante la sesión, se abordaron varios temas: Front-end: Se revisaron las nuevas funciones agregadas, como las ventanas adicionales y las imágenes que se incorporaron a la aplicación. Se aseguró que estos cambios cumplieran con el diseño que habíamos planeado. Back-end: Se examinó el avance en la base de datos y las tablas que se habían creado. El encargado del Back-end logró avances en la base de datos y avanzo en la aplicación. Orientación del Líder de Proyecto: El líder revisó todo lo que se había presentado y dio instrucciones claras sobre lo que debíamos trabajar al día siguiente, 16/10/24. Se enfocó en los objetivos de cada área y en lo que se esperaba lograr para mantener el ritmo del proyecto.
+## * 15/10/24 - 19:00 horas.
+Se realizó una reunión de seguimiento para revisar el progreso del proyecto "Vanner". Durante la sesión, se abordaron varios temas: Front-end: Se revisaron las nuevas funciones agregadas, como las ventanas adicionales y las imágenes que se incorporaron a la aplicación. Se aseguró que estos cambios cumplieran con el diseño que habíamos planeado. Back-end: Se examinó el avance en la base de datos y las tablas que se habían creado. El encargado del Back-end logró avances en la base de datos y avanzo en la aplicación. Orientación del Líder de Proyecto: El líder revisó todo lo que se había presentado y dio instrucciones claras sobre lo que debíamos trabajar al día siguiente, 16/10/24. Se enfocó en los objetivos de cada área y en lo que se esperaba lograr para mantener el ritmo del proyecto.
 
-* 16/10/24 - 19:00 horas: Se realizó una reunión de seguimiento sobre los avances del back-end para revisar el progreso del proyecto "Vanner". Durante la sesión, se abordó el tema sobre el back-end ya que era lo más importante en avanzar el día de hoy:
+## * 16/10/24 - 19:00 horas.
+Se realizó una reunión de seguimiento sobre los avances del back-end para revisar el progreso del proyecto "Vanner". Durante la sesión, se abordó el tema sobre el back-end ya que era lo más importante en avanzar el día de hoy:
 
 1. Back-end: Se examinó el avance de las funciones y conexión a base de datos para recuperar los datos a través del back-end con el front-end, en la reunión sucedieron problemas con recuperar los datos ya que el back-end no podía acceder a guardar la información el problema producido era “Error de autentificación” con firebase y empezamos el proceso de dar solución al problema, lo cual quedo en proceso de solución para el siguiente día.
 
-* 17/10/24 - 19:30 horas: Se realizó una reunión y completamos los últimos cambios
+## * 17/10/24 - 19:30 horas: Se realizó una reunión y completamos los últimos cambios
 
 1. QA (Antonio Verdugo) - Última actividad: 17/10/2024 Se realizaron modificaciones en la aplicación. Se habilitó el ingreso de correo y contraseña para el registro, y el login funciona correctamente. Sin embargo, la ventana de creación de perfil presenta problemas de visualización y funcionalidad, como campos de texto juntos y botones que no operan. Además, la recuperación de contraseña aún requiere ajustes en su funcionalidad.
 
@@ -37,15 +46,15 @@ Metodología de Trabajo: Se adoptó una estructura de documentación en GitHub p
 4. Conclusiones
 Hasta el 17/10/24, el proyecto se encuentra en la fase de desarrollo inicial, con avances en la definición de requerimientos y la implementación de herramientas tecnológicas clave como Firebase. Se espera que la próxima reunión con el cliente que será realizada el día 18/10/24, permita consolidar las expectativas y asegurar la alineación de los objetivos del proyecto con las funcionalidades solicitadas.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-Fecha: 21/10/24 - 24/10/24 - Proyecto "Vanner"
-1. Resumen de Actividades 
+## Fecha: 21/10/24 - 24/10/24 - Proyecto "Vanner"
+## * 1. Resumen de Actividades 
 * Durante el periodo del 21/10/24 al 22/10/24, se llevaron a cabo reuniones para planificar y coordinar las tareas del segundo avance del proyecto "Vanner". Las reuniones se enfocaron en la asignación de responsabilidades para cada miembro del equipo, la comunicación con el cliente y la definición de requisitos. Además, se evaluó el progreso del desarrollo de la aplicación Android. A continuación, se detalla el contenido de cada sesión:
 
 2. Detalle de Reuniones
 Reunión del 21/10/24:
 * En esta sesión, nuestro líder presentó la nueva información y los requisitos específicos proporcionados por el cliente para el proyecto "Vanner". El objetivo de este proyecto es desarrollar una aplicación Android según las expectativas del cliente. La fecha de entrega del siguiente avance se estableció para el 25/10/24, y desde este día iniciamos oficialmente con el segundo avance, dado que la entrega anterior se realizó el 18/10/24. Con este plan, nuestro equipo espera cumplir con el objetivo de completar la entrega y garantizar la satisfacción del cliente.
 
-Reunión del 22/10/24:
+## * Reunión del 22/10/24:
 * Hoy, nuestro líder asignó las tareas correspondientes para cada área del proyecto, incluyendo el back-end, front-end, QA, y documentación. Con estas asignaciones, comenzamos a trabajar en los avances que se mostrarán al cliente en la reunión programada para el 25/10/24. Durante la sesión, tuve la oportunidad de interactuar con los diferentes miembros del equipo:
 
 1. Back-end: Consulté sobre su progreso, y me explicó que está trabajando en la implementación del sistema CRUD para el registro de usuarios y la 
@@ -68,7 +77,7 @@ funcionalidad general del sistema.
 4. Documentador: Estoy elaborando los manuales de usuario, registrando los procesos de desarrollo y las decisiones clave del proyecto, también estoy 
 documentando la información que comparten los equipos de back-end, front-end, QA y nuestro lider.
 
-Reunión del 23/10/24:
+## * Reunión del 23/10/24:
 * En esta junta, llevamos a cabo una reunión en Discord con nuestro equipo y líder. Comenzamos explicando los puntos finales necesarios para realizar los últimos cambios en los avances de la segunda entrega del proyecto "Vanner" en Android Studio. Durante la reunión, conversé con los distintos equipos para documentar todo su progreso y asegurar que todos estemos alineados antes de la entrega.
 
 1. Back-end: El equipo está trabajando en el desarrollo del CRUD, implementando las funciones para los botones y las validaciones de datos. Además, están 
@@ -84,7 +93,7 @@ fueron exitosos, y la interfaz del front-end resultó fluida.
 
 En resumen, el proyecto está avanzando bien en cada área, y todos los equipos están alineados con los objetivos propuestos.
 
-Reunión del 24/10/24:
+## * Reunión del 24/10/24:
 * En esta junta, llevamos a cabo una reunión en Discord con nuestro equipo y líder. Comenzamos explicando los puntos finales necesarios para realizar los últimos cambios en los avances de la segunda entrega del proyecto "Vanner" en Android Studio. Durante la reunión, conversé con los distintos equipos para documentar todo su progreso y asegurar que todos estemos alineados antes de la entrega.
 
 1. Back-end: Se nos informa que está completando sus tareas, quedando pendiente la lógica y el manejo de ventanas en administración, así como algunos detalles. Además, explica que ha terminado la mayoría de sus trabajos y que su último aporte al proyecto de esta semana está en progreso.
@@ -102,8 +111,8 @@ El equipo ha iniciado el segundo avance con entusiasmo y compromiso, con la meta
 ![image](https://github.com/user-attachments/assets/b2d65af6-2e13-4611-8caa-753f0acd77e7)
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-Fecha: 28/10/24 - 29/10/24
-Reunión del 28/10/2024 - Proyecto "Vanner"
+## Fecha: 28/10/24 - 29/10/24
+## * Reunión del 28/10/2024 - Proyecto "Vanner"
 
 * Líder de Proyecto: Hoy, el líder mencionó que estamos muy ajustados con el tiempo para completar el proyecto "Vanner," y si no logramos organizarnos mejor, podríamos enfrentarnos a retrasos en la entrega final.
 
@@ -115,7 +124,7 @@ Reunión del 28/10/2024 - Proyecto "Vanner"
 
 4. Documentación: Se están registrando los detalles de cada reunión y se añaden comentarios al código en un documento, con el fin de que quede claro qué se ha hecho y cómo funciona cada parte del proyecto.
 
-* Reunión del 29/10/2024: Avances del Proyecto
+## * Reunión del 29/10/2024: Avances del Proyecto
 Durante la reunión de hoy, nuestro líder revisó el progreso del equipo, solicitando actualizaciones de cada área: front-end, back-end, QA y documentación. Aquí se detalla el estado actual de cada uno:
 
 
@@ -134,7 +143,7 @@ Testing y Control de Calidad: El equipo de QA está en proceso de documentar y p
 4. Documentación
 Wiki y Manual de Usuario: En la parte de documentación, se está trabajando en la creación de una página en la wiki para detallar cada sección del código del back-end, con comentarios técnicos y explicaciones de funcionalidad. De igual manera, se está documentando cada aspecto del front-end, incluyendo el propósito de los botones y funcionalidades. Además, cada reunión es registrada con los temas discutidos y se está actualizando el manual de usuario para reflejar los cambios recientes en la interfaz y las nuevas funciones en el front-end y back-end.
 
-* Reunión del 30/10/24: Avance del Proyecto "Vanner"
+## * Reunión del 30/10/24: Avance del Proyecto "Vanner"
 En esta reunión, el líder revisó los avances en cada área del proyecto, y cada equipo reportó el estado actual de sus actividades:
 
 1. Front-end: El equipo de front-end informó que ha agregado nuevas ventanas (Activity) para visualizar los trabajos recientes y ha ajustado los colores de la interfaz. Se realizaron mejoras significativas en todas las ventanas creadas hasta el momento, logrando un avance notable en cuanto al diseño, estética e intuitividad de la interfaz. Actualmente, el front-end avanza de acuerdo a lo planeado, quedando pendiente responder a las solicitudes diarias del líder para completar el desarrollo de la aplicación en Android.
@@ -145,5 +154,5 @@ En esta reunión, el líder revisó los avances en cada área del proyecto, y ca
 
 4. Documentación: El documentador ha estado al tanto de cada reunión y de los detalles específicos del avance en cada área, incluyendo al líder, back-end, front-end, QA, y el equipo de documentación. La aplicación ha mostrado tanto avances como desafíos, y aunque surgen problemas, estos se abordan en cada reunión. El proyecto "Vanner" avanza con el esfuerzo conjunto de todo el equipo y del liderazgo, manteniendo un progreso continuo y sin retrasos significativos hasta la fecha.
 
-* 31/10/24 y 01/11/24: Sin Reunión de Avance
+## * 31/10/24 y 01/11/24: Sin Reunión de Avance.
 No se realizaron reuniones los días 31/10/24 y 01/11/24, ya que en esos momentos no había pendientes críticos y ambos días fueron feriados. Durante los fines de semana, el equipo avanza de forma voluntaria; no es obligatorio trabajar en estos días de descanso, pero quienes desean avanzar lo hacen para reducir la carga de trabajo durante la semana.
