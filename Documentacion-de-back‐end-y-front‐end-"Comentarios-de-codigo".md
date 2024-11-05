@@ -1296,3 +1296,367 @@ public class User {
 
 ## Carpeta UI Login.
 
+// Paquete de la interfaz de usuario
+package ui;
+
+import android.content.Intent;
+import android.os.Bundle;
+import android.util.Log;
+import android.widget.Button;
+import android.widget.EditText;
+import android.widget.TextView;
+import android.widget.Toast;
+
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import androidx.appcompat.app.AppCompatActivity;
+
+import com.example.socialab2.R;
+import com.google.firebase.auth.FirebaseAuth;
+import com.google.firebase.auth.FirebaseUser;
+import com.google.firebase.database.DataSnapshot;
+import com.google.firebase.database.DatabaseError;
+import com.google.firebase.database.DatabaseReference;
+import com.google.firebase.database.FirebaseDatabase;
+import com.google.firebase.database.ValueEventListener;
+
+import activities.MainActivity;
+import activities.MenuAdmin;
+import activities.OlvidarPass;
+
+public class Login extends AppCompatActivity {
+    private FirebaseAuth mAuth;            // Autenticación de Firebase
+    private Button loginButton, backButton;
+    private TextView forgotPasswordTextView;
+    private EditText emailLogin, passwordEditText;
+
+    @Override
+    protected void onCreate(@Nullable Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.login);
+
+        // Inicializar FirebaseAuth
+        mAuth = FirebaseAuth.getInstance();
+
+        // Asociar elementos de la interfaz con sus vistas
+        emailLogin = findViewById(R.id.emailLogin);
+        passwordEditText = findViewById(R.id.passwordEditText);
+        loginButton = findViewById(R.id.loginButton);
+        backButton = findViewById(R.id.backButton);
+        forgotPasswordTextView = findViewById(R.id.forgotPasswordTextView);
+
+        // Configurar botón para volver a la pantalla principal
+        backButton.setOnClickListener(view -> {
+            Intent intent = new Intent(Login.this, MainActivity.class);
+            startActivity(intent);
+        });
+
+        // Configurar enlace para recuperación de contraseña
+        forgotPasswordTextView.setOnClickListener(view -> {
+            Intent intent = new Intent(Login.this, OlvidarPass.class);
+            startActivity(intent);
+        });
+
+        // Configurar botón para iniciar sesión
+        loginButton.setOnClickListener(view -> {
+            String email = emailLogin.getText().toString();
+            String password = passwordEditText.getText().toString();
+            signIn(email, password);
+        });
+    }
+
+    // Método para iniciar sesión
+    private void signIn(String email, String password) {
+        // Validar el correo y la contraseña antes de intentar iniciar sesión
+        if (email.isEmpty() || !email.endsWith("@gmail.com")) {
+            Toast.makeText(Login.this, "Por favor, ingrese un correo de Gmail válido", Toast.LENGTH_SHORT).show();
+            return;
+        }
+        if (password.isEmpty() || password.length() < 6) {
+            Toast.makeText(Login.this, "Por favor, ingrese una contraseña válida de al menos 6 caracteres", Toast.LENGTH_SHORT).show();
+            return;
+        }
+
+        // Autenticación con Firebase
+        mAuth.signInWithEmailAndPassword(email, password)
+                .addOnCompleteListener(this, task -> {
+                    if (task.isSuccessful()) {
+                        Log.d("AUTH", "signInWithEmail:success");
+                        FirebaseUser user = mAuth.getCurrentUser();
+                        if (user != null) {
+                            String userId = user.getUid();
+                            DatabaseReference databaseReference = FirebaseDatabase.getInstance().getReference("usuarios").child(userId);
+
+                            // Obtener el tipo de usuario de la base de datos y redirigir según el tipo
+                            databaseReference.addListenerForSingleValueEvent(new ValueEventListener() {
+                                @Override
+                                public void onDataChange(@NonNull DataSnapshot dataSnapshot) {
+                                    if (dataSnapshot.exists()) {
+                                        String tipoUsuario = dataSnapshot.child("userType").getValue(String.class);
+                                        Intent intent;
+
+                                        if (tipoUsuario != null) {
+                                            switch (tipoUsuario) {
+                                                case "admin":
+                                                    Toast.makeText(Login.this, "Bienvenido Admin", Toast.LENGTH_SHORT).show();
+                                                    intent = new Intent(Login.this, MenuAdmin.class);
+                                                    break;
+                                                case "Empresa":
+                                                    Toast.makeText(Login.this, "Bienvenido Empresa", Toast.LENGTH_SHORT).show();
+                                                    intent = new Intent(Login.this, PerfilEmpresa.class);
+                                                    break;
+                                                default:
+                                                    Toast.makeText(Login.this, "Bienvenido Usuario", Toast.LENGTH_SHORT).show();
+                                                    intent = new Intent(Login.this, Perfilusuario.class);
+                                                    break;
+                                            }
+
+                                            intent.putExtra("userId", userId); // Pasar el userId a la actividad de destino
+                                            startActivity(intent);
+                                            finish();
+                                        } else {
+                                            Toast.makeText(Login.this, "Error al obtener los datos del usuario", Toast.LENGTH_SHORT).show();
+                                        }
+                                    } else {
+                                        Toast.makeText(Login.this, "Error al obtener los datos del usuario", Toast.LENGTH_SHORT).show();
+                                    }
+                                }
+
+                                @Override
+                                public void onCancelled(@NonNull DatabaseError databaseError) {
+                                    Log.e("DB_ERROR", "Error al obtener datos del usuario", databaseError.toException());
+                                }
+                            });
+                        }
+                    } else {
+                        Log.w("AUTH", "signInWithEmail:failure", task.getException());
+                        Toast.makeText(Login.this, "Credenciales Incorrectas", Toast.LENGTH_SHORT).show();
+                        updateUI(null); // Actualizar interfaz en caso de fallo
+                    }
+                });
+    }
+
+    // Método para actualizar la interfaz de usuario
+    private void updateUI(FirebaseUser user) {
+        if (user != null) {
+            Intent intent = new Intent(Login.this, Perfilusuario.class);
+            startActivity(intent);
+        } else {
+            Toast.makeText(Login.this, "Inicio de sesión fallido. Por favor, inténtalo de nuevo.", Toast.LENGTH_SHORT).show();
+        }
+    }
+}
+
+#
+
+## Carpeta UI PerfilEmpresa
+
+// Paquete de la interfaz de usuario
+package ui;
+
+import android.os.Bundle;
+import android.view.LayoutInflater;
+import android.view.View;
+import android.widget.Button;
+import android.widget.EditText;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import android.widget.Toast;
+import androidx.annotation.NonNull;
+import androidx.appcompat.app.AlertDialog;
+import androidx.appcompat.app.AppCompatActivity;
+
+import com.example.socialab2.R;
+import com.google.firebase.auth.FirebaseAuth;
+import com.google.firebase.auth.FirebaseUser;
+import com.google.firebase.database.DataSnapshot;
+import com.google.firebase.database.DatabaseError;
+import com.google.firebase.database.DatabaseException;
+import com.google.firebase.database.DatabaseReference;
+import com.google.firebase.database.FirebaseDatabase;
+import com.google.firebase.database.ValueEventListener;
+
+import models.Jobs;
+
+public class PerfilEmpresa extends AppCompatActivity {
+
+    private LinearLayout linearLayoutJobs;            // Contenedor para las tarjetas de empleos
+    private DatabaseReference jobsDatabase;           // Referencia a la base de datos de empleos en Firebase
+    private FirebaseAuth mAuth;                       // Instancia de autenticación Firebase
+    private FirebaseUser currentUser;                 // Usuario autenticado actualmente
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.perfilempresa);
+
+        // Inicializar Firebase Auth y Database
+        mAuth = FirebaseAuth.getInstance();
+        currentUser = mAuth.getCurrentUser();
+        jobsDatabase = FirebaseDatabase.getInstance().getReference("jobs");
+
+        // Inicializar LinearLayout para mostrar las tarjetas de empleos
+        linearLayoutJobs = findViewById(R.id.linearLayoutJobs);
+
+        // Configurar el botón de crear empleo
+        Button btnCreateJob = findViewById(R.id.btnCreateJob);
+        btnCreateJob.setOnClickListener(v -> showAddEditJobDialog(null, false));
+
+        // Cargar y mostrar los empleos desde Firebase
+        loadJobsFromFirebase();
+    }
+
+    // Método para cargar empleos desde Firebase y mostrarlos en la interfaz
+    private void loadJobsFromFirebase() {
+        jobsDatabase.addValueEventListener(new ValueEventListener() {
+            @Override
+            public void onDataChange(@NonNull DataSnapshot snapshot) {
+                linearLayoutJobs.removeAllViews(); // Limpiar las vistas previas
+
+                for (DataSnapshot jobSnapshot : snapshot.getChildren()) {
+                    try {
+                        Jobs job = jobSnapshot.getValue(Jobs.class);
+                        if (job != null) {
+                            addJobCard(job); // Agregar cada empleo como una tarjeta
+                        }
+                    } catch (DatabaseException e) {
+                        Toast.makeText(PerfilEmpresa.this, "Error al convertir datos de Firebase", Toast.LENGTH_SHORT).show();
+                        e.printStackTrace();
+                    }
+                }
+            }
+
+            @Override
+            public void onCancelled(@NonNull DatabaseError error) {
+                Toast.makeText(PerfilEmpresa.this, "Error al cargar empleos", Toast.LENGTH_SHORT).show();
+            }
+        });
+    }
+
+    // Método para crear y añadir una tarjeta de empleo al LinearLayout
+    private void addJobCard(Jobs job) {
+        // Inflar el diseño de la tarjeta de empleo
+        View jobCard = getLayoutInflater().inflate(R.layout.job_card, null);
+
+        // Obtener referencias a los elementos de la tarjeta
+        TextView tvJobTitle = jobCard.findViewById(R.id.tvJobTitle);
+        TextView tvJobDescription = jobCard.findViewById(R.id.tvJobDescription);
+        TextView tvJobSalary = jobCard.findViewById(R.id.tvJobSalary);
+        TextView tvJobVacancies = jobCard.findViewById(R.id.tvJobVacancies);
+        TextView tvJobMode = jobCard.findViewById(R.id.tvJobMode);
+        TextView tvJobDeadline = jobCard.findViewById(R.id.tvJobDeadline);
+        Button btnEdit = jobCard.findViewById(R.id.btn_edit);
+        Button btnDelete = jobCard.findViewById(R.id.btn_delete);
+
+        // Asignar datos a los elementos de la tarjeta
+        tvJobTitle.setText(job.getTitle());
+        tvJobDescription.setText(job.getDescription());
+        tvJobSalary.setText("Sueldo: " + job.getSalary());
+        tvJobVacancies.setText("Vacantes: " + job.getVacancies());
+        tvJobMode.setText("Modalidad: " + job.getMode());
+        tvJobDeadline.setText("Fecha límite: " + job.getDeadline());
+
+        // Configurar botones de editar y eliminar
+        btnEdit.setOnClickListener(v -> showAddEditJobDialog(job, true));
+        btnDelete.setOnClickListener(v -> deleteJobFromFirebase(job.getId()));
+
+        // Añadir la tarjeta al LinearLayout
+        linearLayoutJobs.addView(jobCard);
+    }
+
+    // Método para mostrar el diálogo de agregar/editar empleo
+    private void showAddEditJobDialog(Jobs job, boolean isEditing) {
+        AlertDialog.Builder dialogBuilder = new AlertDialog.Builder(this);
+        LayoutInflater inflater = getLayoutInflater();
+        View dialogView = inflater.inflate(R.layout.dialog_add_edit_job, null);
+        dialogBuilder.setView(dialogView);
+
+        // Obtener referencias a los campos de entrada en el diálogo
+        EditText etJobTitle = dialogView.findViewById(R.id.etJobTitle);
+        EditText etJobDescription = dialogView.findViewById(R.id.etJobDescription);
+        EditText etJobSalary = dialogView.findViewById(R.id.etJobSalary);
+        EditText etJobVacancies = dialogView.findViewById(R.id.etJobVacancies);
+        EditText etJobMode = dialogView.findViewById(R.id.etJobMode);
+        EditText etJobDeadline = dialogView.findViewById(R.id.etJobDeadline);
+        EditText etCompanyName = dialogView.findViewById(R.id.etCompanyName);
+        EditText etCompanyEmail = dialogView.findViewById(R.id.etCompanyEmail);
+
+        // Configurar campos si estamos editando un empleo existente
+        if (isEditing && job != null) {
+            etJobTitle.setText(job.getTitle());
+            etJobDescription.setText(job.getDescription());
+            etJobSalary.setText(job.getSalary());
+            etJobVacancies.setText(job.getVacancies());
+            etJobMode.setText(job.getMode());
+            etJobDeadline.setText(job.getDeadline());
+            etCompanyName.setText(job.getCompanyName());
+            etCompanyEmail.setText(job.getMail());
+        }
+
+        // Configuración del botón positivo en el diálogo
+        dialogBuilder.setPositiveButton(isEditing ? "Actualizar" : "Agregar", (dialog, which) -> {
+            // Obtener los valores de los campos de entrada
+            String title = etJobTitle.getText().toString().trim();
+            String description = etJobDescription.getText().toString().trim();
+            String salary = etJobSalary.getText().toString().trim();
+            String vacancies = etJobVacancies.getText().toString().trim();
+            String mode = etJobMode.getText().toString().trim();
+            String deadline = etJobDeadline.getText().toString().trim();
+            String companyName = etCompanyName.getText().toString().trim();
+            String mail = etCompanyEmail.getText().toString().trim();
+
+            if (isEditing && job != null) {
+                // Actualizar un empleo existente
+                updateJobInFirebase(new Jobs(job.getId(), title, description, salary, vacancies, mode, deadline, companyName, mail));
+            } else {
+                // Agregar un nuevo empleo
+                addJobToFirebase(new Jobs(null, title, description, salary, vacancies, mode, deadline, companyName, mail));
+            }
+        });
+
+        dialogBuilder.setNegativeButton("Cancelar", (dialog, which) -> dialog.dismiss());
+        AlertDialog dialog = dialogBuilder.create();
+        dialog.show();
+    }
+
+    // Métodos para agregar, actualizar y eliminar empleos en Firebase
+    private void addJobToFirebase(Jobs job) {
+        // Generar un nuevo ID y guardar el empleo en Firebase
+        String jobId = jobsDatabase.push().getKey();
+        job.setId(jobId);
+        jobsDatabase.child(jobId).setValue(job).addOnCompleteListener(task -> {
+            if (task.isSuccessful()) {
+                Toast.makeText(PerfilEmpresa.this, "Empleo agregado", Toast.LENGTH_SHORT).show();
+            } else {
+                Toast.makeText(PerfilEmpresa.this, "Error al agregar empleo", Toast.LENGTH_SHORT).show();
+            }
+        });
+    }
+
+    private void updateJobInFirebase(Jobs job) {
+        // Actualizar el empleo existente en Firebase
+        jobsDatabase.child(job.getId()).setValue(job).addOnCompleteListener(task -> {
+            if (task.isSuccessful()) {
+                Toast.makeText(PerfilEmpresa.this, "Empleo actualizado", Toast.LENGTH_SHORT).show();
+            } else {
+                Toast.makeText(PerfilEmpresa.this, "Error al actualizar empleo", Toast.LENGTH_SHORT).show();
+            }
+        });
+    }
+
+    private void deleteJobFromFirebase(String jobId) {
+        // Eliminar el empleo de Firebase
+        jobsDatabase.child(jobId).removeValue().addOnCompleteListener(task -> {
+            if (task.isSuccessful()) {
+                Toast.makeText(PerfilEmpresa.this, "Empleo eliminado", Toast.LENGTH_SHORT).show();
+            } else {
+                Toast.makeText(PerfilEmpresa.this, "Error al eliminar empleo", Toast.LENGTH_SHORT).show();
+            }
+        });
+    }
+}
+
+#
+
+## Carpeta UI PerfilUsuario
+
