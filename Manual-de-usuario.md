@@ -104,17 +104,17 @@ Ver perfiles de usuario, tiene un buscador con un boton "buscar" el cual al mome
 ![verusuarios](https://github.com/user-attachments/assets/1221715f-9fe8-450f-a080-7b86c2f42dbd)
 
 #
-Cuentas de administrador(CRUD) ->(Crear, Leer, Actualizar y Eliminar)<- con esta ventana se pueden ingresar a crear una cuenta administrador, a buscar una cuenta administrador "Leer", tambien actualizar informacion sobre las cuentas de administrador y eliminar cuentas de administrador.
+Cuentas de administrador(CRUD) con esta ventana se puede ingresar con el boton crear una cuenta administrador, editar una cuenta administrador, tambien eliminar informacion sobre las cuentas de administrador, Ver usuarios y volver con el boton.
 
 ![Administrador](https://github.com/user-attachments/assets/f832fb54-8118-4686-87df-2345f7b21922)
 
 #
-Crear usuario administrador, se ingresan los datos como Nombre, Apellido, Rut, Calle, Numero de casa o dpto, Comuna, Región, Teléfono, CorreoElectronico, contraseña y confirmar contraseña, y al final se elige el tipo de usuario: Administrador, Usuario, Empresa, Entrenador.
+Crear usuario administrador, se ingresan los datos como Nombre, Apellido, Rut, Calle, Numero de casa o dpto, Comuna, Región, Teléfono, CorreoElectronico, contraseña y confirmar contraseña, y al final se elige el tipo de usuario: Administrador, Usuario, Empresa, Entrenador. Botones Crear cuenta y Volver.
 
 ![CrearAdministradores](https://github.com/user-attachments/assets/f69abe05-cd3a-4cfa-9d69-a045061c9bbe)
 
 #
-Editar administrador, aca podemos ingresar el correo para filtrar el usuario en el cual podemos editar todos sus datos, los cuales son Nombre, Apellido, Rut, Calle, Número de casa o dpto, Comuna, Regíon, Teléfono y CorreoElectronico. Abajo hay 4 opciones las cuales son Administrador, Usuario, Empresa y Entrenador para cambiar la informacion segun cual requiera elegir para realizar los cambios a la cuenta.
+Editar administrador, aca podemos ingresar el correo para filtrar el usuario en el cual podemos editar todos sus datos, los cuales son Nombre, Apellido, Rut, Calle, Número de casa o dpto, Comuna, Regíon, Teléfono y CorreoElectronico. Abajo hay 4 opciones las cuales son Administrador, Usuario, Empresa y Entrenador para cambiar la informacion segun cual requiera elegir para realizar los cambios a la cuenta y volver.
 
 ![EditarAdministrador](https://github.com/user-attachments/assets/ddefa274-6957-409f-a3f2-37d143b2a949)
 
