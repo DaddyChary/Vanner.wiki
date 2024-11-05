@@ -289,3 +289,44 @@ Ventanas que se deben modificar son las siguientes:
 
 - Observaciones generales:
 Se requieren de algunas modificaciones, ya que hay algunos componentes que no funcionan a la perfección, también hay algunas cosas del Front-End que se debe cambiar, como sacar el logo de la aplicación, para así ganar mas espacio en las ventanas diferentes, ahora por parte de Back-End, tanto los botones funcionan bien muestran los mensajes que se debería de mostrar cuando un dato esta correcto o incorrecto, los Edittext se llenan con los campos correspondiente, la única modificación o funcionalidad que está a medias es la tablas de la ventana editar ya que esta con cumple con lo esperado
+
+# Plan de Pruebas: Front-End y Back-End (04/11/2024)
+
+# Tareas de Front-End
+
+| Identificación del Caso | Ejecución de Prueba                                            | Descripción                                                                                                                                                 | Resultados Esperados                                                                                                              |
+|-------------------------|----------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------|
+| 01                      | Creación de nuevas pestañas                                    | Se requieren nuevas pestañas donde se puedan realizar "matches"; estas deben estar disponibles tanto para el usuario como para el admin. Una pestaña para visualizar trabajos en formato de tarjeta minimizada, también una vista general, y otra donde se pueda editar, agregar, y visualizar la empresa. | Nuevas pestañas: "matches" para usuario y admin, vista de trabajos en tarjeta, creación y edición de empresas, implementadas en el proyecto. |
+
+# Ejecución de Tareas de Front-End
+
+| Identificación del Caso | Ejecución de Prueba                                            | Descripción                                                                                                                                                 | Resultado |
+|-------------------------|----------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
+| 01                      | Creación de nuevas pestañas                                    | Se requieren nuevas pestañas donde se puedan realizar "matches"; estas deben estar disponibles tanto para el usuario como para el admin. Una pestaña para visualizar trabajos en formato de tarjeta minimizada, también una vista general, y otra donde se pueda editar, agregar, y visualizar la empresa. | Aprobado  |
+
+# Tareas de Back-End
+
+| Identificación del Caso | Ejecución de Prueba                                            | Descripción                                                                                                                                                 | Resultados Esperados                                                                                                              |
+|-------------------------|----------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------|
+| 01                      | Se implementó el perfil de empresa                             | Se requiere un perfil de empresa en el cual se puedan crear nuevos trabajos para los usuarios.                                                             | Que se puedan agregar nuevos empleos.                                                                                             |
+| 02                      | Implementación de front-end con back-end                       | Se requiere que las nuevas ventanas creadas en el front-end estén correctamente integradas con el back-end.                                                | Que al momento de ingresar con el usuario "empresa", la integración entre el front-end y el back-end sea visible y funcional.     |
+
+# Ejecución de Tareas de Back-End
+
+| Identificación del Caso | Ejecución de Prueba                                            | Descripción                                                                                                                                                 | Resultado |
+|-------------------------|----------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
+| 01                      | Se implementó el perfil de empresa                             | Se requiere un perfil de empresa en el cual se pueda acceder y realizar un CRUD completo en el perfil.                                                      | Aprobado  |
+| 02                      | Implementación de front-end con back-end                       | Se requiere que las nuevas ventanas creadas en el front-end estén correctamente integradas con el back-end.                                                 | Aprobado, realiza el mismo procedimiento con estas 4 tablas. |
+
+# Pruebas que se realizaron
+Al momento de ingresar con las credenciales correspondientes se nos abrirá una ventana en la cual hay una tarjeta con los datos del trabajo que ingresamos, y 2 botones, uno que es crear un nuevo empleo y aparecerá una ventana emergente en la cual se deberá ingresar los datos correspondientes.
+ 
+- Se hicieron pruebas con los EditText, para verificar si se ingresar datos, pero si mas bien hay algunos EditText que no están validados, es decir si en un EditText necesito ingresar un valor numérico, ingresa letras, número y hasta simbología.
+
+- También al momento de editar tampoco están los campos validados.
+Al momento de eliminar se elimina a la perfección tanto en la base de datos como en la aplicación.
+
+- Hay un botón sin funcionamiento que sería el cerrar sesion.
+
+# Observaciones generales:
+Si mas bien por parte del front-end hay algunos detalles en la ventana emergente que es para crear un nuevo empleo, ahora por parte del back-end faltaría solo algún funcionamiento de botones que serían 5 botones aproximado y los campos de EditText validarlos para que solo deje ingresar los datos solicitados
