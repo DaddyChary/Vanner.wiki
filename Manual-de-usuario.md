@@ -21,8 +21,11 @@ Versión de la aplicación Android Vanner 3.0
 9.	Soporte técnico
 #
 ### 3. Introducción
-- Descripción breve de la aplicación o página web.
-Vanner es una aplicación de citas que permite a los usuarios conocer personas mediante un sistema de botón para cambiar de personas. Los usuarios crean un perfil con fotos y una breve descripción. Al ver perfiles de otras personas, pueden apretar el botón para que cambie hacia la derecha si les interesa o a la izquierda si no. Si ambas personas aprietan el botón a la derecha (es decir, hay un interés mutuo), se crea un "match" y pueden comenzar a chatear dentro de la aplicación. Su principal enfoque es la simplicidad y rapidez para conectar con personas cercanas. Objetivo del manual: indicar que está diseñado para guiar al usuario en el uso correcto de la aplicación/página.
+- Descripción breve de la aplicación o página web:
+Vanner es una aplicación diseñada para facilitar la búsqueda de empleo de manera rápida y sencilla. Permite a los usuarios descubrir nuevas oportunidades laborales según sus intereses y habilidades. Al crear su perfil, los usuarios pueden incluir una foto, una breve descripción de sus competencias y experiencia, y especificar sus preferencias de trabajo. A medida que exploran las ofertas, pueden deslizar hacia la derecha si les interesa una oportunidad o hacia la izquierda si prefieren ver otras opciones. Cuando ambos, el candidato y el empleador, muestran interés, se crea una “conexión” que les permite iniciar una conversación directamente en la aplicación. Vanner busca hacer más fácil el proceso de encontrar el empleo adecuado, conectando de forma rápida y efectiva a candidatos y empleadores.
+
+- Objetivo del manual: ayudar al usuario a entender el funcionamiento de la aplicación para sacar el máximo provecho en su búsqueda de empleo y facilitar la comunicación con posibles empleadores.
+
 - Público objetivo: dirigido a (usuarios básicos).
 Vanner está principalmente dirigido a usuarios básicos. Esto se debe a que su diseño y funcionalidad son simples y fáciles de entender, sin requerir conocimientos avanzados de tecnología.
 Usuarios Básicos: La mayoría de los usuarios de Vanner encajan en este grupo, ya que la aplicación está diseñada para ser intuitiva. Las funciones principales, como deslizar perfiles con el botón y enviar mensajes, son accesibles para cualquier persona que tenga un mínimo de experiencia utilizando aplicaciones móviles.
