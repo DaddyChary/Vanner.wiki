@@ -2061,3 +2061,55 @@ public class Registro extends AppCompatActivity {
                 });
     }
 }
+
+#
+
+Final back-end
+
+#
+*Front-end
+## iniciar sesion y registro
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"       <!-- Ancho del layout que ocupará toda la pantalla -->
+    android:layout_height="match_parent"      <!-- Altura del layout que ocupará toda la pantalla -->
+    android:orientation="vertical"            <!-- Orientación de los elementos en vertical -->
+    android:background="@drawable/fondo1"     <!-- Fondo del layout con una imagen o color especificado en fondo1 -->
+    android:padding="16dp">                   <!-- Espacio alrededor de los elementos dentro del layout -->
+
+    <!-- Título (Logo) -->
+    <com.google.android.material.textview.MaterialTextView
+        android:layout_width="wrap_content"        <!-- Ancho del logo ajustado al contenido -->
+        android:layout_height="wrap_content"       <!-- Altura del logo ajustada al contenido -->
+        android:layout_marginTop="130dp"           <!-- Margen superior para separar el logo del borde superior -->
+        android:gravity="center"                   <!-- Centra el contenido dentro del logo (si lo hubiera) -->
+        android:background="@drawable/logoimg"     <!-- Imagen de fondo para el logo, especificada en logoimg -->
+        android:layout_gravity="center" />         <!-- Posiciona el logo en el centro del layout -->
+
+    <!-- Botón de Ingresar -->
+    <Button
+        android:id="@+id/loginButton"              <!-- ID para referenciar el botón en el código Java -->
+        android:layout_width="match_parent"        <!-- Ancho del botón ajustado al tamaño del layout (completo) -->
+        android:layout_height="wrap_content"       <!-- Altura ajustada al contenido del texto del botón -->
+        android:text="Ingresar"                    <!-- Texto que se muestra en el botón -->
+        android:textColor="#000000"                <!-- Color del texto en negro -->
+        android:backgroundTint="#FFD700"           <!-- Color de fondo dorado para el botón -->
+        android:textSize="20sp"                    <!-- Tamaño de la fuente en 20sp -->
+        android:textStyle="italic"                 <!-- Estilo de fuente en cursiva -->
+        android:layout_gravity="center"            <!-- Centra el botón horizontalmente en el layout -->
+        android:layout_marginTop="50dp"/>          <!-- Margen superior para separar el botón de la parte superior -->
+
+    <!-- Botón de Registrar -->
+    <Button
+        android:id="@+id/registroButton"           <!-- ID para referenciar el botón en el código Java -->
+        android:layout_width="match_parent"        <!-- Ancho del botón ajustado al tamaño del layout (completo) -->
+        android:layout_height="wrap_content"       <!-- Altura ajustada al contenido del texto del botón -->
+        android:text="Registrar"                   <!-- Texto que se muestra en el botón -->
+        android:layout_marginTop="24sp"            <!-- Margen superior para separar el botón del anterior -->
+        android:textColor="#000000"                <!-- Color del texto en negro -->
+        android:backgroundTint="#FFD700"           <!-- Color de fondo dorado para el botón -->
+        android:textSize="20sp"                    <!-- Tamaño de la fuente en 20sp -->
+        android:textStyle="italic"                 <!-- Estilo de fuente en cursiva -->
+        android:layout_gravity="center"/>          <!-- Centra el botón horizontalmente en el layout -->
+
+</LinearLayout>
