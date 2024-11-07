@@ -2113,3 +2113,403 @@ Final back-end
         android:layout_gravity="center"/>          <!-- Centra el botón horizontalmente en el layout -->
 
 </LinearLayout>
+
+#
+
+## Administrador
+
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"          <!-- Ancho del layout que ocupa todo el ancho de la pantalla -->
+    android:layout_height="match_parent"         <!-- Altura del layout que ocupa toda la altura de la pantalla -->
+    android:background="@drawable/fondo1">       <!-- Imagen de fondo especificada en fondo1 -->
+
+    <!-- Imagen del logo centrado en la parte superior -->
+    <com.google.android.material.textview.MaterialTextView
+        android:layout_width="wrap_content"              <!-- Ancho ajustado al contenido -->
+        android:layout_height="wrap_content"             <!-- Altura ajustada al contenido -->
+        android:layout_marginTop="80dp"                  <!-- Margen superior para separar del borde superior -->
+        android:gravity="center"                         <!-- Centrado del contenido dentro de la vista -->
+        android:background="@drawable/logoimg"           <!-- Imagen de fondo del logo, especificada en logoimg -->
+        app:layout_constraintTop_toTopOf="parent"        <!-- Posición en la parte superior del layout padre -->
+        app:layout_constraintStart_toStartOf="parent"    <!-- Posición alineada al inicio del layout padre -->
+        app:layout_constraintEnd_toEndOf="parent" />     <!-- Posición alineada al final del layout padre -->
+
+    <!-- Título "Administrador" centrado debajo del logo -->
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/titleAdmin"                      <!-- ID para referenciar el título en el código -->
+        android:layout_width="wrap_content"              <!-- Ancho ajustado al contenido del texto -->
+        android:layout_height="wrap_content"             <!-- Altura ajustada al contenido del texto -->
+        android:text=" Administrador "                   <!-- Texto que se mostrará en el título -->
+        android:textColor="#000000"                      <!-- Color del texto en negro -->
+        android:textSize="30sp"                          <!-- Tamaño de fuente de 30sp -->
+        android:textStyle="italic"                       <!-- Estilo de fuente en cursiva -->
+        android:background="#FFD700"                     <!-- Fondo dorado detrás del texto -->
+        android:layout_marginTop="280dp"                 <!-- Margen superior para separar del logo -->
+        app:layout_constraintTop_toTopOf="parent"        <!-- Posición en relación a la parte superior del layout padre -->
+        app:layout_constraintStart_toStartOf="parent"    <!-- Alineado al inicio del layout padre -->
+        app:layout_constraintEnd_toEndOf="parent" />     <!-- Alineado al final del layout padre -->
+
+    <!-- Botón para Crear -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnCrear"                        <!-- ID para referenciar el botón en el código -->
+        android:layout_width="wrap_content"              <!-- Ancho ajustado al contenido -->
+        android:layout_height="wrap_content"             <!-- Altura ajustada al contenido -->
+        android:text="CREAR"                             <!-- Texto del botón -->
+        android:textColor="#000000"                      <!-- Color del texto en negro -->
+        android:backgroundTint="#FFD700"                 <!-- Color de fondo dorado -->
+        android:textSize="20sp"                          <!-- Tamaño de fuente de 20sp -->
+        android:textStyle="italic"                       <!-- Estilo de fuente en cursiva -->
+        android:layout_marginTop="24dp"                  <!-- Margen superior para separación con el título -->
+        app:layout_constraintTop_toBottomOf="@id/titleAdmin"   <!-- Ubicado debajo del título "Administrador" -->
+        app:layout_constraintStart_toStartOf="parent"    <!-- Alineado al inicio del layout padre -->
+        app:layout_constraintEnd_toEndOf="parent" />     <!-- Alineado al final del layout padre -->
+
+    <!-- Botón para Editar -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnEditar"                       <!-- ID para referenciar el botón en el código -->
+        android:layout_width="wrap_content"              <!-- Ancho ajustado al contenido -->
+        android:layout_height="wrap_content"             <!-- Altura ajustada al contenido -->
+        android:text="EDITAR"                            <!-- Texto del botón -->
+        android:textColor="#000000"                      <!-- Color del texto en negro -->
+        android:backgroundTint="#FFD700"                 <!-- Color de fondo dorado -->
+        android:textSize="20sp"                          <!-- Tamaño de fuente de 20sp -->
+        android:textStyle="italic"                       <!-- Estilo de fuente en cursiva -->
+        android:layout_marginTop="16dp"                  <!-- Margen superior para separación con el botón Crear -->
+        app:layout_constraintTop_toBottomOf="@id/btnCrear" <!-- Ubicado debajo del botón Crear -->
+        app:layout_constraintStart_toStartOf="parent"    <!-- Alineado al inicio del layout padre -->
+        app:layout_constraintEnd_toEndOf="parent" />     <!-- Alineado al final del layout padre -->
+
+    <!-- Botón para Eliminar -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnEliminar"                    <!-- ID para referenciar el botón en el código -->
+        android:layout_width="wrap_content"             <!-- Ancho ajustado al contenido -->
+        android:layout_height="wrap_content"            <!-- Altura ajustada al contenido -->
+        android:text="ELIMINAR"                         <!-- Texto del botón -->
+        android:textColor="#000000"                     <!-- Color del texto en negro -->
+        android:backgroundTint="#FFD700"                <!-- Color de fondo dorado -->
+        android:textSize="20sp"                         <!-- Tamaño de fuente de 20sp -->
+        android:textStyle="italic"                      <!-- Estilo de fuente en cursiva -->
+        android:layout_marginTop="16dp"                 <!-- Margen superior para separación con el botón Editar -->
+        app:layout_constraintTop_toBottomOf="@id/btnEditar" <!-- Ubicado debajo del botón Editar -->
+        app:layout_constraintStart_toStartOf="parent"   <!-- Alineado al inicio del layout padre -->
+        app:layout_constraintEnd_toEndOf="parent" />    <!-- Alineado al final del layout padre -->
+
+    <!-- Botón para Ver Usuarios -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnVerUsuarios"                 <!-- ID para referenciar el botón en el código -->
+        android:layout_width="wrap_content"             <!-- Ancho ajustado al contenido -->
+        android:layout_height="wrap_content"            <!-- Altura ajustada al contenido -->
+        android:text="VER USUARIOS"                     <!-- Texto del botón -->
+        android:textColor="#000000"                     <!-- Color del texto en negro -->
+        android:backgroundTint="#FFD700"                <!-- Color de fondo dorado -->
+        android:textSize="20sp"                         <!-- Tamaño de fuente de 20sp -->
+        android:textStyle="italic"                      <!-- Estilo de fuente en cursiva -->
+        android:layout_marginTop="24dp"                 <!-- Margen superior para separación con el botón Eliminar -->
+        app:layout_constraintTop_toBottomOf="@id/btnEliminar" <!-- Ubicado debajo del botón Eliminar -->
+        app:layout_constraintStart_toStartOf="parent"   <!-- Alineado al inicio del layout padre -->
+        app:layout_constraintEnd_toEndOf="parent" />    <!-- Alineado al final del layout padre -->
+
+    <!-- Botón para Volver -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_volveradministrador"        <!-- ID para referenciar el botón en el código -->
+        android:layout_width="wrap_content"             <!-- Ancho ajustado al contenido -->
+        android:layout_height="wrap_content"            <!-- Altura ajustada al contenido -->
+        android:text="Volver"                           <!-- Texto del botón -->
+        android:textColor="#000000"                     <!-- Color del texto en negro -->
+        android:backgroundTint="#FFD700"                <!-- Color de fondo dorado -->
+        android:textSize="20sp"                         <!-- Tamaño de fuente de 20sp -->
+        android:textStyle="italic"                      <!-- Estilo de fuente en cursiva -->
+        android:layout_marginTop="24dp"                 <!-- Margen superior para separación con el botón Ver Usuarios -->
+        app:layout_constraintTop_toBottomOf="@id/btnVerUsuarios" <!-- Ubicado debajo del botón Ver Usuarios -->
+        app:layout_constraintStart_toStartOf="parent"   <!-- Alineado al inicio del layout padre -->
+        app:layout_constraintEnd_toEndOf="parent" />    <!-- Alineado al final del layout padre -->
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
+#
+
+## Crear Usuario Administrador
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:material="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fondo1">
+
+    <!-- Contenedor principal con orientación vertical para alinear elementos en el centro -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <!-- ScrollView para hacer desplazable el formulario si el contenido supera la pantalla -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:fillViewport="true">
+
+            <!-- Contenedor para los campos del formulario con padding para espaciamiento -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <!-- Campo de texto para ingresar el nombre -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Nombre"
+                    android:textColorHint="#d0d3d4"
+                    android:layout_marginBottom="8dp">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/et_nombre"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColor="#FFD700" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Campo de texto para ingresar el apellido -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Apellido"
+                    android:textColorHint="#d0d3d4"
+                    android:layout_marginBottom="8dp">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/et_apellido"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColor="#FFD700" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Campo de texto para ingresar el rut -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Rut"
+                    android:textColorHint="#d0d3d4"
+                    android:layout_marginBottom="8dp">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/et_Rut"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColor="#FFD700" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Campo de texto para ingresar la calle -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Calle"
+                    android:textColorHint="#d0d3d4"
+                    android:layout_marginBottom="8dp">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/et_calle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColor="#FFD700" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Campo para el número de casa o departamento -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Número de casa o departamento"
+                    android:textColorHint="#d0d3d4"
+                    android:layout_marginBottom="8dp">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/et_numeroCasa"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColor="#FFD700" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Campo de texto para la comuna -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Comuna"
+                    android:textColorHint="#d0d3d4"
+                    android:layout_marginBottom="8dp">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/et_comuna"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColor="#FFD700" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Campo de texto para la región -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Región"
+                    android:textColorHint="#d0d3d4"
+                    android:layout_marginBottom="8dp">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/et_region"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColor="#FFD700" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Campo de texto para el teléfono, con input type de teléfono -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Teléfono"
+                    android:textColorHint="#d0d3d4"
+                    android:layout_marginBottom="8dp">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/et_telefono"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColor="#FFD700"
+                        android:inputType="phone" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Campo de texto para el email con input type de email -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="CorreoElectronico@gmail.cl"
+                    android:textColorHint="#d0d3d4"
+                    android:layout_marginBottom="8dp">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/et_correo"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColor="#FFD700"
+                        android:inputType="textEmailAddress" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Campo de texto para la contraseña -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Contraseña"
+                    android:textColorHint="#d0d3d4"
+                    android:layout_marginBottom="8dp">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/et_password"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColor="#FFD700"
+                        android:inputType="textPassword" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Campo de texto para confirmar contraseña -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Confirmar Contraseña"
+                    android:textColorHint="#d0d3d4"
+                    android:layout_marginBottom="8dp">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/et_confirmPassword"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColor="#FFD700"
+                        android:inputType="textPassword" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Grupo de radio botones para seleccionar el tipo de usuario -->
+                <RadioGroup
+                    android:id="@+id/rgGrupoTipo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <!-- Opciones de tipo de usuario: Administrador, Usuario, Empresa, Entrenador -->
+                    <RadioButton
+                        android:id="@+id/rb_administrador"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Administrador"
+                        android:textColor="#d0d3d4"
+                        android:gravity="center"
+                        android:layout_marginEnd="8dp"
+                        android:layout_marginBottom="8dp" />
+
+                    <RadioButton
+                        android:id="@+id/rb_usuario"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Usuario"
+                        android:textColor="#d0d3d4"
+                        android:gravity="center"
+                        android:layout_marginEnd="8dp"
+                        android:layout_marginBottom="8dp" />
+
+                    <RadioButton
+                        android:id="@+id/rb_empresa"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Empresa"
+                        android:textColor="#d0d3d4"
+                        android:gravity="center"
+                        android:layout_marginEnd="8dp"
+                        android:layout_marginBottom="8dp" />
+
+                    <RadioButton
+                        android:id="@+id/rb_entrenador"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Entrenador"
+                        android:textColor="#d0d3d4"
+                        android:gravity="center"
+                        android:layout_marginEnd="8dp"
+                        android:layout_marginBottom="8dp" />
+                </RadioGroup>
+
+                <!-- Botón para crear la cuenta -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_crear"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    android:text="Crear cuenta"
+                    android:layout_margin="16dp"
+                    android:textColor="#000000"
+                    android:backgroundTint="#FFD700"
+                    android:textSize="20sp"
+                    android:textStyle="italic"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginTop="8dp" />
+
+                <!-- Botón para volver a la pantalla anterior -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_volver"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Volver"
+                    android:textColor="#d0d3d4"
+                    android:backgroundTint="#111111"
+                    android:textSize="20sp"
+                    android:textStyle="italic"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginBottom="16dp" />
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
+
