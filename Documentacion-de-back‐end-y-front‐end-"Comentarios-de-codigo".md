@@ -1660,3 +1660,404 @@ public class PerfilEmpresa extends AppCompatActivity {
 
 ## Carpeta UI PerfilUsuario
 
+package ui;
+
+// Importaciones necesarias para el funcionamiento de la actividad
+import android.content.Intent;
+import android.os.Bundle;
+import android.text.TextUtils;
+import android.util.Log;
+import android.view.View;
+import android.widget.Button;
+import android.widget.EditText;
+import android.widget.ImageView;
+import android.widget.Toast;
+
+import androidx.annotation.Nullable;
+import androidx.appcompat.app.AppCompatActivity;
+
+import com.example.socialab2.R;
+import com.google.firebase.auth.FirebaseAuth;
+import com.google.firebase.auth.FirebaseUser;
+import com.google.firebase.database.DataSnapshot;
+import com.google.firebase.database.DatabaseError;
+import com.google.firebase.database.DatabaseReference;
+import com.google.firebase.database.FirebaseDatabase;
+import com.google.firebase.database.ValueEventListener;
+
+import java.util.HashMap;
+import java.util.Map;
+
+import models.User;
+
+public class Perfilusuario extends AppCompatActivity {
+
+    // Declaración de variables para elementos de UI y Firebase
+    private Button btn_edit, btn_delete, btn_logout;
+    private EditText et_nombre, et_apellido, et_Rut, et_calle, et_numeroCasa, et_comuna, et_region, et_telefono, et_email, Espelizacion;
+    private DatabaseReference databaseReference;
+    private ImageView profileImage;
+
+    @Override
+    protected void onCreate(@Nullable Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.perfilusuario);
+
+        // Inicializa los elementos de UI
+        profileImage = findViewById(R.id.profileImage);
+        btn_edit = findViewById(R.id.btn_edit);
+        btn_delete = findViewById(R.id.btn_delete);
+        btn_logout = findViewById(R.id.btn_logout);
+        et_nombre = findViewById(R.id.et_nombre);
+        et_apellido = findViewById(R.id.et_apellido);
+        et_Rut = findViewById(R.id.et_Rut);
+        et_calle = findViewById(R.id.et_calle);
+        et_numeroCasa = findViewById(R.id.et_numeroCasa);
+        et_comuna = findViewById(R.id.et_comuna);
+        et_region = findViewById(R.id.et_region);
+        et_telefono = findViewById(R.id.et_telefono);
+        et_email = findViewById(R.id.et_email);
+        Espelizacion = findViewById(R.id.Especialización);
+
+        // Obtiene el ID del usuario de la intención
+        String userId = getIntent().getStringExtra("userId");
+        databaseReference = FirebaseDatabase.getInstance().getReference("usuarios");
+
+        // Carga datos del usuario si el ID es válido
+        if (userId != null) {
+            FirebaseUser user = FirebaseAuth.getInstance().getCurrentUser();
+            cargarDatosUsuario(user);
+        }
+
+        // Configura los listeners para botones de editar, eliminar y cerrar sesión
+        btn_edit.setOnClickListener(view -> actualizarPerfil());
+        btn_delete.setOnClickListener(view -> eliminarPerfil());
+        btn_logout.setOnClickListener(view -> {
+            Intent intent = new Intent(Perfilusuario.this, Login.class);
+            startActivity(intent);
+            finish();
+        });
+    }
+
+    // Carga los datos del usuario desde Firebase y los muestra en la UI
+    private void cargarDatosUsuario(FirebaseUser user) {
+        if (user == null) {
+            Toast.makeText(Perfilusuario.this, "Usuario no autenticado", Toast.LENGTH_SHORT).show();
+            return;
+        }
+
+        String id = user.getUid();
+        databaseReference.child(id).addListenerForSingleValueEvent(new ValueEventListener() {
+            @Override
+            public void onDataChange(DataSnapshot dataSnapshot) {
+                if (dataSnapshot.exists()) {
+                    User usuario = dataSnapshot.getValue(User.class);
+                    if (usuario != null) {
+                        // Muestra los datos del usuario en los campos correspondientes
+                        et_nombre.setText(usuario.getName());
+                        et_apellido.setText(usuario.getLastName());
+                        et_Rut.setText(usuario.getRut());
+                        et_calle.setText(usuario.getStreet());
+                        et_numeroCasa.setText(usuario.getnHome());
+                        et_comuna.setText(usuario.getCommune());
+                        et_region.setText(usuario.getRegion());
+                        et_telefono.setText(usuario.getPhone());
+                        et_email.setText(usuario.getMail());
+                        Espelizacion.setText(usuario.getSpecialization());
+                    }
+                } else {
+                    Toast.makeText(Perfilusuario.this, "No se encontraron datos del usuario", Toast.LENGTH_SHORT).show();
+                }
+            }
+
+            @Override
+            public void onCancelled(DatabaseError databaseError) {
+                Toast.makeText(Perfilusuario.this, "Error al cargar los datos: " + databaseError.getMessage(), Toast.LENGTH_SHORT).show();
+                Log.e("FirebaseError", "Error al cargar datos: ", databaseError.toException());
+            }
+        });
+    }
+
+    // Actualiza el perfil del usuario en Firebase
+    private void actualizarPerfil() {
+        // Obtiene los datos ingresados por el usuario en la UI
+        String nombre = et_nombre.getText().toString();
+        String apellido = et_apellido.getText().toString();
+        String rut = et_Rut.getText().toString();
+        String direccion = et_calle.getText().toString();
+        String numeroCasa = et_numeroCasa.getText().toString();
+        String comuna = et_comuna.getText().toString();
+        String region = et_region.getText().toString();
+        String telefono = et_telefono.getText().toString();
+        String correo = et_email.getText().toString();
+        String specilization = Espelizacion.getText().toString();
+
+        // Verifica si algún campo está vacío
+        if (TextUtils.isEmpty(nombre) || TextUtils.isEmpty(apellido) || TextUtils.isEmpty(rut) || TextUtils.isEmpty(direccion)
+                || TextUtils.isEmpty(numeroCasa) || TextUtils.isEmpty(comuna) || TextUtils.isEmpty(region)
+                || TextUtils.isEmpty(telefono) || TextUtils.isEmpty(correo) || TextUtils.isEmpty(specilization)) {
+            Toast.makeText(Perfilusuario.this, "Por favor, complete todos los campos", Toast.LENGTH_SHORT).show();
+            return;
+        }
+
+        // Valida el RUT
+        if (!validarRut(rut)) {
+            Toast.makeText(Perfilusuario.this, "RUT inválido", Toast.LENGTH_SHORT).show();
+            return;
+        }
+
+        FirebaseUser user = FirebaseAuth.getInstance().getCurrentUser();
+        if (user != null) {
+            String userId = user.getUid();
+            DatabaseReference databaseReference = FirebaseDatabase.getInstance().getReference("usuarios").child(userId);
+
+            // Crea un mapa con los datos actualizados
+            Map<String, Object> actualizaciones = new HashMap<>();
+            actualizaciones.put("name", nombre);
+            actualizaciones.put("lastName", apellido);
+            actualizaciones.put("rut", rut);
+            actualizaciones.put("street", direccion);
+            actualizaciones.put("nHome", numeroCasa);
+            actualizaciones.put("commune", comuna);
+            actualizaciones.put("region", region);
+            actualizaciones.put("phone", telefono);
+            actualizaciones.put("mail", correo);
+            actualizaciones.put("specialization", specilization);
+
+            // Actualiza los datos en Firebase
+            databaseReference.updateChildren(actualizaciones)
+                    .addOnSuccessListener(aVoid -> Toast.makeText(Perfilusuario.this, "Perfil actualizado", Toast.LENGTH_SHORT).show())
+                    .addOnFailureListener(e -> Toast.makeText(Perfilusuario.this, "Error al actualizar el perfil", Toast.LENGTH_SHORT).show());
+        } else {
+            Toast.makeText(Perfilusuario.this, "Error: Usuario no autenticado", Toast.LENGTH_SHORT).show();
+        }
+    }
+
+    // Valida el RUT usando el algoritmo de dígito verificador chileno
+    private boolean validarRut(String rut) {
+        rut = rut.replace(".", "").replace("-", "");
+        if (rut.length() < 2) {
+            return false;
+        }
+
+        String rutCuerpo = rut.substring(0, rut.length() - 1);
+        char dv = rut.charAt(rut.length() - 1);
+
+        int rutNumero;
+        try {
+            rutNumero = Integer.parseInt(rutCuerpo);
+        } catch (NumberFormatException e) {
+            return false;
+        }
+
+        int m = 0, s = 1;
+        while (rutNumero != 0) {
+            s = (s + rutNumero % 10 * (9 - m++ % 6)) % 11;
+            rutNumero /= 10;
+        }
+
+        char dvCalculado = (s > 0) ? (char) (s + 47) : 'K';
+        return dvCalculado == dv;
+    }
+
+    // Elimina el perfil del usuario tanto de Firebase como de la autenticación
+    private void eliminarPerfil() {
+        FirebaseUser user = FirebaseAuth.getInstance().getCurrentUser();
+
+        if (user != null) {
+            String userId = user.getUid();
+            DatabaseReference databaseReference = FirebaseDatabase.getInstance().getReference("usuarios");
+
+            // Elimina el perfil de Firebase y luego la autenticación
+            databaseReference.child(userId).removeValue()
+                    .addOnSuccessListener(aVoid -> {
+                        user.delete().addOnCompleteListener(task -> {
+                            if (task.isSuccessful()) {
+                                Toast.makeText(Perfilusuario.this, "Perfil y autenticación eliminados", Toast.LENGTH_SHORT).show();
+                                Intent intent = new Intent(Perfilusuario.this, Login.class);
+                                startActivity(intent);
+                                finish();
+                            } else {
+                                Toast.makeText(Perfilusuario.this, "Error al eliminar la autenticación", Toast.LENGTH_SHORT).show();
+                            }
+                        });
+                    })
+                    .addOnFailureListener(e -> Toast.makeText(Perfilusuario.this, "Error al eliminar el perfil", Toast.LENGTH_SHORT).show());
+        } else {
+            Toast.makeText(Perfilusuario.this, "Error: Usuario no autenticado", Toast.LENGTH_SHORT).show();
+        }
+    }
+}
+
+#
+
+## Carpeta UI Registro
+
+package ui;
+
+import android.content.Intent;
+import android.os.Bundle;
+import android.text.TextUtils;
+import android.util.Log;
+import android.widget.Button;
+import android.widget.EditText;
+import android.widget.RadioButton;
+import android.widget.RadioGroup;
+import android.widget.Toast;
+
+import androidx.annotation.Nullable;
+import androidx.appcompat.app.AppCompatActivity;
+
+import com.example.socialab2.R;
+import com.google.firebase.FirebaseApp;
+import com.google.firebase.auth.FirebaseAuth;
+import com.google.firebase.auth.FirebaseUser;
+import com.google.firebase.database.DatabaseReference;
+import com.google.firebase.database.FirebaseDatabase;
+
+import activities.MainActivity;
+import models.User;
+
+public class Registro extends AppCompatActivity {
+
+    // Declaración de variables para Firebase Authentication y Firebase Database
+    private FirebaseAuth mAuth;
+    private DatabaseReference databaseReference;
+
+    // Declaración de elementos de la interfaz gráfica
+    private EditText emailRegister, passwordRegister, confirmPasswordRegister;
+    private Button buttonRegister, backButtonRegister;
+    private RadioGroup rgGrupoTipo;
+    private RadioButton rbEntrenador, rbAdministrador, rbUsuario, rbEmpresa;
+
+    @Override
+    protected void onCreate(@Nullable Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.registro);
+
+        // Inicializa Firebase Database y obtiene la referencia a la base de datos "users"
+        FirebaseDatabase database = FirebaseDatabase.getInstance();
+        databaseReference = database.getReference("users");
+
+        // Inicializa Firebase Auth
+        mAuth = FirebaseAuth.getInstance();
+        FirebaseApp.initializeApp(this);
+
+        // Asigna los elementos de la vista a las variables
+        rgGrupoTipo = findViewById(R.id.rgGrupoTipo);
+        rbEntrenador = findViewById(R.id.rb_entrenador);
+        rbAdministrador = findViewById(R.id.rb_administrador);
+        rbUsuario = findViewById(R.id.rb_usuario);
+        rbEmpresa = findViewById(R.id.rb_empresa);
+        emailRegister = findViewById(R.id.emailRegister);
+        passwordRegister = findViewById(R.id.passwordRegister);
+        confirmPasswordRegister = findViewById(R.id.confirmPasswordRegister);
+        buttonRegister = findViewById(R.id.buttonRegister);
+        backButtonRegister = findViewById(R.id.backButtonRegister);
+
+        // Configuración del botón "backButtonRegister" para regresar a la actividad principal (MainActivity)
+        backButtonRegister.setOnClickListener(view -> {
+            Intent intent = new Intent(Registro.this, MainActivity.class);
+            startActivity(intent);
+        });
+
+        // Configuración del botón "buttonRegister" para registrar al usuario
+        buttonRegister.setOnClickListener(view -> {
+            // Obtiene los valores de los campos de texto
+            String email = emailRegister.getText().toString().trim();
+            String password = passwordRegister.getText().toString().trim();
+            String confirmPassword = confirmPasswordRegister.getText().toString().trim();
+
+            // Obtiene el tipo de usuario seleccionado usando el método obtenerTipoUsuario
+            String tipoUsuario = obtenerTipoUsuario();
+
+            // Llama al método guardarUsuario para validar y guardar el usuario en Firebase
+            guardarUsuario(email, password, confirmPassword, tipoUsuario);
+        });
+    }
+
+    // Método para obtener el tipo de usuario seleccionado en el RadioGroup
+    private String obtenerTipoUsuario() {
+        int selectedId = rgGrupoTipo.getCheckedRadioButtonId();
+        if (selectedId == rbAdministrador.getId()) {
+            return "Administrador";
+        } else if (selectedId == rbUsuario.getId()) {
+            return "Usuario";
+        } else if (selectedId == rbEmpresa.getId()) {
+            return "Empresa";
+        } else if (selectedId == rbEntrenador.getId()) {
+            return "Entrenador";
+        }
+        return "General";  // Valor predeterminado si no se selecciona nada
+    }
+
+    // Método para validar los campos de entrada y guardar el usuario
+    private void guardarUsuario(String email, String password, String confirmPassword, String tipoUsuario) {
+
+        // Verifica que todos los campos estén completos
+        if (TextUtils.isEmpty(email) || TextUtils.isEmpty(password) || TextUtils.isEmpty(confirmPassword)) {
+            Toast.makeText(Registro.this, "Por favor, complete todos los campos", Toast.LENGTH_SHORT).show();
+            return;
+        }
+
+        // Valida que el correo sea de Gmail
+        if (!email.endsWith("@gmail.com")) {
+            Toast.makeText(Registro.this, "Ingrese un correo Gmail válido", Toast.LENGTH_SHORT).show();
+            return;
+        }
+
+        // Verifica que las contraseñas coincidan y tengan al menos 6 caracteres
+        if (password.length() < 6 || !password.equals(confirmPassword)) {
+            Toast.makeText(Registro.this, "Las contraseñas no coinciden o son menores a 6 caracteres", Toast.LENGTH_SHORT).show();
+            return;
+        }
+
+        // Llama al método registerUser para registrar al usuario en Firebase Authentication
+        registerUser(email, password, tipoUsuario);
+    }
+
+    // Método para registrar el usuario en Firebase Authentication
+    private void registerUser(String email, String password, String tipoUsuario) {
+        mAuth.createUserWithEmailAndPassword(email, password)
+                .addOnCompleteListener(this, task -> {
+                    if (task.isSuccessful()) {
+                        // Si el registro es exitoso, obtiene el usuario actual y guarda datos adicionales
+                        FirebaseUser user = mAuth.getCurrentUser();
+                        guardarDatosAdicionales(user, email, tipoUsuario);
+                    } else {
+                        // Muestra un mensaje de error si el registro falla
+                        Toast.makeText(Registro.this, "Error en el registro: " + task.getException().getMessage(), Toast.LENGTH_SHORT).show();
+                    }
+                });
+    }
+
+    // Método para guardar datos adicionales en Firebase Database
+    private void guardarDatosAdicionales(FirebaseUser user, String email, String tipoUsuario) {
+        if (user == null) {
+            Toast.makeText(Registro.this, "Usuario no autenticado", Toast.LENGTH_SHORT).show();
+            return;
+        }
+
+        // Obtiene el ID del usuario
+        String id = user.getUid();
+
+        // Crea un objeto User con la información básica
+        User usuario = new User("", "", "", "", "", "", "", email, tipoUsuario, "N/A", "");
+
+        // Define la referencia de la base de datos y guarda el objeto User usando el UID del usuario
+        DatabaseReference databaseReference = FirebaseDatabase.getInstance().getReference("usuarios");
+
+        databaseReference.child(id).setValue(usuario)
+                .addOnSuccessListener(aVoid -> {
+                    // Muestra un mensaje de éxito y redirige a la pantalla de inicio de sesión (Login)
+                    Toast.makeText(Registro.this, "Registro exitoso", Toast.LENGTH_SHORT).show();
+                    Intent intent = new Intent(Registro.this, Login.class);
+                    startActivity(intent);
+                })
+                .addOnFailureListener(e -> {
+                    // Muestra un mensaje de error si falla el guardado
+                    Toast.makeText(Registro.this, "Error al guardar los datos: " + e.getMessage(), Toast.LENGTH_SHORT).show();
+                    Log.e("FirebaseError", "Error al guardar datos: ", e);
+                });
+    }
+}
