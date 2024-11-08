@@ -176,3 +176,15 @@ El documentador del proyecto está trabajando en el manual de usuario, pero el p
 
 ## Conclusión:
 El proyecto "Vanner" continúa avanzando gracias al trabajo colaborativo de todos los equipos. La implementación de cambios en las ventanas y la validación de funcionalidades son prioridades para alcanzar los objetivos planteados. El equipo de QA está contribuyendo a la estabilidad del proyecto mediante pruebas sistemáticas, mientras que el equipo de documentación trabaja para alinear el manual de usuario con las actualizaciones frecuentes.
+
+## 05/11/24 y 07/11/24: Sin Reunión de Avance
+
+## Resumen: 
+Durante los días 5, 6 y 7 de noviembre de 2024, no se realizaron reuniones formales de avance. Aunque cada equipo (front-end, back-end, QA y documentación) trabajó en sus tareas, hubo retrasos en algunas áreas que nos impidieron subir todos los avances al repositorio de GitHub.
+
+## Detalles:
+* 05/11/24: No hubo reunión de equipo, pero los miembros avanzaron en sus tareas de forma independiente. Sin embargo, algunas tareas quedaron pendientes, por lo que no se pudo hacer el push al repositorio.
+* 06/11/24: Continuamos trabajando en las tareas asignadas. Aunque se logró avanzar, aún teníamos algunos puntos pendientes, así que tampoco subimos el progreso a GitHub.
+* 07/11/24: No tuvimos reunión de avance este día. Cada equipo siguió trabajando, pero el desarrollo no estaba listo para reflejarse en el repositorio debido a que ciertos detalles aún estaban en proceso.
+## Conclusion: 
+aunque hemos avanzado en el desarrollo, los pendientes y ciertos retrasos han impedido que actualicemos el repositorio de GitHub como estaba previsto.
