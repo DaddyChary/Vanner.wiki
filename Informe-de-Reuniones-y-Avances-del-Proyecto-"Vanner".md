@@ -188,3 +188,38 @@ Durante los días 5, 6 y 7 de noviembre de 2024, no se realizaron reuniones form
 * 07/11/24: No tuvimos reunión de avance este día. Cada equipo siguió trabajando, pero el desarrollo no estaba listo para reflejarse en el repositorio debido a que ciertos detalles aún estaban en proceso.
 ## Conclusion: 
 aunque hemos avanzado en el desarrollo, los pendientes y ciertos retrasos han impedido que actualicemos el repositorio de GitHub como estaba previsto.
+
+## Fecha de reuniones desde el dia 11/11/24 al 15/11/24.
+
+## Fecha de la reunión: 11/11/2024
+
+## Resumen de la Reunión y Objetivos Finales
+* El líder del proyecto explicó las tareas específicas para cada equipo involucrado: Front-end, Back-end, QA, y Documentación. El objetivo principal es completar todas las tareas antes del jueves a las 23:59, ya que esta será la última revisión del proyecto antes de la entrega de la versión final de la beta al cliente.
+
+## Tareas por Área:
+1. Front-end:
+
+* Objetivo: Completar todas las ventanas de la interfaz. Aunque se estima que faltan tres ventanas, el equipo deberá enfocarse en los detalles finales, incluyendo ajustes de colores y estructura del contenido en cada ventana.
+Responsabilidad: Revisión y optimización visual de cada pantalla para garantizar una experiencia coherente y profesional.
+
+2. Back-end:
+
+* Objetivo: Finalizar la lógica del proyecto "Vanner". Sin embargo, el desarrollo en back-end avanzará en sincronía con el estado de las ventanas de front-end, ya que la funcionalidad del sistema depende en gran parte de la disponibilidad de estas interfaces.
+Responsabilidad: Asegurar la integración con el front-end conforme al avance para una lógica completa y funcional.
+
+3. QA (Calidad):
+
+* Objetivo: Realizar pruebas exhaustivas de cada actualización en el código, verificando al menos dos veces al día los avances en Git.
+Responsabilidad: Completar la documentación de errores y sus soluciones. Este proceso garantizará la estabilidad y calidad de la versión beta antes de la entrega.
+
+4. Documentación:
+
+* Objetivo: Finalizar todos los documentos, que incluyen:
+Manual de usuario
+Registro de reuniones
+Documentación del código (tanto para Front-end como Back-end)
+Responsabilidad: Completar estos documentos garantizará una base sólida para el usuario final y para cualquier ajuste técnico posterior.
+
+## Conclusión
+
+* El equipo trabajará intensamente esta semana para lograr la meta y presentar al cliente la versión beta de "Vanner". El cliente realizará una prueba exhaustiva de la aplicación y revisará la documentación, lo que determinará la aprobación final del proyecto.   
