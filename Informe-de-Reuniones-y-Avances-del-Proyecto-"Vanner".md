@@ -200,17 +200,17 @@ aunque hemos avanzado en el desarrollo, los pendientes y ciertos retrasos han im
 1. Front-end:
 
 * Objetivo: Completar todas las ventanas de la interfaz. Aunque se estima que faltan tres ventanas, el equipo deberá enfocarse en los detalles finales, incluyendo ajustes de colores y estructura del contenido en cada ventana.
-Responsabilidad: Revisión y optimización visual de cada pantalla para garantizar una experiencia coherente y profesional.
+* Responsabilidad: Revisión y optimización visual de cada pantalla para garantizar una experiencia coherente y profesional.
 
 2. Back-end:
 
 * Objetivo: Finalizar la lógica del proyecto "Vanner". Sin embargo, el desarrollo en back-end avanzará en sincronía con el estado de las ventanas de front-end, ya que la funcionalidad del sistema depende en gran parte de la disponibilidad de estas interfaces.
-Responsabilidad: Asegurar la integración con el front-end conforme al avance para una lógica completa y funcional.
+* Responsabilidad: Asegurar la integración con el front-end conforme al avance para una lógica completa y funcional.
 
 3. QA (Calidad):
 
 * Objetivo: Realizar pruebas exhaustivas de cada actualización en el código, verificando al menos dos veces al día los avances en Git.
-Responsabilidad: Completar la documentación de errores y sus soluciones. Este proceso garantizará la estabilidad y calidad de la versión beta antes de la entrega.
+* Responsabilidad: Completar la documentación de errores y sus soluciones. Este proceso garantizará la estabilidad y calidad de la versión beta antes de la entrega.
 
 4. Documentación:
 
@@ -218,7 +218,7 @@ Responsabilidad: Completar la documentación de errores y sus soluciones. Este p
 Manual de usuario
 Registro de reuniones
 Documentación del código (tanto para Front-end como Back-end)
-Responsabilidad: Completar estos documentos garantizará una base sólida para el usuario final y para cualquier ajuste técnico posterior.
+* Responsabilidad: Completar estos documentos garantizará una base sólida para el usuario final y para cualquier ajuste técnico posterior.
 
 ## Conclusión
 
