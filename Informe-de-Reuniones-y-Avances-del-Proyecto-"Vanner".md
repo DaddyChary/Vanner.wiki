@@ -191,9 +191,9 @@ aunque hemos avanzado en el desarrollo, los pendientes y ciertos retrasos han im
 
 ## Fecha de reuniones desde el dia 11/11/24 al 15/11/24.
 
-## Fecha de la reunión: 11/11/2024
+## Fecha de la reunión: 11/11/2024.
 
-## Resumen de la Reunión y Objetivos Finales
+## Resumen de la Reunión y Objetivos Finales:
 * El líder del proyecto explicó las tareas específicas para cada equipo involucrado: Front-end, Back-end, QA, y Documentación. El objetivo principal es completar todas las tareas antes del jueves a las 23:59, ya que esta será la última revisión del proyecto antes de la entrega de la versión final de la beta al cliente.
 
 ## Tareas por Área:
@@ -220,6 +220,6 @@ Registro de reuniones
 Documentación del código (tanto para Front-end como Back-end)
 * Responsabilidad: Completar estos documentos garantizará una base sólida para el usuario final y para cualquier ajuste técnico posterior.
 
-## Conclusión
+## Conclusión:
 
 * El equipo trabajará intensamente esta semana para lograr la meta y presentar al cliente la versión beta de "Vanner". El cliente realizará una prueba exhaustiva de la aplicación y revisará la documentación, lo que determinará la aprobación final del proyecto.   
