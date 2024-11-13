@@ -63,31 +63,29 @@ Pro Tip: Cuando termines, vuelve a desactivar lo de "fuentes desconocidas" en lo
 Y listo, ya tienes tu APK instalado
 #
 ## Primeros pasos.
-configuración inicial (registro de usuario, inicio de sesión, configuración de perfiles).
-Pantalla de Inicio de la Aplicación
-Esta es la primera pantalla que aparece cuando abrimos la app. Desde acá, el usuario tiene dos opciones principales: Iniciar Sesión o Registrar Usuario. La interfaz es bastante sencilla y fácil de usar, permitiendo que el usuario elija entre ingresar con sus credenciales o crear una nueva cuenta desde cero.
-
+Pantalla inicial (registro de usuario e ingreso a inicio de sesión).
+Esta es la primera pantalla que aparece cuando abrimos la app. Desde acá, el usuario tiene dos opciones principales: Ingresar a iniciar Sesión o Registrar Usuario. 
 ![Iniciar sesion y registrarse](https://github.com/user-attachments/assets/19644b3c-7d21-4094-b95f-866dbf2ff55d)
 
 #
 ## Pantalla de Registro de Usuario.
-En esta pantalla, el usuario ingresa sus datos para registrarse. Normalmente, se piden cosas como el correo electrónico y contraseña. También hay un botón para elegir entrenadores o empresar, luego de eso se da click en el boton registrar, y tambien esta el boton volver para regresar a la pantalla anterior si el usuario se equivoca o cambia de opinión. Esto da más flexibilidad a la hora de completar el registro.
+En esta pantalla registrar, el usuario ingresa sus datos donde Normalmente, se piden cosas como el correo electrónico y contraseña ect.
 
 ![registrodeusuarios](https://github.com/user-attachments/assets/447c6b39-e05a-4046-a38a-01521c82ea6a)
 
 #
 ## Pantalla de Inicio de Sesión (Login).
-Cuando ya se tiene una cuenta, el usuario accede a esta ventana para ingresar con su correo y contraseña. Además, hay un enlace para aquellos que olvidaron su contraseña, que los lleva a una opción de recuperación y abajo hay un boton de volver por si desean volver a la ventana principal. 
+Con una cuenta previamente registrada, el usuario accede a esta pantalla e ingresa correo y contraseña. Además, hay un enlace para aquellos que olvidaron su contraseña.
 
 ![Iniciarsesion](https://github.com/user-attachments/assets/8d17187e-7fcc-4979-9113-d778abd71e37)
 #
 ## Pantalla de Recuperación de Contraseña.
-Si el usuario no recuerda su contraseña, en la ventana le permitirá solicitar un restablecimiento. Generalmente, se pide el correo electrónico registrado, y luego la aplicación envía un email con los pasos para recuperar el acceso a la cuenta. 
+Si el usuario no recuerda su contraseña, en la ventana le permitirá solicitar un restablecimiento via correo. 
 
 ![Recuperarpassolviada](https://github.com/user-attachments/assets/0a1935df-6c72-4cd7-b9d1-07883b6042e1)
 #
 ## Pantalla de Configuración de Perfil.
-Después de iniciar sesión correctamente, se redirige al usuario a esta ventana donde puede añadir o actualizar la información de su perfil. Aquí, se pueden incluir más datos personales como foto de perfil, Nombre, Apellido, Rut, Calle, Número de cassa o dpto, Comuna, Región, Teléfono y correo electronico tambien hay una opcion adicional abajo que es ingresar especialización, tambie se puede eliminar la foto de perfil salir del perfil y regresar a la ventana anterior, o cualquier otra información que sea relevante para que otros usuarios conozcan más sobre esa persona.
+Después de iniciar sesión correctamente, se redirige al usuario a esta pantalla donde puede añadir o actualizar la información de su perfil. Aquí, se pueden incluir más datos personales como foto de perfil, Nombre, Apellido, Rut etc... Hay una opcion adicional abajo que es ingresar especialización y un boton editar para cambiar la informacion.
 
 ![perfilusuario](https://github.com/user-attachments/assets/97fcba04-10b1-40a9-828b-87ea33b4a054)
 #
