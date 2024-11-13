@@ -6,8 +6,8 @@
 # ![image](https://github.com/user-attachments/assets/10d47399-eb59-4058-8463-feeb39e9d520)
 
 
-### Fecha de la última actualización del manual 04/11/24.
-Versión de la aplicación Android Vanner 3.0
+### Fecha de la última actualización del manual 14/11/24.
+Versión de la aplicación Android Vanner 4.0 beta.
 #
 ### 2. Índice
 1.	Portada.
@@ -22,7 +22,7 @@ Versión de la aplicación Android Vanner 3.0
 #
 ### 3. Introducción
 - Descripción breve de la aplicación o página web:
-Vanner es una aplicación diseñada para facilitar la búsqueda de empleo de manera rápida y sencilla. Permite a los usuarios descubrir nuevas oportunidades laborales según sus intereses y habilidades. Al crear su perfil, los usuarios pueden incluir una foto, una breve descripción de sus competencias y experiencia, y especificar sus preferencias de trabajo. A medida que exploran las ofertas, pueden deslizar hacia la derecha si les interesa una oportunidad o hacia la izquierda si prefieren ver otras opciones. Cuando ambos, el candidato y el empleador, muestran interés, se crea una “conexión” que les permite iniciar una conversación directamente en la aplicación. Vanner busca hacer más fácil el proceso de encontrar el empleo adecuado, conectando de forma rápida y efectiva a candidatos y empleadores.
+Vanner es una aplicación diseñada para facilitar la búsqueda de empleo de manera rápida y sencilla. Permite a los usuarios descubrir nuevas oportunidades laborales según sus intereses y habilidades. Al crear su perfil, los usuarios pueden incluir una foto, una breve descripción de sus competencias y experiencia, y especificar sus preferencias de trabajo. A medida que exploran las ofertas, pueden apretar el boton de visto bueno ✔ si les interesa una oportunidad o boton X si prefieren ver otras opciones. Cuando ambos, el candidato y el empleador, muestran interés, se crea una “conexión” que les permite iniciar una conversación directamente en la aplicación. Vanner busca hacer más fácil el proceso de encontrar el empleo adecuado, conectando de forma rápida y efectiva a candidatos y empleadores.
 
 - Objetivo del manual: ayudar al usuario a entender el funcionamiento de la aplicación para sacar el máximo provecho en su búsqueda de empleo y facilitar la comunicación con posibles empleadores.
 
