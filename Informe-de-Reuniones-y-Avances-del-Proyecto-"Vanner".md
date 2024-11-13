@@ -108,8 +108,6 @@ En esta ocasion el proyecto está avanzando en cada área de la forma mas rapida
 
 El equipo ha iniciado el segundo avance con entusiasmo y compromiso, con la meta de ofrecer al cliente una solución acorde a sus expectativas para el 25/10/24.
 
-![image](https://github.com/user-attachments/assets/b2d65af6-2e13-4611-8caa-753f0acd77e7)
-
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## Fecha: 28/10/24 - 29/10/24
 ## * Reunión del 28/10/2024 - Proyecto "Vanner"
