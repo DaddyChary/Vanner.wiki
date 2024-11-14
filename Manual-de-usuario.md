@@ -153,12 +153,12 @@ Pantalla para agregar un nuevo empleo, aca agregamos la informacion para que los
 #
 ## Editar Empleos
 
-![Editar Trabajos Empresas](https://github.com/user-attachments/assets/fe043ae8-6d75-417e-a1ec-14fd1149c223)
+![Listar Trabajos](https://github.com/user-attachments/assets/7eb96aeb-be92-4601-82d0-76afef3a26e1)
 
 #
 ## Listar Empleos
 
-![Listar Trabajos](https://github.com/user-attachments/assets/7eb96aeb-be92-4601-82d0-76afef3a26e1)
+![Editar Trabajos Empresas](https://github.com/user-attachments/assets/fe043ae8-6d75-417e-a1ec-14fd1149c223)
 
 #
 ## Tarjeta de trabajos
