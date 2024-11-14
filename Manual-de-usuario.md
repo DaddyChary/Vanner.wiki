@@ -133,16 +133,44 @@ Eliminar administrador, para eliminar un usaruio administrador se filtra por cor
 ![Mach empresa (datos de empresa a usuario)](https://github.com/user-attachments/assets/87a6e2d3-83cd-4254-9ee6-a6f9a4fff072)
 
 #
-## Iniciar sesion empresas.
+## Menu Empresa Para Ver Entrenadores.
 
-![Menu Empresa](https://github.com/user-attachments/assets/a75950df-82dd-4e4b-859f-b50c2bee9673)
+![Menu Empresa Para Ver Entrenadores](https://github.com/user-attachments/assets/a75950df-82dd-4e4b-859f-b50c2bee9673)
 
 #
 ## Perfil Empresas.
 
 ![Perfil Empresa Crear NUevos Empleos](https://github.com/user-attachments/assets/309a9d6c-aca2-4344-89db-45cdfec188db)
 
-## 
+#
+## Agregar Empleos
+
+![Agregar Empleos Nuevos](https://github.com/user-attachments/assets/5a4ba46a-e6bf-46df-94fe-94d8041fad1f)
+
+#
+## Editar Empleos
+
+![Editar Trabajos Empresas](https://github.com/user-attachments/assets/fe043ae8-6d75-417e-a1ec-14fd1149c223)
+
+#
+## Listar Empleos
+
+![Listar Trabajos](https://github.com/user-attachments/assets/7eb96aeb-be92-4601-82d0-76afef3a26e1)
+
+#
+## Tarjeta de trabajos
+
+![Tarjeta empleos](https://github.com/user-attachments/assets/7a0bf262-12a2-470b-9945-7bcbf6da599e)
+
+#
+## Trajeta De Trabajos (PAra Los Usuarios comunes)
+
+![Pantalla presentacion de los Usuarios](https://github.com/user-attachments/assets/f8f63e91-6b28-4139-b2e9-62a495c9cfc6)
+
+#
+## Chats
+
+![Mensajeria](https://github.com/user-attachments/assets/c4f75984-5fa6-4da6-8ff3-897bb4c801fb)
 
 
 Este avance nos acerca mucho al prototipo final de la app. Ya tenemos las funciones clave como el registro, inicio de sesión, perfiles y mensajería en marcha, lo que nos da una base sólida. A partir de aquí, podemos enfocarnos en pulir detalles y hacer que la experiencia para los usuarios sea más fluida y agradable, avanzando paso a paso hacia la versión final que todos queremos ver.
