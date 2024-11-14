@@ -69,8 +69,7 @@ Esta es la primera pantalla que aparece cuando abrimos la app. Desde acá, el us
 
 #
 ## Pantalla de Registro de Usuario.
-En esta pantalla registrar, el usuario ingresa sus datos donde Normalmente, se piden cosas como el correo electrónico y contraseña ect.
-
+En esta pantalla registrar, el usuario ingresa su informacion, se requiere el correo electrónico y contraseña.
 ![registrodeusuarios](https://github.com/user-attachments/assets/447c6b39-e05a-4046-a38a-01521c82ea6a)
 
 #
@@ -84,8 +83,9 @@ Si el usuario no recuerda su contraseña, en la ventana le permitirá solicitar 
 
 ![Recuperarpassolviada](https://github.com/user-attachments/assets/0a1935df-6c72-4cd7-b9d1-07883b6042e1)
 #
-## Pantalla de Configuración de Perfil.
-Después de iniciar sesión correctamente, se redirige al usuario a esta pantalla donde puede añadir o actualizar la información de su perfil. Aquí, se pueden incluir más datos personales como foto de perfil, Nombre, Apellido, Rut etc... Hay una opcion adicional abajo que es ingresar especialización y un boton editar para cambiar la informacion.
+## Pantalla Administrador.
+Después de iniciar sesión correctamente, se redirige al administrador a esta pantalla donde puede (Crear, Editar, Eliminar, Ver usuarios y volver),
+crear ingresa y crea un usuario o administrador, usuario comun o entrenador, y las demas opciones son para editar los usuarios que se mencionaron igual que en eliminar.
 
 ![Captura de pantalla 2024-11-12 114129](https://github.com/user-attachments/assets/66d06f25-567d-4115-9e6b-2bf73089fb8c)
 #
