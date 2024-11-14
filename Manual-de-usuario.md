@@ -89,61 +89,64 @@ crear ingresa y crea un usuario o administrador, usuario comun o entrenador, y l
 
 ![Captura de pantalla 2024-11-12 114129](https://github.com/user-attachments/assets/66d06f25-567d-4115-9e6b-2bf73089fb8c)
 #
-## Pantalla de Perfiles Informacion Usuario para empresas.
-Esta es la ventana donde el usuario puede ver los perfiles de otras personas. También hay una opción para aceptar o rechazar a usuarios. Si la empresa lo acepta, entonces se crea un "match", lo que les permite empezar a conversar, para aceptar el empleo o rechazarlo, la postulacion se muestra en la ventana que contiene la informacion del usuario como Nombre, Apellido, Rut, Calle, Número de casa o dpto, Comuna, Región, Teléfono y CorreoElectronico.
+## Pantalla crear Usuarios.
+Crea una cuenta de usuario que puede ser administrador, empresa, usuario y entrenador con su informacion.
 
 ![image](https://github.com/user-attachments/assets/d4ff8e28-f937-4bdd-8484-f0f7dd325437)
 
 
 #
-## Pantalla de Mensajes.
-Por último, tenemos la pantalla de chat. Aquí es donde los usuarios que hicieron "match" pueden enviarse mensajes y empezar a interactuar entre sí. La interfaz es sencilla y está diseñada para que la comunicación sea fácil y directa.
+## Pantalla de editar informacion para todo tipo de usuarios.
+En esta pantalla editamos la informacion del administrador, empresa, usuario y entrenador.
 
 ![image](https://github.com/user-attachments/assets/bf52659c-d497-48ec-ae0d-5bbdf24e2014)
 
 
 #
-## Perfiles de usuario.
-Ver perfiles de usuario, tiene un buscador con un boton "buscar" el cual al momento de ingresar el nombre del usuario lo busca especificamente por el nombre de usuario.
+## Pantalla eliminar usuarios.
+Pantalla para eliminar usuarios.(Administrador, empresa, usuario, entrenadores).
 
 ![image](https://github.com/user-attachments/assets/1e658a10-7374-476d-8f45-9dc69b0c6459)
 
 #
-## ingresar a ventana Administrador.
-Cuentas de administrador(CRUD) con esta ventana se puede ingresar con el boton crear una cuenta administrador, editar una cuenta administrador, tambien eliminar informacion sobre las cuentas de administrador, Ver usuarios y volver con el boton.
+## Pantalla ver usuarios y buscar.
+Pantalla para ver usuarios y buscar los perfiles con su informacion.
 
 ![buscar y ver usu](https://github.com/user-attachments/assets/010b785e-c0a4-4a47-b9ca-7dfaf7a11349)
 
 #
-## Ventana de Crear Administrador
-Crear usuario administrador, se ingresan los datos como Nombre, Apellido, Rut, Calle, Numero de casa o dpto, Comuna, Región, Teléfono, CorreoElectronico, contraseña y confirmar contraseña, y al final se elige el tipo de usuario: Administrador, Usuario, Empresa, Entrenador. Botones Crear cuenta y Volver.
+## Pantalla de mensajes
+Pantalla para enviar mensajes de empresa a usuario, entrenador y viceversa.
 
 ![admin a empleo](https://github.com/user-attachments/assets/098b13b0-61a2-4a18-9339-472bed2332ce)
 
 #
-## Ventana de Editar administrador.
-Editar administrador, aca podemos ingresar el correo para filtrar el usuario en el cual podemos editar todos sus datos, los cuales son Nombre, Apellido, Rut, Calle, Número de casa o dpto, Comuna, Regíon, Teléfono y CorreoElectronico. Abajo hay 4 opciones las cuales son Administrador, Usuario, Empresa y Entrenador para cambiar la informacion segun cual requiera elegir para realizar los cambios a la cuenta y volver.
+## Pantalla de usuario.
+Pantalla para editar informacion de usuario "Trabajador" y tambien chatear con entrenadores o para entrar a hacer "MACH" con empresas y cerrar sesión. 
 
 ![Menu Usuario](https://github.com/user-attachments/assets/d23e12be-ab9b-4032-adda-0df64fe0eaa8)
 
 #
-## Ventana de Eliminar administrador. 
-Eliminar administrador, para eliminar un usaruio administrador se filtra por correo y se da click en el boton eliminar, esta el boton volver o salir de perfil.
+## Pantalla para hacer mach. 
+Pantalla para hacer mach con empresas a trabajadores y viceversa, al momento de dar el visto bueno empresa a trabajador hacen mach y pueden enviarse mensajes para hablar sobre la propueta aceptada y asi entrar al trabajo que ofrece el empleador "empresa" al trabajador.
 
 ![Mach empresa (datos de empresa a usuario)](https://github.com/user-attachments/assets/87a6e2d3-83cd-4254-9ee6-a6f9a4fff072)
 
 #
-## Menu Empresa Para Ver Entrenadores.
+## Pantalla de Menu Entrenadores para capacitar gente o algo. * Confirmar informacion para hacer el cambio pendiente
+Pantalla para el menu de entrenadores que capacitan gente para el trabajo donde pueden enviar mensajes y asignar capacitadores para empleados nuevos.
 
 ![Menu Empresa Para Ver Entrenadores](https://github.com/user-attachments/assets/a75950df-82dd-4e4b-859f-b50c2bee9673)
 
 #
-## Perfil Empresas.
+## Pantalla crear empleo empresas.
+Pantalla aca ingresa al boton crear empleo para ser redirigido a rellenar la información del trabajo publicado. 
 
 ![Perfil Empresa Crear NUevos Empleos](https://github.com/user-attachments/assets/309a9d6c-aca2-4344-89db-45cdfec188db)
 
 #
-## Agregar Empleos
+## Pantalla agregar nuevos empleos.
+Pantalla para agregar un nuevo empleo, aca agregamos la informacion para que los usuarios puedan ver de que trata el trabajo luego de ser publicada por la empresa.
 
 ![Agregar Empleos Nuevos](https://github.com/user-attachments/assets/5a4ba46a-e6bf-46df-94fe-94d8041fad1f)
 
