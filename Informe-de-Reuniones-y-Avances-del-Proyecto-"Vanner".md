@@ -1,7 +1,7 @@
 ## Fecha: 04/10/24 - 16/10/24 - Proyecto "Vanner"
 ## 1. Resumen de Actividades
-* Durante el periodo del 04/10/24 al 16/10/24, se llevaron a cabo reuniones para planificar y coordinar las tareas del proyecto "Vanner". Las reuniones se centraron en la asignación de tareas para cada integrante del equipo, la comunicación con el cliente y la definición de requisitos, así como en la evaluación del progreso del desarrollo del proyecto Android. A continuación, se detalla cada sesión:
-2. Detalle de Reuniones
+* Durante el periodo del 04/10/24 al 16/10/24, se llevaron a cabo reuniones para planificar y coordinar las tareas del proyecto "Vanner". Las reuniones se centraron en la asignación de tareas para cada integrante del equipo, la comunicación con el cliente y la definición de requisitos, así como en la evaluación del progreso del desarrollo del proyecto Android. A continuación, se detalla cada sesión de los detalles de reuniones.
+
 ## * 04/10/24 - 22:00 horas. 
 Se realizó la reunión inicial para organizar las tareas semanales del sprint. Se estableció la distribución de tareas por áreas: Front-end, Back-end, Testing, Documentación y Coordinación del líder de proyecto. Cada miembro del equipo asumió responsabilidades en función de su especialización.
 
