@@ -151,27 +151,32 @@ Pantalla para agregar un nuevo empleo, aca agregamos la informacion para que los
 ![Agregar Empleos Nuevos](https://github.com/user-attachments/assets/5a4ba46a-e6bf-46df-94fe-94d8041fad1f)
 
 #
-## Editar Empleos
+## Pantalla Editar y eliminar empleos.
+Pantalla para entran con el boton a editar la informacion del empleo por parte de la empresa o eliminarlo directamente.
 
 ![Listar Trabajos](https://github.com/user-attachments/assets/7eb96aeb-be92-4601-82d0-76afef3a26e1)
 
 #
-## Listar Empleos
+## Pantalla Editar Empleos.
+Pantalla para editar la informacion de los empleos publicados.
 
 ![Editar Trabajos Empresas](https://github.com/user-attachments/assets/fe043ae8-6d75-417e-a1ec-14fd1149c223)
 
 #
-## Tarjeta de trabajos
+## Pantalla para listado de trabajos. ver si cambiar informacion de esta pantalla porque para ver los trabajos se hace mach... no deberia listar.
+Pantalla donde se muestra la lista de los trabajos.
 
 ![Tarjeta empleos](https://github.com/user-attachments/assets/7a0bf262-12a2-470b-9945-7bcbf6da599e)
 
 #
-## Trajeta De Trabajos (PAra Los Usuarios comunes)
+## Pantalla para Tarjeta de trabajos.
+Pantalla de tarjetas con la informacion de los empleos con el boton ver, ingresa dentro y puede ver informacion de que trata el empleo.
 
 ![Pantalla presentacion de los Usuarios](https://github.com/user-attachments/assets/f8f63e91-6b28-4139-b2e9-62a495c9cfc6)
 
 #
-## Chats
+## Pantalla de lista para chats.
+Pantalla para ver los chats del usuario empresa, trabajador y entrenadores.
 
 ![Mensajeria](https://github.com/user-attachments/assets/c4f75984-5fa6-4da6-8ff3-897bb4c801fb)
 
