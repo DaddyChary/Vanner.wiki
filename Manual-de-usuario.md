@@ -87,58 +87,62 @@ Si el usuario no recuerda su contraseña, en la ventana le permitirá solicitar 
 ## Pantalla de Configuración de Perfil.
 Después de iniciar sesión correctamente, se redirige al usuario a esta pantalla donde puede añadir o actualizar la información de su perfil. Aquí, se pueden incluir más datos personales como foto de perfil, Nombre, Apellido, Rut etc... Hay una opcion adicional abajo que es ingresar especialización y un boton editar para cambiar la informacion.
 
-![perfilusuario](https://github.com/user-attachments/assets/97fcba04-10b1-40a9-828b-87ea33b4a054)
+![Captura de pantalla 2024-11-12 114129](https://github.com/user-attachments/assets/66d06f25-567d-4115-9e6b-2bf73089fb8c)
 #
 ## Pantalla de Perfiles Informacion Usuario para empresas.
 Esta es la ventana donde el usuario puede ver los perfiles de otras personas. También hay una opción para aceptar o rechazar a usuarios. Si la empresa lo acepta, entonces se crea un "match", lo que les permite empezar a conversar, para aceptar el empleo o rechazarlo, la postulacion se muestra en la ventana que contiene la informacion del usuario como Nombre, Apellido, Rut, Calle, Número de casa o dpto, Comuna, Región, Teléfono y CorreoElectronico.
 
-![PerfildeMatch](https://github.com/user-attachments/assets/fcd94fdd-c737-44b1-93fe-92d3bef14977)
+![image](https://github.com/user-attachments/assets/d4ff8e28-f937-4bdd-8484-f0f7dd325437)
+
+
 #
 ## Pantalla de Mensajes.
 Por último, tenemos la pantalla de chat. Aquí es donde los usuarios que hicieron "match" pueden enviarse mensajes y empezar a interactuar entre sí. La interfaz es sencilla y está diseñada para que la comunicación sea fácil y directa.
 
-![Ventanademensajes](https://github.com/user-attachments/assets/af0d1d7d-3053-440e-b73d-7c58ce231c80)
+![image](https://github.com/user-attachments/assets/bf52659c-d497-48ec-ae0d-5bbdf24e2014)
 
 
 #
 ## Perfiles de usuario.
 Ver perfiles de usuario, tiene un buscador con un boton "buscar" el cual al momento de ingresar el nombre del usuario lo busca especificamente por el nombre de usuario.
 
-![verusuarios](https://github.com/user-attachments/assets/1221715f-9fe8-450f-a080-7b86c2f42dbd)
+![image](https://github.com/user-attachments/assets/1e658a10-7374-476d-8f45-9dc69b0c6459)
 
 #
 ## ingresar a ventana Administrador.
 Cuentas de administrador(CRUD) con esta ventana se puede ingresar con el boton crear una cuenta administrador, editar una cuenta administrador, tambien eliminar informacion sobre las cuentas de administrador, Ver usuarios y volver con el boton.
 
-![Administrador](https://github.com/user-attachments/assets/f832fb54-8118-4686-87df-2345f7b21922)
+![buscar y ver usu](https://github.com/user-attachments/assets/010b785e-c0a4-4a47-b9ca-7dfaf7a11349)
 
 #
 ## Ventana de Crear Administrador
 Crear usuario administrador, se ingresan los datos como Nombre, Apellido, Rut, Calle, Numero de casa o dpto, Comuna, Región, Teléfono, CorreoElectronico, contraseña y confirmar contraseña, y al final se elige el tipo de usuario: Administrador, Usuario, Empresa, Entrenador. Botones Crear cuenta y Volver.
 
-![CrearAdministradores](https://github.com/user-attachments/assets/f69abe05-cd3a-4cfa-9d69-a045061c9bbe)
+![admin a empleo](https://github.com/user-attachments/assets/098b13b0-61a2-4a18-9339-472bed2332ce)
 
 #
 ## Ventana de Editar administrador.
 Editar administrador, aca podemos ingresar el correo para filtrar el usuario en el cual podemos editar todos sus datos, los cuales son Nombre, Apellido, Rut, Calle, Número de casa o dpto, Comuna, Regíon, Teléfono y CorreoElectronico. Abajo hay 4 opciones las cuales son Administrador, Usuario, Empresa y Entrenador para cambiar la informacion segun cual requiera elegir para realizar los cambios a la cuenta y volver.
 
-![EditarAdministrador](https://github.com/user-attachments/assets/ddefa274-6957-409f-a3f2-37d143b2a949)
+![Menu Usuario](https://github.com/user-attachments/assets/d23e12be-ab9b-4032-adda-0df64fe0eaa8)
 
 #
 ## Ventana de Eliminar administrador. 
 Eliminar administrador, para eliminar un usaruio administrador se filtra por correo y se da click en el boton eliminar, esta el boton volver o salir de perfil.
 
-![Eliminaradministrador](https://github.com/user-attachments/assets/489777b2-39f2-4470-846e-82e22ec9c94b)
+![Mach empresa (datos de empresa a usuario)](https://github.com/user-attachments/assets/87a6e2d3-83cd-4254-9ee6-a6f9a4fff072)
 
 #
 ## Iniciar sesion empresas.
 
-![Iniciarsesionempresa](https://github.com/user-attachments/assets/35218b4c-5a71-4144-b8ac-720b5dc73dca)
+![Menu Empresa](https://github.com/user-attachments/assets/a75950df-82dd-4e4b-859f-b50c2bee9673)
 
 #
 ## Perfil Empresas.
 
-![perfilempresa](https://github.com/user-attachments/assets/80749a97-fcac-4ecf-ab2f-f323ae53be25)
+![Perfil Empresa Crear NUevos Empleos](https://github.com/user-attachments/assets/309a9d6c-aca2-4344-89db-45cdfec188db)
+
+## 
 
 
 Este avance nos acerca mucho al prototipo final de la app. Ya tenemos las funciones clave como el registro, inicio de sesión, perfiles y mensajería en marcha, lo que nos da una base sólida. A partir de aquí, podemos enfocarnos en pulir detalles y hacer que la experiencia para los usuarios sea más fluida y agradable, avanzando paso a paso hacia la versión final que todos queremos ver.
