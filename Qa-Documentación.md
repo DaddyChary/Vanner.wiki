@@ -330,3 +330,7 @@ Al momento de eliminar se elimina a la perfección tanto en la base de datos com
 
 # Observaciones generales:
 Si mas bien por parte del front-end hay algunos detalles en la ventana emergente que es para crear un nuevo empleo, ahora por parte del back-end faltaría solo algún funcionamiento de botones que serían 5 botones aproximado y los campos de EditText validarlos para que solo deje ingresar los datos solicitados
+
+
+
+
