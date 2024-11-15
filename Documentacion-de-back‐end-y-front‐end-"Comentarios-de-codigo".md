@@ -233,3 +233,120 @@ Método volver:
 Este bloque de código asegura que la actualización de los datos del usuario sea eficiente y que el usuario reciba retroalimentación inmediata sobre el éxito o error de la operación.
 
 ![image](https://github.com/user-attachments/assets/6a6a6f65-069c-4aa3-b924-694783be698d)
+
+## Pantalla eliminar usuario.
+
+## Descripción General:
+* La clase EliminarAdmin es una pantalla en una app de Android que permite al usuario eliminar a un administrador en el sistema. En esta pantalla, el usuario puede escribir el correo del administrador que quiere eliminar y tiene dos botones principales: uno para confirmar la eliminación y otro para regresar a la pantalla anterior.
+
+## Paso a Paso:
+
+* Configuración Inicial: Cuando el usuario abre esta pantalla, se carga el diseño de la misma, que contiene un espacio para ingresar un correo electrónico y botones para eliminar o volver.
+* Identificación de los Elementos Visuales:
+La app “conecta” visualmente cada botón y campo de texto con su correspondiente variable en el código.
+El campo donde se ingresará el correo del administrador, la tabla que muestra administradores, y el botón de "eliminar" son referenciados aquí.
+Además, se conecta la app a Firebase, tanto a la base de datos como al sistema de autenticación de usuarios.
+* Mostrar Administradores en la Pantalla: Antes de proceder a eliminar a un administrador, la app carga en la pantalla la lista de correos de todos los administradores actuales, probablemente en una tabla. Así, el usuario puede ver claramente cuáles son los administradores registrados.
+* Botón para Eliminar un Administrador:
+Cuando el usuario presiona el botón de eliminar, la app lee el correo que se escribió en el campo de texto.
+La app revisa que el campo no esté vacío; si está vacío, muestra un mensaje de advertencia que pide ingresar un correo.
+Si el campo tiene un correo, la app procede a eliminar al usuario correspondiente en Firebase.
+* Botón para Volver a la Pantalla Anterior: Si el usuario no desea continuar, puede presionar el botón de “Volver”, lo que cierra esta pantalla y lo lleva de regreso a la actividad anterior.
+
+* Este proceso asegura que el usuario tenga claridad sobre los administradores actuales y elimina a uno de ellos solo cuando está seguro de que el correo es correcto y la acción es intencional.
+
+![image](https://github.com/user-attachments/assets/8f260dc1-dc0a-42a1-b53e-e90de80cc70d)
+
+## Descripción General:
+
+* El método cargarCorreos() es una función que se encarga de mostrar en la pantalla todos los correos de los administradores registrados en la base de datos de Firebase. Este método borra cualquier dato anterior en la tabla y la llena nuevamente con la información actualizada de Firebase. Si ocurre un error al acceder a los datos, muestra un mensaje informativo al usuario.
+
+## Paso a Paso de lo que hace el método:
+
+## Limpia la Tabla:
+
+* Antes de cargar los correos, el método elimina todas las filas de la tabla tbl_eliminar_administradores, asegurando que no haya datos duplicados de llamadas previas.
+* Consulta la Base de Datos:
+Se conecta a la base de datos en Firebase y obtiene una lista de los administradores registrados.
+Este proceso se realiza con un Listener de un solo uso, lo que significa que lee los datos actuales una sola vez, sin mantener la conexión abierta.
+* Recorrido de los Datos:
+Una vez que Firebase envía la información, el método recorre cada usuario (administrador) en la lista de resultados.
+Por cada usuario, verifica si existe un campo de correo electrónico registrado. Si está presente, lo extrae y guarda en una variable.
+* Agregar el Correo a la Tabla:
+Para cada correo extraído, el método llama a otra función llamada agregarFilaCorreo, que se encarga de crear una fila nueva en la tabla y colocar en ella el correo electrónico del administrador.
+* Manejo de Errores:
+Si ocurre algún problema al intentar acceder a la base de datos (por ejemplo, pérdida de conexión o problema en la estructura de los datos), el sistema cancela la carga de correos y muestra un mensaje al usuario indicando que hubo un error y detallando el problema.
+
+* Este método ayuda a mostrar en pantalla una lista actualizada de los administradores, ofreciendo un flujo de información claro y consistente.
+
+![image](https://github.com/user-attachments/assets/148f133c-bc09-40cf-ab8b-5b2933b49051)
+
+## Método agregarFilaCorreo
+* Descripción General: Este método se encarga de agregar una fila nueva en la tabla de la interfaz para mostrar el correo de cada administrador. Además, permite que el usuario seleccione un correo específico con un solo toque en la pantalla.
+
+##Paso a Paso:
+
+* Creación de la Fila y el Campo de Texto:
+Crea una nueva fila (TableRow) y un campo de texto (TextView) donde se mostrará el correo.
+* Asignación del Texto y Estilo:
+Asigna el correo al campo de texto y le da un margen para que se vea más espacioso.
+* Configuración de la Interacción:
+Configura el campo de texto para que, al hacer clic en el correo, se copie automáticamente en el cuadro de texto de la pantalla (et_correo). Esto facilita la selección del correo cuando se desea eliminar a ese administrador.
+* Agregar la Fila a la Tabla:
+Agrega la fila completa (con el correo) a la tabla de administradores para que aparezca visualmente en la pantalla.
+
+## Método eliminarUsuarioPorCorreo
+* Descripción General: Este método busca un usuario en la base de datos de Firebase por su correo electrónico y lo elimina tanto de la base de datos como de la autenticación. Además, muestra un mensaje de éxito o error según el resultado de la operación.
+
+## Paso a Paso:
+
+* Buscar el Usuario por Correo:
+La función busca en la base de datos registros que coincidan con el correo dado.
+Utiliza una consulta que revisa los usuarios en función del campo mail, buscando una coincidencia exacta.
+* Verificación de la Existencia del Usuario:
+Cuando se encuentra el usuario, el método procede a eliminar el registro.
+Si no se encuentra ningún usuario con ese correo, muestra un mensaje al usuario indicando que no fue hallado.
+* Eliminación del Usuario:
+Si el usuario es encontrado, la función elimina el registro de la base de datos.
+Si la eliminación es exitosa, muestra un mensaje indicando que el usuario fue eliminado correctamente.
+Limpia el campo de texto del correo (et_correo) y vuelve a cargar la lista actualizada de administradores en la pantalla.
+* Eliminación del Usuario en la Autenticación:
+Tras eliminar el usuario de la base de datos, se llama al método eliminarAuthPorCorreo para borrar también la autenticación del usuario en Firebase, asegurando que quede completamente removido del sistema.
+* Manejo de Errores:
+Si ocurre un error durante la eliminación, muestra un mensaje explicativo con detalles del problema.
+
+* Este proceso asegura que los administradores puedan ser eliminados de la base de datos y del sistema de autenticación de forma fácil y completa, permitiendo que los datos en la interfaz y en Firebase estén siempre sincronizados.
+
+![image](https://github.com/user-attachments/assets/394913c7-9903-41ca-9c0c-05a9a155eb73)
+
+## Método onCancelled
+* Descripción General: Este es un método de manejo de errores que se activa cuando ocurre un problema al acceder a la base de datos de Firebase. Su función principal es asegurarse de que el usuario esté informado de cualquier error que impida completar una acción en la base de datos.
+
+## Paso a Paso:
+
+* Recepción del Error:
+Cuando ocurre un problema al realizar alguna operación en Firebase (por ejemplo, problemas de red o permisos), Firebase envía un mensaje de error.
+* Mostrar el Mensaje de Error:
+El método onCancelled recibe este mensaje y lo muestra en pantalla como una notificación emergente (Toast).
+Esto permite que el usuario esté al tanto de la situación y comprenda que hubo un problema al intentar completar la acción solicitada.
+
+## Método eliminarAuthPorCorreo
+* Descripción General: Este método utiliza una función en la nube (Firebase Cloud Functions) para eliminar al usuario de la autenticación de Firebase a partir de su correo electrónico. Es una capa adicional para asegurarse de que el usuario ha sido eliminado tanto de la base de datos como del sistema de autenticación de Firebase.
+
+## Paso a Paso:
+
+* Preparación y Registro del Correo:
+Se registra en el log de depuración el correo que se va a eliminar, lo que ayuda a hacer seguimiento en el caso de que se necesite ver esta información en el log de la app.
+* Llamada a la Función en la Nube:
+Utiliza FirebaseFunctions para invocar una función HTTPS en la nube llamada eliminarUsuarioPorCorreo.
+La función se llama con el parámetro necesario, que es el correo del usuario que debe ser eliminado.
+* Manejo del Éxito en la Eliminación:
+Si la función en la nube logra eliminar al usuario de Firebase Auth, muestra un mensaje de éxito en pantalla indicando que el usuario fue eliminado correctamente del sistema de autenticación.
+* Manejo de Errores en la Eliminación:
+Si ocurre un error durante el proceso de eliminación en la autenticación, el método muestra un mensaje informativo con el error, para que el usuario o desarrollador comprenda qué sucedió.
+
+* Este sistema de funciones asegura que los usuarios puedan ser eliminados de manera completa, tanto en la base de datos como en la autenticación, garantizando que la aplicación mantenga la seguridad y consistencia en la gestión de los administradores.
+
+![image](https://github.com/user-attachments/assets/e3c4fdae-a032-4e99-9104-918d1c2fc9df)
+
+
