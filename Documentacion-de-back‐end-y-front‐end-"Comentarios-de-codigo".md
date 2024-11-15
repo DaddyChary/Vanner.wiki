@@ -40,3 +40,41 @@ Llamada a la Función guardarUsuario:
 Este código asegura que todos los datos estén completos y que el tipo de usuario esté seleccionado antes de intentar guardarlos.
 
 ![image](https://github.com/user-attachments/assets/f5ece3f3-b7c9-4a11-9684-0b2549be4127)
+
+
+## Breve Explicación
+* Este fragmento de código define la función guardarUsuario, que realiza una serie de validaciones antes de registrar a un nuevo usuario en Firebase Authentication. Verifica que los campos requeridos no estén vacíos, que el RUT sea válido, que el correo termine en “@gmail.com” y que la contraseña cumpla con ciertos criterios de longitud y coincidencia. Si alguna validación falla, muestra un mensaje de error al usuario. Si todas las verificaciones son exitosas, llama a la función registerUser para completar el registro.
+
+## Explicación Paso a Paso
+
+## Botón de Volver:
+
+* Este botón (btn_volver) simplemente llama a una función volver() cuando se hace clic, lo que probablemente regresa a la pantalla anterior.
+Función guardarUsuario:
+
+* Verificación de Campos Vacíos: Revisa que los campos esenciales (nombre, correo, contraseña, y confirmación de contraseña) no estén vacíos usando TextUtils.isEmpty. Si alguno está vacío, muestra un mensaje para que el usuario complete todos los campos.
+Validación del RUT: Llama a validarRut(rut) para asegurarse de que el RUT ingresado es válido. Si no lo es, simplemente retorna sin continuar.
+Validación del Formato de Correo: Verifica que el correo electrónico termine con “@gmail.com” para asegurar que el usuario esté usando una dirección de Gmail.
+
+* Validación de Contraseña: Comprueba que la contraseña tenga al menos 6 caracteres y que coincida con la confirmación de contraseña. Si no cumple con estos criterios, muestra un mensaje indicando el problema.
+Registro en Firebase:
+
+* Si todas las validaciones son exitosas, llama a registerUser(email, password, tipoUsuario) para registrar al usuario en Firebase Authentication.
+Este código ayuda a prevenir errores comunes al momento de crear una cuenta y asegura que los datos ingresados cumplan con ciertos requisitos antes de enviarlos a la base de datos.
+
+![image](https://github.com/user-attachments/assets/9b258ee7-fd17-4b08-8713-a3337079128f)
+
+## Explicación del Código
+* Este código configura una pantalla en una aplicación de Android para crear un perfil de usuario administrador, conectándose a Firebase para registrar y almacenar los datos del usuario. También incluye una función para validar el RUT chileno y asegura que los datos ingresados tengan el formato correcto.
+
+* Primero, la función registerUser utiliza Firebase Authentication para crear un nuevo usuario con correo y contraseña. Usa mAuth.createUserWithEmailAndPassword(email, password) para registrar al usuario, y addOnCompleteListener para ejecutar un bloque de código una vez que el proceso termine. Si el registro es exitoso, el código obtiene el usuario recién creado con mAuth.getCurrentUser() y llama a la función guardarDatosAdicionales, que guarda datos adicionales como el tipo de usuario. Si ocurre algún error, se muestra un mensaje en pantalla utilizando Toast.makeText con el mensaje específico del error.
+
+* La función validarRut verifica que el RUT (identificador chileno) sea válido antes de registrarlo en la base de datos. Primero, limpia el RUT de caracteres innecesarios eliminando puntos y guiones mediante rut.replace(".", "").replace("-", ""). Luego, comprueba que el RUT tenga al menos dos caracteres; de lo contrario, muestra un mensaje de error con Toast.makeText.
+
+* El código separa el RUT en el rutCuerpo, que contiene el número base, y dv, el dígito verificador. Intenta convertir el rutCuerpo en un número entero usando Integer.parseInt(rutCuerpo). Si esto falla (por ejemplo, si hay letras u otros caracteres inválidos), lanza una excepción NumberFormatException, y muestra un mensaje indicando que el RUT contiene caracteres no válidos.
+
+* Finalmente, el código calcula el dígito verificador correcto usando el algoritmo de módulo 11, con un ciclo while que reduce el rutNumero y calcula un valor s. Luego, calcula el dígito verificador esperado (dvCalculado) y lo compara con el dígito verificador ingresado (dv). Si coinciden, el RUT es válido y la función retorna true; si no, muestra un mensaje indicando que el dígito verificador es incorrecto y retorna false.
+
+* Este código permite registrar usuarios y validar que el RUT ingresado sea correcto antes de guardar los datos en Firebase, asegurando la autenticidad y el formato adecuado de los datos.
+
+![image](https://github.com/user-attachments/assets/48542909-720f-4bf1-87a9-8f53292e00cb)
