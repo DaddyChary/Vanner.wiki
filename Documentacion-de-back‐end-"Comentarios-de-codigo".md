@@ -527,3 +527,122 @@ Finaliza la pantalla actual para asegurar que la sesión esté cerrada y no perm
 ![image](https://github.com/user-attachments/assets/bc971db8-73d0-4fe5-b97a-e516a3f6b687)
 ![image](https://github.com/user-attachments/assets/bd76bcc4-aa74-48ff-a6ed-18b40770873c)
 
+## Pantalla menú administrador
+## Breve Explicación
+* Este código define una pantalla de menú para un administrador en una aplicación Android. Contiene botones que permiten al administrador realizar tareas de gestión, como crear, editar, eliminar usuarios, y ver la lista de usuarios. Cada botón abre una nueva pantalla que permite ejecutar la acción correspondiente.
+## Paso a Paso Detallado
+* Cargar Pantalla de Menú del Administrador:
+Al abrir esta pantalla, el sistema carga el diseño visual (administrador), que contiene la estructura de los botones y otros elementos de la interfaz.
+* Inicialización de Botones:
+Se localizan y conectan los botones de la interfaz con las funciones correspondientes, permitiendo que el sistema sepa qué hacer cuando el usuario interactúe con cada botón:
+btnCrear: Para acceder a la creación de un nuevo usuario.
+btnEditar: Para modificar los datos de un usuario existente.
+btnEliminar: Para eliminar un usuario.
+btnVerUsuarios: Para visualizar la lista completa de usuarios.
+* Función del Botón Crear Usuario:
+Cuando se hace clic en el botón de “Crear Usuario”, el sistema abre una nueva pantalla (CrearUsuarioAdmin) que permite al administrador agregar un nuevo usuario a la base de datos.
+* Función del Botón Ver Usuarios:
+Al hacer clic en “Ver Usuarios”, el sistema abre la pantalla VerUsuarios, que muestra una lista de usuarios registrados, permitiendo que el administrador consulte la información.
+* Función del Botón Editar Usuario:
+Al presionar el botón de “Editar Usuario”, el sistema abre la pantalla EditarAdmin, que facilita al administrador modificar los datos de un usuario existente.
+* Función del Botón Eliminar Usuario:
+Al hacer clic en “Eliminar Usuario”, el sistema abre la pantalla EliminarAdmin, donde el administrador puede seleccionar y eliminar un usuario de la lista.
+* Este flujo asegura que cada botón en el menú del administrador permita realizar una tarea específica, ofreciendo una navegación intuitiva para que el administrador acceda a las funciones principales de gestión de usuarios.
+
+![image](https://github.com/user-attachments/assets/e4ab74b5-98c1-4f2b-b65e-9ea647ed4894)
+
+## Pantalla olvide contraseña
+## Breve Explicación
+* Este código define una pantalla de recuperación de contraseña en una aplicación Android. Contiene un botón para regresar a la pantalla anterior y otro para iniciar el proceso de recuperación de contraseña (aunque la funcionalidad de recuperación aún no está implementada en este código).
+## Paso a Paso Detallado
+* Cargar Pantalla de Recuperación de Contraseña:
+Al abrir la pantalla, el sistema carga el diseño visual (olvidarpass), que define los botones de “Volver” y “Recuperar Contraseña”.
+* Inicialización de Botones:
+La aplicación conecta los botones en la interfaz, permitiendo al sistema reconocer las interacciones del usuario:
+backButtonOlvidarPass: Para regresar a la pantalla anterior.
+recuperarPassButton: Este botón está presente, pero su funcionalidad aún no está implementada en este código.
+* Función del Botón de Volver:
+Cuando el usuario hace clic en el botón de “Volver” (backButtonOlvidarPass), se ejecuta el método finish(), que cierra la pantalla actual y devuelve al usuario a la pantalla anterior.
+* Función del Botón de Recuperar Contraseña:
+Aunque el botón recuperarPassButton está declarado, no se le asigna ninguna acción en este código, por lo que no realiza ninguna función en esta implementación.
+* Este flujo permite al usuario regresar a la pantalla anterior fácilmente y deja preparado el botón de “Recuperar Contraseña” para una futura implementación de recuperación de contraseña.
+
+![image](https://github.com/user-attachments/assets/dc4327e2-a1dd-487c-b6b5-c89d4158433b)
+
+## Pantalla trabajo general
+## Breve Explicación
+* Este código configura una pantalla de la aplicación llamada TrabajoGeneral, que muestra una lista de trabajos almacenados en Firebase. Cada trabajo se muestra en una tarjeta individual dentro de un contenedor de lista. La aplicación permite que el usuario consulte detalles como el título, descripción, sueldo, vacantes, modalidad, y fecha límite del trabajo. Al hacer clic en “Ver” dentro de cada tarjeta, se abre una pantalla detallada de ese trabajo específico.
+## Paso a Paso Detallado
+* Cargar Pantalla de Trabajos Generales:
+Al abrir esta pantalla, el sistema carga el diseño visual (trabajogeneral), que contiene el botón para regresar y un contenedor donde se agregan las tarjetas de los trabajos.
+* Inicialización de Vistas y Botones:
+La aplicación conecta dos elementos principales de la interfaz:
+btnRegresarTarjeta: Un botón que permite volver a la pantalla anterior al hacer clic.
+jobListContainer: Un contenedor que sostendrá una lista de tarjetas de trabajos.
+* Función del Botón de Regreso:
+Cuando el usuario hace clic en el botón de regresar, se ejecuta el método finish(), cerrando la pantalla actual y volviendo a la pantalla anterior de la aplicación.
+* Cargar Trabajos desde Firebase:
+La aplicación accede a la base de datos Firebase para obtener la lista de trabajos. Cada trabajo tiene atributos como nombre de la empresa, fecha límite, descripción, sueldo, título, número de vacantes y modalidad de trabajo.
+Se configura un “listener” para cargar estos datos una sola vez.
+* Extracción y Validación de Datos del Trabajo:
+Para cada trabajo en la base de datos:
+Se extraen los datos necesarios.
+Si el trabajo tiene al menos un título o descripción, se crea una tarjeta para ese trabajo.
+* Creación de la Tarjeta de Trabajo:
+La aplicación usa un diseño predefinido (job_card_match) para crear una tarjeta para cada trabajo.
+La tarjeta contiene:
+jobTitle: Muestra el título del trabajo.
+jobDescription: Muestra la descripción del trabajo.
+jobSalary: Muestra el sueldo.
+jobVacancies: Muestra el número de vacantes.
+jobMode: Muestra la modalidad del trabajo.
+jobDeadline: Muestra la fecha límite para aplicar.
+Si alguno de estos datos está ausente, se muestran mensajes como “No disponible” o “Sin especificar” en su lugar.
+* Función del Botón “Ver” en la Tarjeta de Trabajo:
+Cada tarjeta incluye un botón “Ver” que, al hacer clic, abre una nueva pantalla (MarchUsuario) mostrando el detalle del trabajo.
+Los datos específicos de ese trabajo (como el título, descripción, sueldo, vacantes, modalidad, y fecha límite) se envían a esta pantalla de detalle para que el usuario pueda ver la información completa.
+* Agregar la Tarjeta al Contenedor:
+La tarjeta recién creada se agrega al contenedor jobListContainer, permitiendo que la lista de trabajos sea visible y desplazable en la interfaz.
+* Este flujo permite al usuario explorar una lista de trabajos con detalles básicos y acceder a más información a través de la opción “Ver”, proporcionando una experiencia intuitiva para consultar ofertas laborales.
+
+![image](https://github.com/user-attachments/assets/8e447825-0825-426d-ad83-60dc00b76fcb)
+![image](https://github.com/user-attachments/assets/e955a15a-5f63-4a32-af4b-5ec0376e5d88)
+![image](https://github.com/user-attachments/assets/1eac90af-72be-4836-b7c7-175c7005e3a9)
+
+## Pantalla 
+## Breve Explicación
+* Este código configura la pantalla VerUsuarios para mostrar una lista de usuarios almacenados en Firebase en una tabla. La pantalla permite al usuario buscar usuarios por correo electrónico y ver la lista en tiempo real. Además, incluye un botón para volver a la pantalla anterior.
+## Paso a Paso Detallado
+* Cargar Pantalla de Usuarios:
+Al abrir la pantalla VerUsuarios, se carga el diseño (verusuario) que contiene una barra de búsqueda, una tabla para mostrar los usuarios, y un botón para regresar a la pantalla anterior.
+* Inicialización de Componentes de la Interfaz:
+La aplicación conecta los elementos visuales de la interfaz:
+editTextBuscar: Un campo de texto donde el usuario puede escribir para buscar un correo electrónico.
+buttonVolver: Un botón para regresar a la pantalla anterior.
+tblUser: Una tabla donde se mostrará la lista de usuarios.
+Se configura la conexión con Firebase para obtener los datos de los usuarios desde la base de datos (databaseReference).
+* Cargar Usuarios desde Firebase:
+La aplicación llama al método cargarUsuarios() que:
+Borra el contenido actual de la tabla.
+Usa un “listener” para escuchar los cambios en Firebase. Cada vez que la lista de usuarios cambia, los datos se descargan nuevamente y se guardan en userList.
+Finalmente, la función mostrarUsuarios(userList) se llama para mostrar la lista completa de usuarios en la tabla.
+* Configuración de Búsqueda Reactiva:
+Se agrega un TextWatcher al campo editTextBuscar, lo que permite actualizar los resultados de búsqueda en tiempo real a medida que el usuario escribe.
+Si el campo de búsqueda está vacío, se muestra la lista completa de usuarios.
+Si el usuario escribe algo, se llama a filtrarUsuariosPorCorreo(searchEmail), que filtra la lista en base al texto ingresado.
+*Función de Mostrar Usuarios:
+La función mostrarUsuarios() se encarga de:
+Borrar el contenido actual de la tabla.
+Crear una fila de encabezado que muestra “Correo” en la primera columna.
+Para cada usuario, crea una nueva fila en la tabla, mostrando únicamente su correo electrónico en cada fila.
+* Función para Crear Texto en la Tabla:
+La función createTextView() configura un TextView para cada celda de la tabla, estableciendo el texto y añadiendo un margen alrededor del contenido para una mejor visualización.
+* Función de Filtrado de Usuarios por Correo:
+La función filtrarUsuariosPorCorreo() recorre la lista completa de usuarios y selecciona aquellos cuyos correos electrónicos contienen el texto ingresado en el campo de búsqueda.
+Luego, llama a mostrarUsuarios(filteredList) para mostrar solo los usuarios filtrados en la tabla.
+* Función del Botón de Volver:
+Cuando el usuario hace clic en el botón buttonVolver, se cierra la pantalla actual mediante el método finish(), regresando a la pantalla anterior.
+* Este flujo permite al usuario buscar y ver fácilmente los correos electrónicos de los usuarios registrados en la base de datos y proporciona una experiencia de búsqueda en tiempo real.
+
+![image](https://github.com/user-attachments/assets/bd3e7be9-68ff-4048-b50d-69becb08f5ad)
+
