@@ -1,4 +1,4 @@
-## Breve Explicación
+## Breve Explicación Pantalla crearusuarioadministrador
 
 * Este código configura una pantalla en una aplicación de Android donde se puede crear un perfil de usuario administrador. Se conecta a Firebase, una plataforma en la nube, para almacenar los datos de los usuarios. También vincula los elementos de la interfaz, como los botones y campos de texto, con el código para poder usar y procesar la información ingresada por el usuario.
 
@@ -93,7 +93,7 @@ Este código ayuda a prevenir errores comunes al momento de crear una cuenta y a
 
 ![image](https://github.com/user-attachments/assets/6c12f6e7-b0a7-4918-99f8-f1fbc5b17ce1)
 
-## Descripción Breve
+## Descripción Breve Pantalla editaradministrador
 * Este código pertenece a una aplicación Android que permite editar la información de un usuario. La pantalla incluye varios campos para llenar datos como nombre, dirección, teléfono, y cuenta con opciones para elegir el tipo de usuario (administrador, usuario, empresa, o entrenador). También hay botones para buscar usuarios, guardar cambios, y regresar a la pantalla anterior. Además, el código se conecta a una base de datos en Firebase para gestionar la información de los usuarios y muestra una lista en una tabla.
 
 ## Paso a Paso
