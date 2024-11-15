@@ -1,9 +1,13 @@
 # QA: Información de los días en los que trabajo.
+
+#
 07/10/24 - 19:00 horas: 
 - Detalles adicionales de la información del QA: Implementación inicial del front-end en Kotlin fue un error, ya que el proyecto debía ser en Java. Esto generó problemas y se tuvo que readaptar el código a Java. Luego de la modificación, la implementación fue exitosa y se verificó el correcto funcionamiento de los botones.
+
 #
 08/10/24 - 17:58 horas: 
 - Detalles adicionales de la información del QA: Se modificó la imagen de fondo del front-end usando Photoshop para mejorar la visibilidad de textos e íconos. 
+
 #
 14/10/24 - 19:00 horas: 
 - Detalles adicionales de la información del QA: Se entregó una parte del front-end que incluye una ventana para la creación de perfiles de usuario. La parte visual funciona, pero el back-end necesita más desarrollo.
@@ -23,6 +27,7 @@ Adicionalmente, la aplicación cuenta con una ventana de recuperación de contra
 - Botón "Volver": Funciona correctamente, redirigiendo a la ventana de login.
 - TextEdit: El campo para ingresar el correo electrónico está en funcionamiento, aunque falta implementar la lógica para capturar el correo y realizar el proceso adecuado de recuperación de contraseña.
 
+#
 ## Plan de Pruebas: Front-End y Back-End (22/10/2024)
 Objetivo: Probar la funcionalidad del nuevo front-end junto con las interacciones y validaciones del back-end. En particular, queremos verificar que los datos ingresados en el front-end sean correctamente enviados y procesados por el back-end, y que las respuestas del servidor sean adecuadas.
 
@@ -70,6 +75,7 @@ En cuanto al back-end, su estado actual es satisfactorio. Las funciones principa
 -	Ingreso de datos: Las funcionalidades para ingresar el correo y la contraseña se comportan de manera correcta. Los datos ingresados desde el front-end se envían al back-end, donde son validados y almacenados sin problemas.
 -	Implementación inicial del CRUD: El equipo ha comenzado a implementar funcionalidades básicas del sistema CRUD (Crear, Leer, Actualizar, Eliminar), aunque solo se han habilitado parcialmente. A pesar de esto, los primeros resultados son positivos, ya que la integración del back-end con el front-end ha sido exitosa en las partes implementadas
 
+#
 ## Plan de pruebas: Front-End y Back-End (23/10/2024)
 Objetivo
 El objetivo es avanzar en el desarrollo del back-end y front-end de la aplicación. En cuanto al back-end, se implementó la funcionalidad de registro de usuarios a través del RUT (Rol Único Tributario), con una validación adecuada que incluye el formato completo del RUT, verificando correctamente el dígito verificador, incluyendo el guion y la letra ' K'cuando corresponde.
@@ -105,6 +111,7 @@ En resumen, el objetivo es que ambas partes del sistema sean robustas tanto a ni
 ## Observaciones generales
 Se han detectado buenos avances, tanto en el front-end como en el back-end. Por parte del front-end, no hay ningún inconveniente, todas las tareas funcionaban a la perfección.
 
+#
 ## Plan de pruebas: Front-End y Back-End (24/10/2024)
 
 ## Objetivo
@@ -145,9 +152,10 @@ El objetivo de hoy es implementar y completar un módulo de registro de usuarios
 ## Observaciones generales
 Se cumplió con la mayoría de las tareas tanto en el front-end como en el back-end. El único detalle a resaltar es que en el back-end el CRUD está en desarrollo.
 
-##Plan de Pruebas: Front-End y Back-End (28/10/2024)
+#
+## Plan de Pruebas: Front-End y Back-End (28/10/2024)
 
-##Tareas Front-End
+## Tareas Front-End
 | Identificación del caso | Ejecución de prueba | Descripción                                                                                                                      | Resultados Esperados                                     |
 |-------------------------|---------------------|----------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------|
 | 01                      | Botones             | Se necesita que todos los botones cumplan con su funcionamiento, es decir, si hay un botón para volver, debe cumplir esa función | Se espera que los botones cumplan con su funcionalidad  |
@@ -156,7 +164,7 @@ Se cumplió con la mayoría de las tareas tanto en el front-end como en el back-
 | 04                      | Fondo               | Se necesita que el fondo sea sencillo y llamativo, pero agradable para el usuario                                               | Se espera que el fondo sea llamativo y agradable        |
 | 05                      | Radio Button        | Se necesitan radio buttons que sean visibles y funcionales, permitiendo seleccionar solo un elemento                            | Se espera que los Radio Buttons cumplan su funcionalidad |
 
-##Ejecucion de Tareas Front-End
+## Ejecucion de Tareas Front-End
 | Identificación del caso | Ejecución de prueba | Descripción                                                                                                                      | Resultado |
 |-------------------------|---------------------|----------------------------------------------------------------------------------------------------------------------------------|-----------|
 | 01                      | Botones             | Se necesita que todos los botones cumplan con su funcionamiento, es decir, si hay un botón para volver, debe cumplir esa función | Desarrollo|
@@ -165,7 +173,7 @@ Se cumplió con la mayoría de las tareas tanto en el front-end como en el back-
 | 04                      | Fondo               | Se necesita que el fondo sea sencillo y llamativo, pero agradable para el usuario                                               | Aprobado  |
 | 05                      | Radio Button        | Se necesitan radio buttons que sean visibles y funcionales, permitiendo seleccionar solo un elemento                            | Desarrollo|
 
-##Tareas Back-End
+## Tareas Back-End
 | Identificación del caso        | Ejecución de prueba       | Descripción                                                                                                                                                         | Resultados Esperados                                                         |
 |--------------------------------|---------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------|
 | 01                             | Validación de credenciales| Se requiere que el sistema tenga validaciones de credenciales, permitiendo que un usuario o admin ingrese sin errores                                              | Que las validaciones funcionen perfectamente                                |
@@ -173,7 +181,7 @@ Se cumplió con la mayoría de las tareas tanto en el front-end como en el back-
 | 03                             | Validaciones de campos de texto | Se requiere que cada campo de texto esté validado, coincida con los datos de Firebase, y que muestre un mensaje si un campo falta o es incorrecto               | Que los EditText coincidan con los datos requeridos y muestren mensajes de error si es necesario |
 | 04                             | Implementación de CRUD    | Se necesita un CRUD completo para el administrador, permitiéndole crear, eliminar, editar y listar elementos, incluyendo usuario, empresa y admin                 | Se requiere un CRUD 100% funcional para el apartado de administrador         |
 
-##Ejecución de tareas back-end
+## Ejecución de tareas back-end
 | Identificación del caso        | Ejecución de prueba       | Descripción                                                                                                                                                         | Resultados       |
 |--------------------------------|---------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|
 | 01                             | Validación de credenciales| Se requiere que el sistema tenga validaciones de credenciales, permitiendo que un usuario o admin ingrese sin errores                                              | Aprobado         |
@@ -181,7 +189,7 @@ Se cumplió con la mayoría de las tareas tanto en el front-end como en el back-
 | 03                             | Validaciones de campos de texto | Se requiere que cada campo de texto esté validado, coincida con los datos de Firebase, y que muestre un mensaje si un campo falta o es incorrecto               | Aprobado         |
 | 04                             | Implementación de CRUD    | Se necesita un CRUD completo para el administrador, permitiéndole crear, eliminar, editar y listar elementos, incluyendo usuario, empresa y admin                 | Desarrollo (CRUD en 4 tablas diferentes) |
 
-##Pruebas que se hicieron al proyecto
+## Pruebas que se hicieron al proyecto
 Las pruebas que se realizaron fueron las siguientes:
 
 - Login: Se verificó el correcto ingreso de datos con credenciales válidas y el sistema respondió adecuadamente sin errores al presionar repetidamente los botones. Al ingresar credenciales incorrectas, se mostró el mensaje "Credenciales incorrectas", y al dejar los campos de texto vacíos, el sistema solicitó ingresar las credenciales con un mensaje claro. Estas pruebas aseguran la funcionalidad y la usabilidad del sistema de autenticación.
@@ -202,30 +210,30 @@ Ventanas:
 
 Ahora algunas observaciones para el back-end, hay un CRUD ya funcional, ahora el CRUD de administrador si más bien podemos crear, editar, nos faltarían algunos detalles del apartado de eliminar, si mas bien solo nos faltaría el eliminar la foto de perfil de algunas credenciales, que eso estaría en desarrollo, si más bien son algunos detalles de que faltarían que están en desarrollo.
 
+#
 ## Plan de Pruebas: Front-End y Back-End (29/10/2024)
 
-# Tareas para el Front-End
-
+## Tareas para el Front-End
 | Identificación del Caso | Ejecución de Prueba                         | Descripción                                                                                  | Resultados Esperados                                                   |
 |-------------------------|---------------------------------------------|----------------------------------------------------------------------------------------------|------------------------------------------------------------------------|
 | 01                      | Modificaciones del modo admin               | Se requieren algunas modificaciones en el front-end, ya que algunos componentes no deberían estar en ciertas ventanas, o faltan otros como RadioButtons. | Se necesita corrección de esos componentes en esta pestaña.            |
 | 02                      | Integración de tablas                       | Se requiere una integración de tablas para el apartado de administrador.                     | Se necesita integración de tablas para que el back-end pueda cargar datos de clientes o administradores. |
 
-# Ejecución de Tareas Front-End
+## Ejecución de Tareas Front-End
 
 | Identificación del Caso | Ejecución de Prueba                         | Descripción                                                                                  | Resultados                                                           |
 |-------------------------|---------------------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------------------|
 | 01                      | Modificaciones del modo admin               | Se requieren algunas modificaciones en el front-end, ya que algunos componentes no deberían estar en ciertas ventanas, o faltan otros como RadioButtons. | Aprobado                                                             |
 | 02                      | Integración de tablas                       | Se requiere una integración de tablas para el apartado de administrador.                     | Aprobado                                                             |
 
-# Tareas para el Back-End
+## Tareas para el Back-End
 
 | Identificación del Caso      | Ejecución de Prueba                                            | Descripción                                                                | Resultados Esperados                                               |
 |------------------------------|-----------------------------------------------------------------|---------------------------------------------------------------------------|--------------------------------------------------------------------|
 | 01                           | Implementación de CRUD administrador                           | Se requiere un CRUD para el apartado de administrador que pueda realizar todas sus funcionalidades. | Se necesita una implementación de un CRUD para el administrador.   |
 | 02                           | Implementación con las nuevas ventanas de administrador        | Se requiere que el back-end esté bien integrado con el front-end.          | Se necesita que las nuevas ventanas tengan una buena interacción con el back-end. |
 
-# Ejecución de Tareas Back-End
+## Ejecución de Tareas Back-End
 
 | Identificación del Caso      | Ejecución de Prueba                                            | Descripción                                                                | Resultados                  |
 |------------------------------|-----------------------------------------------------------------|---------------------------------------------------------------------------|-----------------------------|
@@ -248,20 +256,21 @@ Ventana Listar
 Ventana Eliminar
 Si mas bien son detalles, pero se requiere que estos detalles puedan ser solucionados de inmediato para que así la aplicación este en buenas condiciones
 
+#
 ## Plan de Pruebas: Front-End y Back-End (30/10/2024)
-# Tareas de Front-End
+## Tareas de Front-End
 
 | Identificación del Caso | Ejecución de Prueba                                                 | Descripción                                                                                                       | Resultados Esperados                                                |
 |-------------------------|---------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------|
 | 01                      | Modificaciones del modo admin                                       | Se requiere sacar el logo de la aplicación en algunas pestañas y ordenar algunos componentes y agregar componentes faltantes. | Se requiere ordenar las pestañas de admin, sacar el logo y agregar componentes. |
 
-# Ejecución de Tareas de Front-End
+## Ejecución de Tareas de Front-End
 
 | Identificación del Caso | Ejecución de Prueba                                                 | Descripción                                                                                                       | Resultado  |
 |-------------------------|---------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|------------|
 | 01                      | Modificaciones del modo admin                                       | Se requiere sacar el logo de la aplicación en algunas pestañas y ordenar algunos componentes y agregar componentes faltantes. | Aprobado   |
 
-# Tareas de Back-End
+## Tareas de Back-End
 
 | Identificación del Caso | Ejecución de Prueba                                                 | Descripción                                                                                                       | Resultados Esperados                                                |
 |-------------------------|---------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------|
@@ -269,7 +278,7 @@ Si mas bien son detalles, pero se requiere que estos detalles puedan ser solucio
 | 02                      | Corregir algunas funciones de RadioButtons                          | Algunos RadioButtons no funcionan correctamente, permitiendo marcar múltiples opciones sin desmarcar las anteriores. | Que los RadioButtons funcionen a la perfección.                      |
 | 03                      | Corregir funciones de la tabla                                      | En el apartado de administrador hay varias tablas, y cada una debe funcionar a la perfección.                     | Que las tablas cumplan con su función.                               |
 
-# Ejecución de Tareas de Back-End
+## Ejecución de Tareas de Back-End
 
 | Identificación del Caso | Ejecución de Prueba                                                 | Descripción                                                                                                       | Resultados  |
 |-------------------------|---------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|-------------|
@@ -290,35 +299,35 @@ Ventanas que se deben modificar son las siguientes:
 - Observaciones generales:
 Se requieren de algunas modificaciones, ya que hay algunos componentes que no funcionan a la perfección, también hay algunas cosas del Front-End que se debe cambiar, como sacar el logo de la aplicación, para así ganar mas espacio en las ventanas diferentes, ahora por parte de Back-End, tanto los botones funcionan bien muestran los mensajes que se debería de mostrar cuando un dato esta correcto o incorrecto, los Edittext se llenan con los campos correspondiente, la única modificación o funcionalidad que está a medias es la tablas de la ventana editar ya que esta con cumple con lo esperado
 
-# Plan de Pruebas: Front-End y Back-End (04/11/2024)
-
-# Tareas de Front-End
+#
+## Plan de Pruebas: Front-End y Back-End (04/11/2024)
+## Tareas de Front-End
 
 | Identificación del Caso | Ejecución de Prueba                                            | Descripción                                                                                                                                                 | Resultados Esperados                                                                                                              |
 |-------------------------|----------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------|
 | 01                      | Creación de nuevas pestañas                                    | Se requieren nuevas pestañas donde se puedan realizar "matches"; estas deben estar disponibles tanto para el usuario como para el admin. Una pestaña para visualizar trabajos en formato de tarjeta minimizada, también una vista general, y otra donde se pueda editar, agregar, y visualizar la empresa. | Nuevas pestañas: "matches" para usuario y admin, vista de trabajos en tarjeta, creación y edición de empresas, implementadas en el proyecto. |
 
-# Ejecución de Tareas de Front-End
+## Ejecución de Tareas de Front-End
 
 | Identificación del Caso | Ejecución de Prueba                                            | Descripción                                                                                                                                                 | Resultado |
 |-------------------------|----------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
 | 01                      | Creación de nuevas pestañas                                    | Se requieren nuevas pestañas donde se puedan realizar "matches"; estas deben estar disponibles tanto para el usuario como para el admin. Una pestaña para visualizar trabajos en formato de tarjeta minimizada, también una vista general, y otra donde se pueda editar, agregar, y visualizar la empresa. | Aprobado  |
 
-# Tareas de Back-End
+## Tareas de Back-End
 
 | Identificación del Caso | Ejecución de Prueba                                            | Descripción                                                                                                                                                 | Resultados Esperados                                                                                                              |
 |-------------------------|----------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------|
 | 01                      | Se implementó el perfil de empresa                             | Se requiere un perfil de empresa en el cual se puedan crear nuevos trabajos para los usuarios.                                                             | Que se puedan agregar nuevos empleos.                                                                                             |
 | 02                      | Implementación de front-end con back-end                       | Se requiere que las nuevas ventanas creadas en el front-end estén correctamente integradas con el back-end.                                                | Que al momento de ingresar con el usuario "empresa", la integración entre el front-end y el back-end sea visible y funcional.     |
 
-# Ejecución de Tareas de Back-End
+## Ejecución de Tareas de Back-End
 
 | Identificación del Caso | Ejecución de Prueba                                            | Descripción                                                                                                                                                 | Resultado |
 |-------------------------|----------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
 | 01                      | Se implementó el perfil de empresa                             | Se requiere un perfil de empresa en el cual se pueda acceder y realizar un CRUD completo en el perfil.                                                      | Aprobado  |
 | 02                      | Implementación de front-end con back-end                       | Se requiere que las nuevas ventanas creadas en el front-end estén correctamente integradas con el back-end.                                                 | Aprobado |
 
-# Pruebas que se realizaron
+## Pruebas que se realizaron
 Al momento de ingresar con las credenciales correspondientes se nos abrirá una ventana en la cual hay una tarjeta con los datos del trabajo que ingresamos, y 2 botones, uno que es crear un nuevo empleo y aparecerá una ventana emergente en la cual se deberá ingresar los datos correspondientes.
  
 - Se hicieron pruebas con los EditText, para verificar si se ingresar datos, pero si mas bien hay algunos EditText que no están validados, es decir si en un EditText necesito ingresar un valor numérico, ingresa letras, número y hasta simbología.
@@ -331,6 +340,38 @@ Al momento de eliminar se elimina a la perfección tanto en la base de datos com
 # Observaciones generales:
 Si mas bien por parte del front-end hay algunos detalles en la ventana emergente que es para crear un nuevo empleo, ahora por parte del back-end faltaría solo algún funcionamiento de botones que serían 5 botones aproximado y los campos de EditText validarlos para que solo deje ingresar los datos solicitados
 
+#
+## Plan de Pruebas: Front-End y Back-End (13/11/2024)
 
+## Tareas de Front-End
+| Identificación del Caso | Ejecución de Prueba                              | Descripción                                       | Resultados Esperados      |
+|-------------------------|-------------------------------------------------|---------------------------------------------------|---------------------------|
+| 01                      | Realizar nuevas ventanas                         | Se requiere la creación de una ventana para mensajes. | La creación de la ventana |
 
+## Ejecución de Tareas de Front-End
+| Identificación del Caso | Ejecución de Prueba                              | Descripción                                       | Resultado |
+|-------------------------|-------------------------------------------------|---------------------------------------------------|-----------|
+| 01                      | Realizar nuevas ventanas                         | Se requiere la creación de una ventana para mensajes. | Aprobado  |
 
+## Tareas de Back-End
+| Identificación del Caso | Ejecución de Prueba                              | Descripción                                                                                 | Resultados Esperados          |
+|-------------------------|-------------------------------------------------|---------------------------------------------------------------------------------------------|-------------------------------|
+| 01                      | Implementación de las nuevas ventanas            | Algunas ventanas no tienen implementación; es necesario añadirlas.                          | Completa implementación de las nuevas ventanas |
+| 02                      | Validación de campos                             | Hay campos sin validación, como la fecha, que permite ingresar letras.                      | Que los campos estén validados y seguros       |
+
+## Ejecución de Tareas de Back-End
+
+| Identificación del Caso | Ejecución de Prueba                              | Descripción                                                                                 | Resultado |
+|-------------------------|-------------------------------------------------|---------------------------------------------------------------------------------------------|-----------|
+| 01                      | Implementación de las nuevas ventanas            | Algunas ventanas no tienen implementación; es necesario añadirlas.                          | Aprobado  |
+| 02                      | Validación de campos                             | Hay campos sin validación, como la fecha, que permite ingresar letras.                      | Desarrollo, aplica el mismo procedimiento en las 4 tablas. |
+
+#
+## Pruebas que se realizaron
+Lo que se hizo fue validar que cada ventana esté en funcionamiento, y implementadas con el back-end, ahora, también se revisaron pruebas de validación de campos, es decir cuando un tipo de usuario ingresa con sus credenciales correspondientes se redirige a la pestaña correspondiente.
+La validación de campos las pruebas que se realizaron fueron correos y contraseñas erróneas al momento de inicializar la aplicación, y al momento de un correo o contraseña errónea, pasa de que en la pantalla aparece un mensaje diciendo que las contraseña o correo están erróneos.
+
+#
+## Observaciones generales
+-   Algunas observaciones por parte del Front-End, cambiar algunas letras de colores, pero, eso se esta en desarrollo, es más el Front-end está casi terminando.
+-   Algunas observaciones por parte del Back-End de momento faltaría validar algunos campos que se vieron, tales como la fecha del trabajo, son pequeños detalles.
