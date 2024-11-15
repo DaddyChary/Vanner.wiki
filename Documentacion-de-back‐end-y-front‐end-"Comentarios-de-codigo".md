@@ -38,4 +38,5 @@ Llamada a la Función guardarUsuario:
 
 * Finalmente, se llama a guardarUsuario() pasando todos los datos recopilados, para que se guarden en Firebase o se procesen como sea necesario.
 Este código asegura que todos los datos estén completos y que el tipo de usuario esté seleccionado antes de intentar guardarlos.
+
 ![image](https://github.com/user-attachments/assets/f5ece3f3-b7c9-4a11-9684-0b2549be4127)
