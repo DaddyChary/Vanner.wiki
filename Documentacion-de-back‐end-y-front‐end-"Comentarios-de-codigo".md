@@ -78,3 +78,17 @@ Este código ayuda a prevenir errores comunes al momento de crear una cuenta y a
 * Este código permite registrar usuarios y validar que el RUT ingresado sea correcto antes de guardar los datos en Firebase, asegurando la autenticidad y el formato adecuado de los datos.
 
 ![image](https://github.com/user-attachments/assets/fb4e239b-1e9b-4e06-b773-69c78dc286e8)
+
+## Explicación del Código
+* Este fragmento define la función guardarDatosAdicionales, que guarda en Firebase los datos adicionales de un usuario después de que se autentica.
+
+* Verificación de autenticación: Primero, se comprueba que el usuario esté autenticado. Si no lo está, muestra un mensaje indicando que el usuario no está autenticado.
+
+* Extracción de datos de la interfaz: Luego, el código obtiene los datos ingresados por el usuario en los campos de texto, como nombre, apellido, RUT, dirección, teléfono, y tipo de usuario. Si el usuario no selecciona un tipo (verificado por rgGrupoTipo.getCheckedRadioButtonId()), muestra un mensaje para que lo seleccione.
+
+* Creación y almacenamiento del usuario: Se crea un objeto User con los datos obtenidos y se guarda en Firebase en una referencia de la base de datos llamada "usuarios". Si el almacenamiento es exitoso, muestra un mensaje de "Registro exitoso" y redirige al usuario a la pantalla de inicio de sesión. Si ocurre un error, muestra un mensaje con el detalle del problema.
+
+## En resumen:
+* Este código toma los datos de la interfaz de usuario, los organiza en un objeto User y los guarda en la base de datos de Firebase. Si algo sale mal, se informa al usuario; si todo va bien, se confirma el registro exitoso y se redirige a la pantalla de inicio de sesión.
+
+![image](https://github.com/user-attachments/assets/6c12f6e7-b0a7-4918-99f8-f1fbc5b17ce1)
