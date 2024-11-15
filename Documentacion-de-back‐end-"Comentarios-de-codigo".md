@@ -447,3 +447,30 @@ Se obtiene la referencia en Firebase Database para el nodo jobs, que contiene lo
 ![image](https://github.com/user-attachments/assets/29c5b42e-ae28-468d-ba1b-a50d93346c17)
 ![image](https://github.com/user-attachments/assets/1689d0e8-76fa-4780-96c2-4cf803aff94d)
 
+## Pantalla menú empresa
+## Clase Menu_Empresa
+## Descripción General: 
+* La clase Menu_Empresa representa el menú principal de una empresa en la aplicación, permitiéndole al usuario acceder a distintas funciones, como editar su perfil o cerrar sesión.
+
+## Paso a Paso del Método onCreate
+* Configuración de la Vista:
+Se establece el layout menu_empresa como la interfaz visual de esta actividad, donde se encuentran los botones para las distintas opciones del menú.
+* Inicialización de Botones:
+Se asignan las referencias de cada botón (btnEditarPerfilEntrenador, btnMensaje, y btnCerrarseccion) a sus elementos correspondientes en el layout mediante findViewById.
+Los botones permiten al usuario realizar diferentes acciones, como editar su perfil de entrenador, acceder a mensajes y cerrar sesión.
+* Configuración de btnEditarPerfilEntrenador:
+Al hacer clic en btnEditarPerfilEntrenador, se llama al método abrirPerfilEntrenador, que crea un Intent para redirigir al usuario a la actividad Menu_entrenador, donde puede editar su perfil de entrenador.
+* Configuración de btnCerrarseccion:
+Al hacer clic en btnCerrarseccion, se llama al método cerrarSeccion, que cierra la actividad actual, lo cual permite al usuario "cerrar sesión" volviendo a la pantalla anterior o a la pantalla de inicio.
+
+* Explicación de Métodos Adicionales
+* Método abrirPerfilEntrenador:
+Este método inicia la actividad Menu_entrenador utilizando un Intent, lo cual permite que el usuario acceda a la pantalla donde puede editar la información de su perfil de entrenador.
+* Método cerrarSeccion:
+Este método finaliza la actividad Menu_Empresa, lo que simula un cierre de sesión y lleva al usuario de regreso a la pantalla anterior.
+* Método abrirMensajes (comentado):
+El método abrirMensajes está comentado y, en su estado actual, no se ejecuta. Su objetivo es proporcionar una lógica para abrir una actividad de mensajes en el futuro. Cuando se implemente, creará un Intent para iniciar MensajesActivity, permitiendo al usuario ver sus mensajes.
+
+* Este diseño del menú permite a la empresa acceder rápidamente a las opciones necesarias para la gestión de su perfil, mensajes y cierre de sesión, facilitando una navegación fluida dentro de la aplicación.
+
+![image](https://github.com/user-attachments/assets/22367594-aa52-4024-a449-5757ff388dfc)
