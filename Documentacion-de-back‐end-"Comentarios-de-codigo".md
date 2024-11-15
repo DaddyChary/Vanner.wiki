@@ -448,13 +448,13 @@ Se obtiene la referencia en Firebase Database para el nodo jobs, que contiene lo
 ![image](https://github.com/user-attachments/assets/1689d0e8-76fa-4780-96c2-4cf803aff94d)
 
 ## Pantalla menú empresa
-## Clase Menu_Empresa
+## Clase Menu Empresa
 ## Descripción General: 
-* La clase Menu_Empresa representa el menú principal de una empresa en la aplicación, permitiéndole al usuario acceder a distintas funciones, como editar su perfil o cerrar sesión.
+* La clase Menu Empresa representa el menú principal de una empresa en la aplicación, permitiéndole al usuario acceder a distintas funciones, como editar su perfil o cerrar sesión.
 
 ## Paso a Paso del Método onCreate
 * Configuración de la Vista:
-Se establece el layout menu_empresa como la interfaz visual de esta actividad, donde se encuentran los botones para las distintas opciones del menú.
+Se establece el layout menu empresa como la interfaz visual de esta actividad, donde se encuentran los botones para las distintas opciones del menú.
 * Inicialización de Botones:
 Se asignan las referencias de cada botón (btnEditarPerfilEntrenador, btnMensaje, y btnCerrarseccion) a sus elementos correspondientes en el layout mediante findViewById.
 Los botones permiten al usuario realizar diferentes acciones, como editar su perfil de entrenador, acceder a mensajes y cerrar sesión.
@@ -465,12 +465,64 @@ Al hacer clic en btnCerrarseccion, se llama al método cerrarSeccion, que cierra
 
 * Explicación de Métodos Adicionales
 * Método abrirPerfilEntrenador:
-Este método inicia la actividad Menu_entrenador utilizando un Intent, lo cual permite que el usuario acceda a la pantalla donde puede editar la información de su perfil de entrenador.
+Este método inicia la actividad Menu entrenador utilizando un Intent, lo cual permite que el usuario acceda a la pantalla donde puede editar la información de su perfil de entrenador.
 * Método cerrarSeccion:
-Este método finaliza la actividad Menu_Empresa, lo que simula un cierre de sesión y lleva al usuario de regreso a la pantalla anterior.
+Este método finaliza la actividad Menu Empresa, lo que simula un cierre de sesión y lleva al usuario de regreso a la pantalla anterior.
 * Método abrirMensajes (comentado):
 El método abrirMensajes está comentado y, en su estado actual, no se ejecuta. Su objetivo es proporcionar una lógica para abrir una actividad de mensajes en el futuro. Cuando se implemente, creará un Intent para iniciar MensajesActivity, permitiendo al usuario ver sus mensajes.
 
 * Este diseño del menú permite a la empresa acceder rápidamente a las opciones necesarias para la gestión de su perfil, mensajes y cierre de sesión, facilitando una navegación fluida dentro de la aplicación.
 
 ![image](https://github.com/user-attachments/assets/22367594-aa52-4024-a449-5757ff388dfc)
+
+## Pantalla menú entrenador
+## Breve Explicación
+Este código crea una pantalla de menú para un entrenador en una aplicación de Android. Contiene botones que permiten al usuario acceder al chat, editar su perfil, buscar coincidencias, y cerrar sesión. Cada botón muestra un mensaje de confirmación de la acción y, en algunos casos, abre una nueva pantalla o redirige al usuario.
+## Paso a Paso
+* Pantalla de menú cargada: Al abrirse la pantalla, se cargan todos los botones y elementos visuales definidos en el diseño menú entrenador.
+* Configurar botones: La aplicación conecta cada botón en la interfaz con su función correspondiente.
+* Botón de Chat: Al hacer clic, muestra un mensaje de “Abriendo Chat...”.
+* Botón de Editar Perfil:
+Verifica si el usuario está autenticado.
+Si el usuario está autenticado, obtiene su ID, muestra un mensaje, y abre la pantalla de perfil.
+Si no hay un usuario autenticado, muestra un mensaje de error.
+* Botón de Match: Muestra el mensaje “Buscando un Match...”.
+* Botón de Cerrar Sesión:
+Muestra “Sección Cerrada”.
+Redirige a la pantalla principal y cierra la pantalla de menú actual.
+Este flujo asegura que cada acción del usuario sea reconocida y gestionada según la intención del botón.
+
+![image](https://github.com/user-attachments/assets/ca49a538-23fa-499d-9162-176452f2d063)
+![image](https://github.com/user-attachments/assets/89168920-85f1-47d9-9f04-53fcd7c67ef9)
+
+## Breve Explicación
+Este código crea una pantalla de menú para un usuario en una aplicación Android, con botones que permiten acceder al perfil, iniciar chats con entrenadores, buscar coincidencias, y cerrar sesión. Cada botón activa una acción específica, ya sea abrir una nueva pantalla o cerrar la sesión actual.
+## Paso a Paso Detallado
+* Cargar Pantalla del Menú Usuario:
+Al abrir esta pantalla, el sistema carga el diseño visual (menu_usuario), que define la estructura y los elementos de la interfaz como los botones y el título.
+* Inicialización de Botones:
+La aplicación ubica y enlaza los botones en la interfaz, permitiendo que el sistema sepa qué hacer cuando el usuario interactúe con cada botón:
+btnPerfilUsuario: Para acceder al perfil del usuario.
+btnChatEntrenadores: Para iniciar un chat con entrenadores.
+btnMatch: Para buscar coincidencias.
+btnCerrarSesion: Para cerrar sesión.
+* Función del Botón Perfil Usuario:
+Al hacer clic en “Perfil Usuario”, el sistema verifica si el usuario está autenticado actualmente.
+* Si el usuario está autenticado:
+Obtiene su ID a través de Firebase, muestra el mensaje “Abriendo Perfil Entrenador...”, y abre la pantalla de perfil (Perfilusuario), enviando el ID del usuario a esta pantalla para cargar los datos específicos.
+* Si no hay un usuario autenticado:
+Muestra el mensaje “Usuario no autenticado” para indicar que no se ha iniciado sesión.
+* Función del Botón Chat Entrenadores:
+Al presionar “Chat Entrenadores”, se abre una pantalla de chat (Chats) para que el usuario pueda comunicarse con los entrenadores. Esto se realiza mediante un cambio directo a la actividad correspondiente sin mensajes adicionales.
+* Función del Botón Match:
+Al presionar “Match”, el sistema abre una nueva pantalla (TrabajoGeneral). Esto indica que el sistema ha reconocido la solicitud de buscar coincidencias o emparejamientos.
+* Función del Botón Cerrar Sesión:
+Cuando se selecciona “Cerrar Sesión”, el sistema realiza los siguientes pasos:
+Llama a un método específico (cerrarSesion) para cerrar sesión del usuario.
+Dentro de este método, se muestra un mensaje “Sesión cerrada” como confirmación.
+Finaliza la pantalla actual para asegurar que la sesión esté cerrada y no permita que el usuario regrese al menú sin autenticarse nuevamente.
+* Cada botón y función permite que el usuario realice acciones dentro de la aplicación, manteniendo una navegación clara y feedback inmediato sobre cada acción que selecciona en el menú del usuario.
+
+![image](https://github.com/user-attachments/assets/bc971db8-73d0-4fe5-b97a-e516a3f6b687)
+![image](https://github.com/user-attachments/assets/bd76bcc4-aa74-48ff-a6ed-18b40770873c)
+
