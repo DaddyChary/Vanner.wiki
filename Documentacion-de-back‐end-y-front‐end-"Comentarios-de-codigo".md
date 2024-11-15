@@ -209,3 +209,27 @@ Al final, usuarioUpdates queda listo para ser enviado a la base de datos y actua
 Este método organiza los datos del usuario y los envía a Firebase, permitiendo actualizar su perfil con la información más reciente proporcionada.
 
 ![image](https://github.com/user-attachments/assets/c537f8a9-72e5-4b35-bcbb-d70b37bd0d06)
+
+## Explicación breve
+* Este fragmento de código utiliza el método updateChildren para actualizar la información de un usuario en Firebase usando el usuarioId. Además, maneja el resultado de la operación mostrando mensajes que indican si la actualización fue exitosa o si hubo un error. También incluye un método volver para regresar a la actividad anterior.
+
+## Paso a Paso
+## Actualización en la Base de Datos:
+
+* databaseReference.child(usuarioId).updateChildren(usuarioUpdates) toma el usuarioId y el HashMap usuarioUpdates (que contiene la información actualizada del usuario).
+Esta línea envía los datos a Firebase para reemplazar los valores existentes con los nuevos datos de usuarioUpdates.
+Listener para el Resultado de la Actualización:
+
+* Se agrega un addOnCompleteListener, que se activa al completar la operación de actualización.
+Dentro del listener, el código verifica si la actualización fue exitosa usando task.isSuccessful():
+Si es exitosa: Muestra un mensaje en pantalla ("Usuario actualizado exitosamente").
+Si falla: Muestra un mensaje de error indicando que ocurrió un problema al actualizar.
+Manejo de usuarioId nulo:
+
+* Si usuarioId es nulo (es decir, no se seleccionó un usuario para editar), muestra un mensaje solicitando al usuario que primero busque un usuario antes de intentar editar.
+Método volver:
+
+* El método volver() llama a finish(), lo que finaliza la actividad actual y regresa a la pantalla anterior. Esto es útil después de una actualización para que el usuario vuelva automáticamente a la lista o a la pantalla principal.
+Este bloque de código asegura que la actualización de los datos del usuario sea eficiente y que el usuario reciba retroalimentación inmediata sobre el éxito o error de la operación.
+
+![image](https://github.com/user-attachments/assets/6a6a6f65-069c-4aa3-b924-694783be698d)
