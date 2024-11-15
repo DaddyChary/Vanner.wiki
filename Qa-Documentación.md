@@ -374,3 +374,38 @@ La validación de campos las pruebas que se realizaron fueron correos y contrase
 # Observaciones generales
 -   Algunas observaciones por parte del Front-End, cambiar algunas letras de colores, pero, eso se esta en desarrollo, es más el Front-end está casi terminando.
 -   Algunas observaciones por parte del Back-End de momento faltaría validar algunos campos que se vieron, tales como la fecha del trabajo, son pequeños detalles.
+
+## Plan de Pruebas: Front-End y Back-End (14/11/2024)
+# Tareas de Front-End
+
+| Identificación del Caso | Ejecución de Prueba                              | Descripción                                                                           | Resultados Esperados                                   |
+|-------------------------|-------------------------------------------------|---------------------------------------------------------------------------------------|--------------------------------------------------------|
+| 01                      | Correcciones de todas las ventanas               | El Front-End revisará y corregirá los errores en cada ventana.                        | Que todas las ventanas estén en su versión final y completadas. |
+
+#
+# Ejecución de Tareas de Front-End
+| Identificación del Caso | Ejecución de Prueba                              | Descripción                                                                           | Resultado |
+|-------------------------|-------------------------------------------------|---------------------------------------------------------------------------------------|-----------|
+| 01                      | Correcciones de todas las ventanas               | El Front-End revisará y corregirá los errores en cada ventana.                        | Aprobado, sigue el mismo procedimiento en estas dos tablas. |
+
+#
+# Tareas de Back-End
+| Identificación del Caso | Ejecución de Prueba                                       | Descripción                                                                       | Resultados Esperados                                   |
+|-------------------------|-----------------------------------------------------------|-----------------------------------------------------------------------------------|--------------------------------------------------------|
+| 01                      | Validación de campos                                      | Algunos campos no están validados; por ejemplo, el campo de fecha permite letras. | Que los campos estén correctamente validados.           |
+| 02                      | Faltan implementaciones con el Front-End                  | Faltan algunas implementaciones en ventanas, ya que no están completamente integradas. | Que el 80% de las ventanas esté implementado correctamente. |
+
+#
+# Ejecución de Tareas de Back-End
+| Identificación del Caso | Ejecución de Prueba                                       | Descripción                                                                       | Resultados |
+|-------------------------|-----------------------------------------------------------|-----------------------------------------------------------------------------------|------------|
+| 01                      | Validación de campos                                      | Algunos campos no están validados; por ejemplo, el campo de fecha permite letras. | En Desarrollo |
+| 02                      | Faltan implementaciones con el Front-End                  | Faltan algunas implementaciones en ventanas, ya que no están completamente integradas. | En Desarrollo, sigue el mismo procedimiento en estas dos tablas. |
+
+#
+#Pruebas que se realizaron
+Si mas bien se hicieron las pruebas correspondientes, en las cuales se validaron cada ventana hay que tener en cuenta que quizás hay algunas ventnas que no están implementadas, pero a pesar de eso, se esta trabajando para que estén implementadas, ahora también falta algún que otro campo por validar, pero son detalles.
+
+#
+#Observaciones generales
+Hay que decir y destacar que a pesar de los errores el equipo trabajo para que la aplicación funcionara por lo menos un 80%, ahora faltan si, pero solo faltan los detalles últimos que sería la implementación de chats y quizás validación en algún que otro campo, destaco es una aplicación en estado beta, así que puede tener errores.
