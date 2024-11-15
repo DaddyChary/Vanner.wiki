@@ -155,3 +155,32 @@ Este método hace que editar la información de un usuario sea mucho más fácil
 
 ![image](https://github.com/user-attachments/assets/f2ce1466-b516-4fdb-bb5d-51950f820832)
 
+## Descripción breve
+* Este método, llamado cargarUsuarioPorCorreo, se utiliza para buscar en una base de datos a un usuario específico a través de su correo electrónico. Si se encuentra un usuario con el correo dado, carga los datos de este usuario en la interfaz (llamando a otro método llamado cargarDatosUsuarioEnCampos). Si no se encuentra el correo, o si ocurre un error al acceder a la base de datos, se muestra un mensaje en pantalla.
+
+Paso a Paso
+Verificación del Correo:
+
+* La función comienza verificando si el parámetro correo (el correo del usuario) está vacío.
+* Si correo está vacío, se muestra un mensaje de error al usuario, indicando que debe introducir un correo electrónico.
+Consulta en la Base de Datos:
+
+* Si el correo no está vacío, se crea una consulta (query) que busca en la base de datos un nodo cuyo valor del campo mail sea igual al correo dado.
+databaseReference.orderByChild("mail").equalTo(correo) crea la consulta específica para buscar el correo en la base de datos.
+Escucha de Evento:
+
+* Se agrega un "escuchador" (addListenerForSingleValueEvent) que ejecutará acciones cuando la consulta termine, independientemente de si encuentra o no resultados.
+Manejo del Evento onDataChange:
+
+* Este método se ejecuta cuando se reciben los datos de la base de datos.
+Verifica si el dataSnapshot tiene algún valor (dataSnapshot.exists()), lo que significa que encontró al usuario con el correo dado.
+Si se encontró el usuario:
+Recorre cada nodo hijo (aunque en este caso solo debería haber un usuario con ese correo) y obtiene su información convirtiéndola en un objeto User.
+Llama al método cargarDatosUsuarioEnCampos pasando la clave del usuario y su objeto usuario para mostrar sus datos en la interfaz.
+Si no se encontró ningún usuario, se muestra un mensaje diciendo "Usuario no encontrado".
+Manejo del Evento onCancelled:
+
+* Este método se ejecuta si ocurre un error al realizar la consulta en la base de datos (por ejemplo, problemas de conexión).
+Muestra un mensaje de error con la descripción específica del problema.
+
+![image](https://github.com/user-attachments/assets/b1b9d282-ae7e-4295-808e-cc11b311a0d0)
