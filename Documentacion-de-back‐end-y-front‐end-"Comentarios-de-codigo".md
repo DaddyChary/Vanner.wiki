@@ -77,4 +77,4 @@ Este código ayuda a prevenir errores comunes al momento de crear una cuenta y a
 
 * Este código permite registrar usuarios y validar que el RUT ingresado sea correcto antes de guardar los datos en Firebase, asegurando la autenticidad y el formato adecuado de los datos.
 
-![image](https://github.com/user-attachments/assets/48542909-720f-4bf1-87a9-8f53292e00cb)
+![image](https://github.com/user-attachments/assets/fb4e239b-1e9b-4e06-b773-69c78dc286e8)
