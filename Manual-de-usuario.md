@@ -65,11 +65,13 @@ Y listo, ya tienes tu APK instalado
 ## Primeros pasos.
 Pantalla inicial (registro de usuario e ingreso a inicio de sesión).
 Esta es la primera pantalla que aparece cuando abrimos la app. Desde acá, el usuario tiene dos opciones principales: Ingresar a iniciar Sesión o Registrar Usuario. 
+
 ![Iniciar sesion y registrarse](https://github.com/user-attachments/assets/19644b3c-7d21-4094-b95f-866dbf2ff55d)
 
 #
 ## Pantalla de Registro de Usuario.
 En esta pantalla registrar, el usuario ingresa su informacion, se requiere el correo electrónico y contraseña.
+
 ![registrodeusuarios](https://github.com/user-attachments/assets/447c6b39-e05a-4046-a38a-01521c82ea6a)
 
 #
