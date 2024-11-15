@@ -403,9 +403,9 @@ La validación de campos las pruebas que se realizaron fueron correos y contrase
 | 02                      | Faltan implementaciones con el Front-End                  | Faltan algunas implementaciones en ventanas, ya que no están completamente integradas. | En Desarrollo, sigue el mismo procedimiento en estas dos tablas. |
 
 #
-#Pruebas que se realizaron
+# Pruebas que se realizaron
 Si mas bien se hicieron las pruebas correspondientes, en las cuales se validaron cada ventana hay que tener en cuenta que quizás hay algunas ventnas que no están implementadas, pero a pesar de eso, se esta trabajando para que estén implementadas, ahora también falta algún que otro campo por validar, pero son detalles.
 
 #
-#Observaciones generales
+# Observaciones generales
 Hay que decir y destacar que a pesar de los errores el equipo trabajo para que la aplicación funcionara por lo menos un 80%, ahora faltan si, pero solo faltan los detalles últimos que sería la implementación de chats y quizás validación en algún que otro campo, destaco es una aplicación en estado beta, así que puede tener errores.
