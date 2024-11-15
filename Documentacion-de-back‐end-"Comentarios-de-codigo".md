@@ -349,6 +349,30 @@ Si ocurre un error durante el proceso de eliminación en la autenticación, el m
 
 ![image](https://github.com/user-attachments/assets/e3c4fdae-a032-4e99-9104-918d1c2fc9df)
 
+## Pantalla ingresar y registrarse.
+## Clase MainActivity
+## Descripción General: La clase MainActivity representa la pantalla de inicio de la aplicación, donde el usuario puede elegir entre iniciar sesión o registrarse. Esta pantalla muestra dos botones principales: uno para redirigir al usuario a la pantalla de inicio de sesión y otro para dirigirlo a la pantalla de registro.
+
+## Paso a Paso del Método onCreate
+* Configuración de la Pantalla Principal:
+Se configura la pantalla principal con el layout activity_main, que define la estructura visual de esta actividad, incluyendo los botones de "Login" (iniciar sesión) y "Registro".
+* Inicialización de Botones:
+Los botones loginButton y registroButton se asocian a sus respectivos elementos en el layout mediante el método findViewById.
+Si alguno de estos botones no se encuentra en el layout (es null), se registra un mensaje de error en el log para facilitar la depuración.
+* Configuración del Botón de Login:
+Se configura un OnClickListener para el botón loginButton.
+Al hacer clic, se crea un Intent que redirige al usuario a la actividad Login, donde podrá ingresar sus credenciales para iniciar sesión.
+La actividad Login se abre mediante el método startActivity.
+* Configuración del Botón de Registro:
+Similar al botón de login, se configura un OnClickListener para el botón registroButton.
+Al hacer clic, se crea un Intent que redirige al usuario a la actividad Registro, donde podrá registrarse como nuevo usuario.
+La actividad Registro también se abre mediante startActivity.
+
+* Este flujo de trabajo ofrece una interfaz inicial sencilla y clara, permitiendo al usuario seleccionar rápidamente entre las opciones de iniciar sesión o registrarse. Además, el uso de mensajes en el log asegura que cualquier problema con la carga de los botones se pueda identificar fácilmente en el proceso de desarrollo.
+
+![image](https://github.com/user-attachments/assets/628e131b-f080-4b36-a777-7bd1bc4f5216)
+
+
 ## Pantalla mach usuario
 ## Clase MarchUsuario
 ## Descripción General: 
