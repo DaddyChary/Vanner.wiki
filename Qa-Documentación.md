@@ -27,7 +27,7 @@ Adicionalmente, la aplicación cuenta con una ventana de recuperación de contra
 - TextEdit: El campo para ingresar el correo electrónico está en funcionamiento, aunque falta implementar la lógica para capturar el correo y realizar el proceso adecuado de recuperación de contraseña.
 
 #
-## Plan de Pruebas: Front-End y Back-End (22/10/2024)
+## Plan de Pruebas: Front-End y Back-End (21/10/2024 - 22/10/2024)
 Objetivo: Probar la funcionalidad del nuevo front-end junto con las interacciones y validaciones del back-end. En particular, queremos verificar que los datos ingresados en el front-end sean correctamente enviados y procesados por el back-end, y que las respuestas del servidor sean adecuadas.
 
 ## Tabla De las Tareas De Front-End
