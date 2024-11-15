@@ -1,5 +1,5 @@
 # QA: Información de los días en los que trabajo.
-#
+
 07/10/24 - 19:00 horas: 
 - Detalles adicionales de la información del QA: Implementación inicial del front-end en Kotlin fue un error, ya que el proyecto debía ser en Java. Esto generó problemas y se tuvo que readaptar el código a Java. Luego de la modificación, la implementación fue exitosa y se verificó el correcto funcionamiento de los botones.
 
