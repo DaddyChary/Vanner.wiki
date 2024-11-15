@@ -349,4 +349,73 @@ Si ocurre un error durante el proceso de eliminación en la autenticación, el m
 
 ![image](https://github.com/user-attachments/assets/e3c4fdae-a032-4e99-9104-918d1c2fc9df)
 
+## Pantalla mach usuario
+## Clase MarchUsuario
+## Descripción General: La clase MarchUsuario representa una pantalla donde se muestra la información de una oferta de trabajo y permite al usuario aprobar o rechazarla. La pantalla se llena con detalles como descripción, sueldo, vacantes, modalidad y fecha límite. Además, ofrece dos botones para que el usuario decida aprobar o rechazar la oferta de trabajo.
+
+## Paso a Paso del Método onCreate
+* Inicialización de la Interfaz:
+La interfaz de usuario se carga con el diseño definido en machusuario.xml.
+Los elementos visuales, como los campos de texto para mostrar la información de la oferta y los botones de acción (aprobar y rechazar), se asocian a sus correspondientes vistas en el layout.
+* Recepción de Datos del Intent:
+La clase espera recibir datos de una actividad anterior mediante un Intent, tales como título, descripción, sueldo, vacantes, modalidad y fecha límite de la oferta.
+Estos datos se almacenan en variables, y si algún valor no está disponible, se asigna un texto por defecto (por ejemplo, "Sin descripción" si no hay descripción).
+* Llenado de los Campos de Texto:
+Los campos de texto (etDescripción, etSueldo, etVacantes, etModalidad, y etFechaLimite) se completan con los valores obtenidos del Intent.
+Este paso asegura que la oferta de trabajo se muestre con la información proporcionada o, si falta algún dato, con un mensaje indicando que la información no está disponible.
+* Obtener el Tipo de Usuario:
+La función getUserType() se llama para identificar el tipo de usuario que está viendo la pantalla. Esto puede servir para ajustar permisos o el flujo de trabajo según el tipo de usuario (por ejemplo, un administrador podría tener permisos diferentes).
+* Configuración del Botón Rechazar:
+El botón btnRechazar se configura para ejecutar una acción cuando se hace clic en él.
+Al hacer clic, primero verifica si el usuario tiene permiso para aprobar o rechazar la oferta mediante el método canMakeMatch().
+Si tiene permiso, ejecuta la acción de rechazo:
+Llama al método updateJobStatus() para actualizar el estado de la oferta a "Rechazado" y muestra un mensaje (Toast) confirmando el rechazo.
+Cierra la pantalla y regresa a la actividad anterior.
+* Configuración del Botón Aprobar:
+El botón btnAprobar se configura para ejecutar una acción similar al botón de rechazo.
+Al hacer clic, también verifica si el usuario tiene permiso.
+Si puede aprobar la oferta, ejecuta la acción de aprobación:
+Llama a updateJobStatus() para actualizar el estado de la oferta a "Aprobado" y muestra un mensaje (Toast) confirmando la aprobación.
+Cierra la pantalla y regresa a la actividad anterior.
+
+* Este flujo de trabajo permite al usuario visualizar fácilmente la información de una oferta de trabajo y tomar decisiones de aprobación o rechazo de manera rápida y controlada. Los mensajes emergentes brindan retroalimentación visual inmediata y aseguran que el usuario comprenda el resultado de su acción.
+
+![image](https://github.com/user-attachments/assets/08c17493-cfad-472b-8430-4e309c93e2cc)
+![image](https://github.com/user-attachments/assets/6cd06852-166b-4c88-858f-c4e31b721e8b)
+
+## Método getUserType
+## Descripción General: Este método obtiene el tipo de usuario actual (por ejemplo, usuario, entrenador, etc.) de Firebase para determinar qué acciones tiene permitido realizar. Esta información se usa en la aplicación para gestionar permisos y accesos.
+## Paso a Paso:
+* Obtener el ID del Usuario:
+Se obtiene el ID del usuario actual que ha iniciado sesión a través de Firebase Authentication.
+Este ID único se utiliza para ubicar al usuario en la base de datos.
+* Obtener la Referencia de Usuario en la Base de Datos:
+Se crea una referencia en Firebase Database que apunta al nodo users en el que está almacenada la información del usuario, utilizando el ID obtenido.
+* Lectura del Tipo de Usuario:
+Con un Listener, se lee el campo userType en el nodo del usuario para saber su rol o tipo. Este valor se guarda en la variable userType para usarse posteriormente.
+* Manejo de Errores:
+Si ocurre algún problema al obtener la información de usuario, se muestra un mensaje emergente (Toast) para notificar al usuario sobre el error.
+
+## Método canMakeMatch
+## Descripción General: El método canMakeMatch verifica si el usuario tiene permitido realizar una acción de "match" (por ejemplo, aprobar o rechazar una oferta). Esto depende del tipo de usuario (usuario o entrenador), asegurando que solo roles específicos puedan realizar ciertas acciones.
+## Paso a Paso:
+* Verificación del Tipo de Usuario:
+* Dependiendo del valor de userType, el método permite o restringe la acción de "match":
+Si el userType es "usuario", permite al usuario hacer "match" solo con entrenadores, y muestra un mensaje de confirmación.
+Si el userType es "entrenador", permite al entrenador hacer "match" solo con empresas, y también muestra un mensaje de confirmación.
+Si el tipo de usuario no coincide con ninguno de los valores esperados, muestra un mensaje indicando que el tipo de usuario no es válido y devuelve false, prohibiendo la acción.
+## Devolución de Resultado:
+* El método retorna true si el usuario tiene permitido hacer "match" o false si no tiene permiso, de acuerdo a las reglas del tipo de usuario.
+
+## Método updateJobStatus
+## Descripción General: Este método actualiza el estado de una oferta de trabajo en la base de datos de Firebase. Puede ser útil, por ejemplo, para indicar que un trabajo ha sido "Aprobado" o "Rechazado".
+## Paso a Paso:
+* Obtener la Referencia de la Oferta de Trabajo:
+Se obtiene la referencia en Firebase Database para el nodo jobs, que contiene los datos de las ofertas de trabajo.
+* Actualizar el Estado del Trabajo:
+* Utilizando el título del trabajo (o un identificador único), se busca la oferta específica en la base de datos y se actualiza su campo status con el nuevo estado (Aprobado o Rechazado).
+* Este sistema de métodos permite gestionar permisos y roles, y actualizar la información en Firebase, brindando a la aplicación una estructura clara y controlada para el manejo de usuarios y ofertas de trabajo.
+
+![image](https://github.com/user-attachments/assets/29c5b42e-ae28-468d-ba1b-a50d93346c17)
+![image](https://github.com/user-attachments/assets/1689d0e8-76fa-4780-96c2-4cf803aff94d)
 
