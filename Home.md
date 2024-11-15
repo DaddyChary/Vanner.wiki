@@ -8,3 +8,14 @@ En este apartado se encontrará toda la información relevante acerca de la apli
 - Tecnologías y arquitectura
 - Seguridad y manejo de datos
 - Este apartado está diseñado para facilitar la comprensión del proyecto, ayudando tanto en el desarrollo continuo como en el soporte y la mejora de la aplicación.
+
+## Asignacion de roles. 
+G.M - Jefe de Proyecto
+
+L.T - Front-end
+
+L.M - Back-end
+
+A.V - QA Tester
+
+M.B - Documentador
