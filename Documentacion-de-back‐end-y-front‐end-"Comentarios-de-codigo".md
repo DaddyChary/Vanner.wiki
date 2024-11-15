@@ -184,3 +184,28 @@ Manejo del Evento onCancelled:
 Muestra un mensaje de error con la descripción específica del problema.
 
 ![image](https://github.com/user-attachments/assets/b1b9d282-ae7e-4295-808e-cc11b311a0d0)
+
+## Explicación breve
+* El método editarUsuario toma los datos de entrada de un usuario (como nombre, apellido, dirección, etc.) y los prepara para actualizar la información en la base de datos, organizándolos en un HashMap. Este método también verifica el tipo de usuario seleccionado (por ejemplo, usuario, técnico, empresa, o administrador) y lo incluye en la actualización.
+
+## Paso a Paso
+## Verificación del usuarioId:
+
+* La función comienza comprobando que el usuarioId no sea nulo. Esto asegura que la función solo procede si tiene un identificador válido del usuario que se quiere editar.
+Si usuarioId es nulo, el método no continúa.
+Extracción de Datos:
+
+* Luego, el código extrae la información desde varios campos de entrada en la interfaz, como nombre (et_nombre), apellido (et_apellido), RUT, calle, número de casa, comuna, región, teléfono, y correo.
+Para cada campo de entrada, obtiene el texto, lo convierte a String, y elimina cualquier espacio adicional con .trim().
+Definición del Tipo de Usuario:
+
+* El tipo de usuario (como "usuario", "técnico", "empresa", o "administrador") se define en base al radio button seleccionado en el grupo rgGrupoTipo.
+Según el botón seleccionado, asigna el valor correspondiente a la variable tipoUsuario. Este tipo de usuario indica la categoría a la que pertenece la persona.
+Creación del Mapa para Actualización:
+
+* Se crea un HashMap llamado usuarioUpdates, que es una estructura de datos para almacenar los pares clave-valor que representan cada campo de la base de datos y su valor actualizado.
+Cada entrada en el HashMap contiene un nombre de campo como "name" o "phone" y su valor respectivo que se extrajo en los pasos anteriores.
+Al final, usuarioUpdates queda listo para ser enviado a la base de datos y actualizar la información del usuario.
+Este método organiza los datos del usuario y los envía a Firebase, permitiendo actualizar su perfil con la información más reciente proporcionada.
+
+![image](https://github.com/user-attachments/assets/c537f8a9-72e5-4b35-bcbb-d70b37bd0d06)
