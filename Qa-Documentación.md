@@ -341,25 +341,25 @@ Al momento de eliminar se elimina a la perfección tanto en la base de datos com
 Si mas bien por parte del front-end hay algunos detalles en la ventana emergente que es para crear un nuevo empleo, ahora por parte del back-end faltaría solo algún funcionamiento de botones que serían 5 botones aproximado y los campos de EditText validarlos para que solo deje ingresar los datos solicitados
 
 #
-## Plan de Pruebas: Front-End y Back-End (13/11/2024)
+# Plan de Pruebas: Front-End y Back-End (13/11/2024)
 
-## Tareas de Front-End
+# Tareas de Front-End
 | Identificación del Caso | Ejecución de Prueba                              | Descripción                                       | Resultados Esperados      |
 |-------------------------|-------------------------------------------------|---------------------------------------------------|---------------------------|
 | 01                      | Realizar nuevas ventanas                         | Se requiere la creación de una ventana para mensajes. | La creación de la ventana |
 
-## Ejecución de Tareas de Front-End
+# Ejecución de Tareas de Front-End
 | Identificación del Caso | Ejecución de Prueba                              | Descripción                                       | Resultado |
 |-------------------------|-------------------------------------------------|---------------------------------------------------|-----------|
 | 01                      | Realizar nuevas ventanas                         | Se requiere la creación de una ventana para mensajes. | Aprobado  |
 
-## Tareas de Back-End
+# Tareas de Back-End
 | Identificación del Caso | Ejecución de Prueba                              | Descripción                                                                                 | Resultados Esperados          |
 |-------------------------|-------------------------------------------------|---------------------------------------------------------------------------------------------|-------------------------------|
 | 01                      | Implementación de las nuevas ventanas            | Algunas ventanas no tienen implementación; es necesario añadirlas.                          | Completa implementación de las nuevas ventanas |
 | 02                      | Validación de campos                             | Hay campos sin validación, como la fecha, que permite ingresar letras.                      | Que los campos estén validados y seguros       |
 
-## Ejecución de Tareas de Back-End
+# Ejecución de Tareas de Back-End
 
 | Identificación del Caso | Ejecución de Prueba                              | Descripción                                                                                 | Resultado |
 |-------------------------|-------------------------------------------------|---------------------------------------------------------------------------------------------|-----------|
@@ -367,11 +367,11 @@ Si mas bien por parte del front-end hay algunos detalles en la ventana emergente
 | 02                      | Validación de campos                             | Hay campos sin validación, como la fecha, que permite ingresar letras.                      | Desarrollo, aplica el mismo procedimiento en las 4 tablas. |
 
 #
-## Pruebas que se realizaron
+# Pruebas que se realizaron
 Lo que se hizo fue validar que cada ventana esté en funcionamiento, y implementadas con el back-end, ahora, también se revisaron pruebas de validación de campos, es decir cuando un tipo de usuario ingresa con sus credenciales correspondientes se redirige a la pestaña correspondiente.
 La validación de campos las pruebas que se realizaron fueron correos y contraseñas erróneas al momento de inicializar la aplicación, y al momento de un correo o contraseña errónea, pasa de que en la pantalla aparece un mensaje diciendo que las contraseña o correo están erróneos.
 
 #
-## Observaciones generales
+# Observaciones generales
 -   Algunas observaciones por parte del Front-End, cambiar algunas letras de colores, pero, eso se esta en desarrollo, es más el Front-end está casi terminando.
 -   Algunas observaciones por parte del Back-End de momento faltaría validar algunos campos que se vieron, tales como la fecha del trabajo, son pequeños detalles.
