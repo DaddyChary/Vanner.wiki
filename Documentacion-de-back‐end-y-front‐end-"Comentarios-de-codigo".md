@@ -92,3 +92,25 @@ Este código ayuda a prevenir errores comunes al momento de crear una cuenta y a
 * Este código toma los datos de la interfaz de usuario, los organiza en un objeto User y los guarda en la base de datos de Firebase. Si algo sale mal, se informa al usuario; si todo va bien, se confirma el registro exitoso y se redirige a la pantalla de inicio de sesión.
 
 ![image](https://github.com/user-attachments/assets/6c12f6e7-b0a7-4918-99f8-f1fbc5b17ce1)
+
+## Descripción Breve
+* Este código pertenece a una aplicación Android que permite editar la información de un usuario. La pantalla incluye varios campos para llenar datos como nombre, dirección, teléfono, y cuenta con opciones para elegir el tipo de usuario (administrador, usuario, empresa, o entrenador). También hay botones para buscar usuarios, guardar cambios, y regresar a la pantalla anterior. Además, el código se conecta a una base de datos en Firebase para gestionar la información de los usuarios y muestra una lista en una tabla.
+
+## Paso a Paso
+## Declaración de Variables
+
+* Aquí se crean "contenedores" para cada elemento visual de la pantalla, como los campos de texto para ingresar información del usuario, botones para realizar acciones y opciones para seleccionar el tipo de usuario. Estas variables permiten al código interactuar con lo que se ve en la interfaz.
+Método onCreate
+
+* Este es el primer método que se ejecuta cuando la pantalla se abre. Configura la interfaz visual y establece la conexión con la base de datos. Básicamente, es la puesta en marcha de todo lo que la pantalla necesita para funcionar.
+Inicialización de Vistas (inicializarVistas)
+
+* Aquí se "mapean" todos los elementos visuales en la pantalla con las variables creadas. Por ejemplo, se conecta el campo de texto para el nombre del usuario con la variable et_nombre para poder manipularlo desde el código.
+Conexión a la Base de Datos (inicializarBaseDeDatos)
+
+* En este paso, el código se asegura de que puede comunicarse con la base de datos en Firebase, donde se guarda la información de los usuarios. Piensa en esto como conectar la aplicación a su "almacén de datos".
+Carga de Usuarios en la Tabla (cargarUsuariosEnTabla)
+
+* Aquí es donde la aplicación carga y muestra la lista de usuarios almacenados en la base de datos dentro de una tabla en la pantalla. Aunque los detalles de cómo se hace esto no están en el fragmento del código, la función está preparada para manejar esta tarea.
+
+![image](https://github.com/user-attachments/assets/d85d6459-4a0d-4a3c-a114-a55018125389)
