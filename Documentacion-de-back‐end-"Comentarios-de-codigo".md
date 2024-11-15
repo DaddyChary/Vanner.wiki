@@ -609,7 +609,7 @@ La tarjeta recién creada se agrega al contenedor jobListContainer, permitiendo 
 ![image](https://github.com/user-attachments/assets/e955a15a-5f63-4a32-af4b-5ec0376e5d88)
 ![image](https://github.com/user-attachments/assets/1eac90af-72be-4836-b7c7-175c7005e3a9)
 
-## Pantalla 
+## Pantalla ver usuarios
 ## Breve Explicación
 * Este código configura la pantalla VerUsuarios para mostrar una lista de usuarios almacenados en Firebase en una tabla. La pantalla permite al usuario buscar usuarios por correo electrónico y ver la lista en tiempo real. Además, incluye un botón para volver a la pantalla anterior.
 ## Paso a Paso Detallado
