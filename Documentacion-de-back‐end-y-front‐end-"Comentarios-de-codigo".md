@@ -1,6 +1,6 @@
 ## Breve Explicación
 * Este código configura una pantalla en una aplicación de Android donde se puede crear un perfil de usuario administrador. Se conecta a Firebase, una plataforma en la nube, para almacenar los datos de los usuarios. También vincula los elementos de la interfaz, como los botones y campos de texto, con el código para poder usar y procesar la información ingresada por el usuario.
-![image](https://github.com/user-attachments/assets/54490bb6-25a1-4017-99d1-9770f867b117)
+
 ## Explicación Paso a Paso
 ## Autenticación con Firebase:
 
@@ -15,4 +15,7 @@ Función onCreate():
 
 * Este método se ejecuta cuando la pantalla de "Crear Usuario" se abre. Primero, muestra el diseño de la interfaz (setContentView(...)). Después, inicializa Firebase para que esté listo y enlaza los elementos de la pantalla para poder utilizarlos en el código.
 En resumen, este código configura la pantalla y prepara todo lo necesario para que luego puedas tomar los datos que el usuario ingrese y enviarlos a Firebase.
+
+![image](https://github.com/user-attachments/assets/54490bb6-25a1-4017-99d1-9770f867b117)
+
 
