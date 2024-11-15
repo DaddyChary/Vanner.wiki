@@ -495,6 +495,7 @@ Este flujo asegura que cada acción del usuario sea reconocida y gestionada seg�
 ![image](https://github.com/user-attachments/assets/ca49a538-23fa-499d-9162-176452f2d063)
 ![image](https://github.com/user-attachments/assets/89168920-85f1-47d9-9f04-53fcd7c67ef9)
 
+## Pantalla menu usuario
 ## Breve Explicación
 Este código crea una pantalla de menú para un usuario en una aplicación Android, con botones que permiten acceder al perfil, iniciar chats con entrenadores, buscar coincidencias, y cerrar sesión. Cada botón activa una acción específica, ya sea abrir una nueva pantalla o cerrar la sesión actual.
 ## Paso a Paso Detallado
