@@ -114,3 +114,44 @@ Carga de Usuarios en la Tabla (cargarUsuariosEnTabla)
 * Aquí es donde la aplicación carga y muestra la lista de usuarios almacenados en la base de datos dentro de una tabla en la pantalla. Aunque los detalles de cómo se hace esto no están en el fragmento del código, la función está preparada para manejar esta tarea.
 
 ![image](https://github.com/user-attachments/assets/d85d6459-4a0d-4a3c-a114-a55018125389)
+
+## Descripción Breve
+
+* Este fragmento de código pertenece a una aplicación Android y se encarga de mostrar una lista de usuarios guardados en una base de datos de Firebase. Los usuarios se presentan en una tabla dentro de la aplicación, y el código permite buscar, seleccionar y editar la información de cada usuario. Además, incluye mensajes para manejar errores si algo sale mal al cargar los datos.
+
+## Paso a Paso
+## Carga de la Lista de Usuarios
+
+* La función cargarUsuariosEnTabla() se activa cuando se abre la pantalla. Su propósito es traer todos los usuarios almacenados en la base de datos Firebase y mostrarlos de forma ordenada en una tabla visible en la aplicación.
+Botones de Búsqueda y Edición
+
+* Hay botones que permiten buscar un usuario por su correo electrónico y otro para guardar los cambios después de editar la información. El botón de "volver" te lleva a la pantalla anterior, manteniendo la navegación intuitiva.
+Carga y Visualización de Usuarios en la Tabla
+
+* El código se conecta a Firebase para obtener la lista de usuarios. Antes de añadir nuevos datos a la tabla, la limpia para evitar que se repita la información.
+* Luego, recorre cada usuario en la base de datos, creando una fila para cada uno. En esa fila, se muestra el correo electrónico del usuario como una vista de texto.
+* Al hacer clic en una fila, la aplicación permite cargar la información específica de ese usuario para su edición, haciendo la interacción más práctica y directa.
+
+* Manejo de Errores
+
+* En caso de que ocurra algún problema al cargar los usuarios desde la base de datos, la aplicación muestra un mensaje de error en pantalla, permitiendo al usuario saber que algo salió mal.
+Este código facilita que la lista de usuarios esté siempre actualizada en la aplicación y que se pueda interactuar fácilmente con cada usuario para ver o editar su información.
+
+![image](https://github.com/user-attachments/assets/a2995d1c-479e-4e7a-b42f-d33f9f2cb322)
+
+## Descripción Breve
+* Este fragmento de código permite mostrar en la pantalla la información completa de un usuario específico cuando se selecciona. Los datos del usuario, como nombre, dirección, teléfono, entre otros, se cargan automáticamente en los campos de texto para facilitar la edición. Además, selecciona la opción adecuada en el grupo de tipo de usuario, para reflejar si es un usuario, técnico, empresa o administrador.
+
+## Paso a Paso
+## Carga de la Información del Usuario
+
+* El método cargarDatosUsuarioEnCampos recibe dos cosas: el id del usuario y un objeto User con todos los datos de esa persona.
+Usa esos datos para rellenar automáticamente los campos de texto en la pantalla. Esto incluye el nombre, apellido, RUT, dirección, teléfono y correo electrónico del usuario. Cada uno de estos datos se carga en su campo correspondiente para que puedas ver y editar la información sin tener que ingresarla manualmente.
+Selección del Tipo de Usuario en el Grupo de Opciones
+
+* Dependiendo del tipo de usuario que sea (usuario, técnico, empresa o administrador), el código selecciona la opción correcta en el grupo de botones. Esto asegura que cuando ves la información del usuario, también se muestra qué tipo es.
+Utiliza un conjunto de condiciones (if-else) para verificar el tipo de usuario y marcar la opción correspondiente en la pantalla.
+Este método hace que editar la información de un usuario sea mucho más fácil, ya que muestra toda la información necesaria en un solo paso y deja claro el tipo de usuario con solo mirar la pantalla.
+
+![image](https://github.com/user-attachments/assets/f2ce1466-b516-4fdb-bb5d-51950f820832)
+
