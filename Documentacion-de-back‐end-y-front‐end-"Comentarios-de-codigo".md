@@ -284,7 +284,7 @@ Si ocurre algún problema al intentar acceder a la base de datos (por ejemplo, p
 ## Método agregarFilaCorreo
 * Descripción General: Este método se encarga de agregar una fila nueva en la tabla de la interfaz para mostrar el correo de cada administrador. Además, permite que el usuario seleccione un correo específico con un solo toque en la pantalla.
 
-##Paso a Paso:
+## Paso a Paso:
 
 * Creación de la Fila y el Campo de Texto:
 Crea una nueva fila (TableRow) y un campo de texto (TextView) donde se mostrará el correo.
@@ -351,7 +351,8 @@ Si ocurre un error durante el proceso de eliminación en la autenticación, el m
 
 ## Pantalla mach usuario
 ## Clase MarchUsuario
-## Descripción General: La clase MarchUsuario representa una pantalla donde se muestra la información de una oferta de trabajo y permite al usuario aprobar o rechazarla. La pantalla se llena con detalles como descripción, sueldo, vacantes, modalidad y fecha límite. Además, ofrece dos botones para que el usuario decida aprobar o rechazar la oferta de trabajo.
+## Descripción General: 
+* La clase MarchUsuario representa una pantalla donde se muestra la información de una oferta de trabajo y permite al usuario aprobar o rechazarla. La pantalla se llena con detalles como descripción, sueldo, vacantes, modalidad y fecha límite. Además, ofrece dos botones para que el usuario decida aprobar o rechazar la oferta de trabajo.
 
 ## Paso a Paso del Método onCreate
 * Inicialización de la Interfaz:
@@ -384,7 +385,8 @@ Cierra la pantalla y regresa a la actividad anterior.
 ![image](https://github.com/user-attachments/assets/6cd06852-166b-4c88-858f-c4e31b721e8b)
 
 ## Método getUserType
-## Descripción General: Este método obtiene el tipo de usuario actual (por ejemplo, usuario, entrenador, etc.) de Firebase para determinar qué acciones tiene permitido realizar. Esta información se usa en la aplicación para gestionar permisos y accesos.
+## Descripción General: 
+* Este método obtiene el tipo de usuario actual (por ejemplo, usuario, entrenador, etc.) de Firebase para determinar qué acciones tiene permitido realizar. Esta información se usa en la aplicación para gestionar permisos y accesos.
 ## Paso a Paso:
 * Obtener el ID del Usuario:
 Se obtiene el ID del usuario actual que ha iniciado sesión a través de Firebase Authentication.
@@ -397,7 +399,8 @@ Con un Listener, se lee el campo userType en el nodo del usuario para saber su r
 Si ocurre algún problema al obtener la información de usuario, se muestra un mensaje emergente (Toast) para notificar al usuario sobre el error.
 
 ## Método canMakeMatch
-## Descripción General: El método canMakeMatch verifica si el usuario tiene permitido realizar una acción de "match" (por ejemplo, aprobar o rechazar una oferta). Esto depende del tipo de usuario (usuario o entrenador), asegurando que solo roles específicos puedan realizar ciertas acciones.
+## Descripción General: 
+* El método canMakeMatch verifica si el usuario tiene permitido realizar una acción de "match" (por ejemplo, aprobar o rechazar una oferta). Esto depende del tipo de usuario (usuario o entrenador), asegurando que solo roles específicos puedan realizar ciertas acciones.
 ## Paso a Paso:
 * Verificación del Tipo de Usuario:
 * Dependiendo del valor de userType, el método permite o restringe la acción de "match":
@@ -408,7 +411,8 @@ Si el tipo de usuario no coincide con ninguno de los valores esperados, muestra 
 * El método retorna true si el usuario tiene permitido hacer "match" o false si no tiene permiso, de acuerdo a las reglas del tipo de usuario.
 
 ## Método updateJobStatus
-## Descripción General: Este método actualiza el estado de una oferta de trabajo en la base de datos de Firebase. Puede ser útil, por ejemplo, para indicar que un trabajo ha sido "Aprobado" o "Rechazado".
+## Descripción General: 
+* Este método actualiza el estado de una oferta de trabajo en la base de datos de Firebase. Puede ser útil, por ejemplo, para indicar que un trabajo ha sido "Aprobado" o "Rechazado".
 ## Paso a Paso:
 * Obtener la Referencia de la Oferta de Trabajo:
 Se obtiene la referencia en Firebase Database para el nodo jobs, que contiene los datos de las ofertas de trabajo.
